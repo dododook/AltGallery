@@ -22,11 +22,11 @@
       "tintColor": "#242529",
       "versions": [
         {
-          "version": "0.5.1",
-          "date": "2026-11-28T12:15:02Z",
-          "localizedDescription": "0.5.1（构建 5）：共享容器总览、目录快照、扫描连续性。\n\n**新增**\n- 共享容器只读总览（应用工具 →「共享容器」）：按容器身份去重，按证据分四段（已验证 / 名称推断 / 归属未知 / 扩展），只读浏览 + 选择性导出，不写入任何共享容器。\n- 目录快照（存储详情 →「文件夹」）：记一份仅元数据的快照，对比最近两次定位目录增长，可跳空间透镜。\n- 首页索引扫描切页后继续，进度胶囊不跟到其他页面、不挡那边的备份/导出。\n\n**修复**\n- 结构化文件按文件头识别格式；取消工作副本真的会停；翻过末页提示最后一页。\n- 存储详情显示最新测量值，趋势在覆盖变化处断开，不再当成增长。\n\n**安装**：未签名，需自行重签；重签必须保留 App Group `group.mumu.wqmanager`。\n\n**验证**：单测 26 个程序、XCUITest 19 例全通过，Release 构建成功。\n\n产物：`WQManager-0.5.1-build5-unsigned.ipa`（1,013,154 字节，sha256 `63db60b9…a06dde`）、`WQManager-0.5.1-build5-dSYM.zip`。",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.5.1/WQManager-0.5.1-build5-unsigned.ipa",
-          "size": 1013154,
+          "version": "0.6.1",
+          "date": "2026-11-29T05:25:27Z",
+          "localizedDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
+          "size": 1057835,
           "minOSVersion": "26.0"
         }
       ]
@@ -35,14 +35,14 @@
   "news": [
     {
       "appID": "mumu.pduola.WQManager",
-      "title": "WQManager 0.5.1 · 28 Nov 2026",
-      "identifier": "WQManager-release-v0.5.1",
-      "caption": "WQManager 0.5.1 is available.",
-      "date": "2026-11-28T12:15:02Z",
+      "title": "WQManager 0.6.1 · 29 Nov 2026",
+      "identifier": "WQManager-release-v0.6.1",
+      "caption": "WQManager 0.6.1 is available.",
+      "date": "2026-11-29T05:25:27Z",
       "tintColor": "#242529",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WQManager/images/news.webp",
       "notify": true,
-      "url": "https://github.com/hseons/WQManager/releases/tag/v0.5.1"
+      "url": "https://github.com/hseons/WQManager/releases/tag/v0.6.1"
     }
   ]
 }
