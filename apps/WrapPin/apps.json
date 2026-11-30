@@ -22,11 +22,11 @@
       "tintColor": "#1060F0",
       "versions": [
         {
-          "version": "1.0.27",
-          "date": "2026-11-26T14:45:47Z",
-          "localizedDescription": "## WrapPin 1.0.27（Build 106）\n\n### 更新内容\n- **支持保存自定义路线**：可在“收藏与历史”中管理、重命名或删除已保存的自定义路线，一键载入路线途经点、坐标模式与速度。\n- **地图最近搜索记录**：在搜索框下方展示近期搜过的地点，点击即可快速复用。\n- **iOS 26+ Liquid Glass 与交互打磨**：适配 Liquid Glass 视觉风格，优化底部面板拖拽物理手感，以及首页地图、路线编辑和精确选点的浮层细节。\n\n### What's New\n- **Saved Custom Routes**: Save custom routes for reuse, rename or delete them in Saved Places, and reload their waypoints, coordinate mode and speed in one tap.\n- **Recent Map Searches**: Show recent searches below the map search bar for quick reuse without retyping.\n- **iOS 26+ Liquid Glass & Interaction Polish**: Refined Liquid Glass styling, smoother bottom-dock drag physics, and cleaner map overlays across the home map, route editors and precision picker.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n- **Standard（SideStore 推荐）**：`WrapPin-Standard-1.0.27-build106-unsigned.ipa`\n  - SHA-256: `e4391ec3f1c0bdc04d90551363fd85212e593cb74a0a40a1b4fec27611ecac1a`\n- **Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）**：`WrapPin-Tunnel-1.0.27-build106-unsigned.ipa`\n  - SHA-256: `4c20b5b1438e4da4aba38bc1cf0ddac716d008715f6d6d1330c51d260e665653`",
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa",
-          "size": 7254821,
+          "version": "1.0.29",
+          "date": "2026-11-30T13:16:28Z",
+          "localizedDescription": "## WrapPin 1.0.29（Build 108）\n\n### 更新内容\n\n- 自定义路线支持「直线连接 / 步行 / 驾车」道路规划（#74）：选择起终点时可生成最多 3 条备选道路路线，添加途经点（最多 25 个）时按顺序沿道路规划，收藏与历史会同时保留原始途经点与道路轨迹以便离线秒开与再次编辑。\n- 修复关闭自定义路线预览残留终点选点（#75）：在未开启模拟前关闭自定义路线预览，直接退回未选中状态，不再变成路线终点的单点选点卡片。\n- 优化自定义路线停止模拟体验：停止模拟并恢复真实位置后，自动回到自定义路线编辑页，保留刚才的途经点、规划方式、坐标模式与速度，无需重新选点。\n\n### What's New\n\n- Custom Route Road Planning (#74): Added a Straight line / Walking / Driving routing selector to the custom route editor, with up to 3 alternative routes for 2-point routes, sequential road routing for up to 25 waypoints, and offline-cached saved road routes.\n- Fix Custom Route Preview Close (#75): Closing a custom route preview now clears the temporary destination pin instead of leaving the destination selected on the map.\n- Reopen Custom Route Editor on Stop: Stopping a custom route simulation automatically returns to the custom route editor with your waypoints, routing style, coordinate mode, and speed preserved.\n\n### 安装包与校验（iOS/iPadOS 18.0+，未签名）\n\n- Standard（SideStore 推荐）：`WrapPin-Standard-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `4e50863757114cf4a3bc01fdca99affa11b523ada76c5e62b72fdad896753748`\n- Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：`WrapPin-Tunnel-1.0.29-build108-unsigned.ipa`\n  - SHA-256: `2b00230736444015236743df295fbc38e25e0549cca20e8975b2c8042fa5b689`",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.29/WrapPin-Standard-1.0.29-build108-unsigned.ipa",
+          "size": 7310602,
           "minOSVersion": "18.0"
         }
       ]
@@ -35,14 +35,14 @@
   "news": [
     {
       "appID": "com.suversal.wrappin",
-      "title": "WrapPin 1.0.27 · 26 Nov 2026",
-      "identifier": "WrapPin-release-v1.0.27",
-      "caption": "WrapPin 1.0.27 is available.",
-      "date": "2026-11-26T14:45:47Z",
+      "title": "WrapPin 1.0.29 · 30 Nov 2026",
+      "identifier": "WrapPin-release-v1.0.29",
+      "caption": "WrapPin 1.0.29 is available.",
+      "date": "2026-11-30T13:16:28Z",
       "tintColor": "#1060F0",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WrapPin/images/news.webp",
       "notify": true,
-      "url": "https://github.com/suversal/WrapPin/releases/tag/v1.0.27"
+      "url": "https://github.com/suversal/WrapPin/releases/tag/v1.0.29"
     }
   ]
 }
