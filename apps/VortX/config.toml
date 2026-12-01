@@ -1,0 +1,38 @@
+# altgen config for the VortX AltStore source.
+# Releases also ship tvOS IPAs; only take VortX-iOS-*.ipa.
+# Official source gold is #C8A24B; hosted app-icon is purple, sampled #6030F0.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "VortXTV/VortX"
+
+[source]
+name = "VortX"
+subtitle = "VortX AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for VortX"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/VortX/icon.png"
+website = "https://github.com/VortXTV/VortX"
+tint_color = "#6030F0"
+
+[app]
+name = "VortX"
+bundle_identifier = "com.stremiox.app.native"
+developer_name = "Mamaclapper"
+subtitle = "开源 Stremio 客户端"
+description = "VortX，GPL-3.0 开源原生流媒体客户端，基于 stremio-core 与 libmpv。支持多配置、HDR / Dolby Vision。发布同时含 tvOS 包，这里只取 iOS IPA。包未签名，需自行签名。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/VortX/icon.png"
+screenshots = []
+tint_color = "#6030F0"
+min_os_version = "16.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+asset_pattern = "^VortX-iOS-.*\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/VortX/images/news.png"
+
+[output]
+path = "apps.json"

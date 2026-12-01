@@ -1,0 +1,7 @@
+# render_news.py config: python3 templates/render_news.py --out apps/qBitConnect
+
+name = "qBitConnect"
+tagline = "Modern qBit\nremote client"
+
+[colors]
+tint = "#2196F3"

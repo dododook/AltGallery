@@ -1,0 +1,37 @@
+# altgen config for the Kodi AltStore source.
+# Community IPA builds of GPL Kodi; filename is always Kodi-iOS.ipa, version comes from the tag.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "ohaiibuzzle/kodi-ios-ipa-builds"
+
+[source]
+name = "Kodi"
+subtitle = "Kodi AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for Kodi"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Kodi/icon.png"
+website = "https://github.com/ohaiibuzzle/kodi-ios-ipa-builds"
+tint_color = "#83AFE2"
+
+[app]
+name = "Kodi"
+bundle_identifier = "org.xbmc.kodi-ios"
+developer_name = "Kodi Team"
+subtitle = "Kodi 媒体中心 iOS 构建"
+description = "Kodi，GPL 开源媒体中心。此条目跟踪 ohaiibuzzle 的 GitHub Actions iOS IPA 自动构建，非 Kodi 官方签名包。发布包未签名，需自行签名。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Kodi/icon.png"
+screenshots = []
+tint_color = "#83AFE2"
+min_os_version = "13.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+asset_pattern = "^Kodi-iOS\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Kodi/images/news.png"
+
+[output]
+path = "apps.json"

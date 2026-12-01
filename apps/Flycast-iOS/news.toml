@@ -1,0 +1,7 @@
+# render_news.py config: python3 templates/render_news.py --out apps/Flycast-iOS
+
+name = "Flycast iOS"
+tagline = "Dreamcast\nemulator"
+
+[colors]
+tint = "#9B54FD"

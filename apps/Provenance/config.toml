@@ -1,0 +1,37 @@
+# altgen config for the Provenance AltStore source.
+# Skip the rolling alpha prerelease; stable tags ship Provenance-<ver>-iOS.ipa.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "Provenance-Emu/Provenance"
+
+[source]
+name = "Provenance"
+subtitle = "Provenance AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for Provenance"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Provenance/icon.png"
+website = "https://github.com/Provenance-Emu/Provenance"
+tint_color = "#8A2BE2"
+
+[app]
+name = "Provenance"
+bundle_identifier = "org.provenance-emu.provenance"
+developer_name = "Provenance-EMU"
+subtitle = "多系统复古模拟器"
+description = "Provenance，开源多系统复古模拟器。支持 NES、SNES、N64、Genesis、PlayStation、GBA 等 60 余种主机，带 iCloud 同步与 RetroAchievements。发布包未签名，需自行签名。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Provenance/icon.png"
+screenshots = []
+tint_color = "#8A2BE2"
+min_os_version = "15.0"
+
+[versions]
+strip_v_prefix = false
+include_prereleases = false
+asset_pattern = "Provenance-.*-iOS\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Provenance/images/news.png"
+
+[output]
+path = "apps.json"

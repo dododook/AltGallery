@@ -1,0 +1,7 @@
+# render_news.py config: python3 templates/render_news.py --out apps/Provenance
+
+name = "Provenance"
+tagline = "Multi-system\nretro emulator"
+
+[colors]
+tint = "#8A2BE2"

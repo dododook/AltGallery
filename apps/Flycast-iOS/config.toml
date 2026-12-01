@@ -1,0 +1,41 @@
+# altgen config for the Flycast iOS AltStore source.
+# Stable v1.0 ships Flycast-iOS.ipa; the beta used FlycastiOS.ipa.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "chachillie/Flycast-iOS"
+
+[source]
+name = "Flycast iOS"
+subtitle = "Flycast iOS AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for Flycast iOS"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/icon.png"
+website = "https://github.com/chachillie/Flycast-iOS"
+tint_color = "#9B54FD"
+
+[app]
+name = "Flycast iOS"
+bundle_identifier = "com.chachirie.FlycastiOS"
+developer_name = "chachillie"
+subtitle = "Dreamcast / Naomi 模拟器"
+description = "Flycast iOS，GPL-2.0 开源 Dreamcast、Naomi 与 Atomiswave 模拟器的 iOS 构建。官方 flyinghead 发行已不再附带 IPA，这里跟踪 chachillie 的 iOS 包。发布包未签名，需自行签名。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/images/screenshot1.png",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/images/screenshot2.png",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/images/screenshot3.png",
+]
+tint_color = "#9B54FD"
+min_os_version = "15.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+asset_pattern = "Flycast-iOS\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/images/news.png"
+
+[output]
+path = "apps.json"

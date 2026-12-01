@@ -46,6 +46,9 @@ Riley Testut 的官方侧载商店，2.3 起支持远程 AltServer。
 ### <a href="https://github.com/open-ani/animeko"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Animeko/icon.png" alt="Animeko icon" width="24" align="top"> Animeko</a>
 一站式弹幕追番平台，支持 Bangumi 云同步、多视频数据源聚合、离线缓存与弹幕云过滤。
 
+### <a href="https://github.com/RyanYuuki/AnymeX"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/AnymeX/icon.png" alt="AnymeX icon" width="24" align="top"> AnymeX</a>
+开源跨平台动漫 / 漫画追踪客户端，支持 AniList、MyAnimeList 与 Simkl。
+
 ### <a href="https://github.com/Apollo-Reborn/Apollo-Reborn"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Apollo-Reborn/icon.png" alt="Apollo Reborn icon" width="24" align="top"> Apollo Reborn</a>
 A community-maintained iOS tweak that keeps Apollo for Reddit working after its June 2023 shutdown.
 
@@ -130,6 +133,9 @@ iOS 上的 x86-64 PC 模拟器，用 FEXCore 把 Linux 可执行文件即时翻�
 ### <a href="https://github.com/DonutWare/Fladder"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Fladder/icon.webp" alt="Fladder icon" width="24" align="top"> Fladder</a>
 基于 Flutter 的跨平台 Jellyfin 客户端——可在线串流或同步媒体到本地，支持多服务器与多用户，并集成 Seerr。
 
+### <a href="https://github.com/chachillie/Flycast-iOS"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Flycast-iOS/icon.png" alt="Flycast iOS icon" width="24" align="top"> Flycast iOS</a>
+GPL-2.0 开源 Dreamcast / Naomi / Atomiswave 模拟器的 iOS 构建。
+
 ### <a href="https://github.com/braless/FmRadio"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/FmRadio/icon.png" alt="FmRadio icon" width="24" align="top"> FmRadio</a>
 可配置的 iOS 网络收音机，支持远程电台源、按地区浏览、搜索、收藏和后台播放。
 
@@ -169,6 +175,9 @@ iOS 27 MobileGestalt 编辑器，支持地区代码、设备预设与备份。
 ### <a href="https://github.com/intraducine/iridium"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Iridium/icon.png" alt="Iridium icon" width="24" align="top"> Iridium</a>
 实验性 iPhone / iPad Windows 游戏运行时，支持触控、键鼠与手柄，需要 JIT 和自备游戏文件。
 
+### <a href="https://github.com/ish-app/ish"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/iSH/icon.png" alt="iSH icon" width="24" align="top"> iSH</a>
+在 iPhone / iPad 上本地运行 Linux shell 的开源 usermode x86 模拟器。
+
 ### <a href="https://github.com/XITRIX/iTorrent"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/iTorrent/icon.png" alt="iTorrent icon" width="24" align="top"> iTorrent</a>
 Torrent client for iOS.
 
@@ -183,6 +192,9 @@ Torrent client for iOS.
 
 ### <a href="https://github.com/Mac-XK/KMusic"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/KMusic/icon.png" alt="KMusic icon" width="24" align="top"> KMusic</a>
 基于 SwiftUI 的多源音乐聚合播放器，支持 iOS/macOS，内置酷我、酷狗、QQ 音乐、网易云等多平台音源与 LRC 歌词同步。
+
+### <a href="https://github.com/ohaiibuzzle/kodi-ios-ipa-builds"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Kodi/icon.png" alt="Kodi icon" width="24" align="top"> Kodi</a>
+Kodi 媒体中心的社区 iOS IPA 自动构建，GPL 开源，包未签名。
 
 ### <a href="https://github.com/missuo/kumone"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Kumone/icon.png" alt="Kumone icon" width="24" align="top"> Kumone</a>
 第三方网易云音乐客户端（雲の音）。
@@ -274,17 +286,29 @@ Orca（智能体开发环境）的 iPhone 客户端——与智能体对话、�
 ### <a href="https://github.com/playportdev/playport"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Playport/icon.png" alt="Playport icon" width="24" align="top"> Playport</a>
 在未越狱 iPhone 上原生运行 64 位和 32 位 Windows 游戏，无需电脑或串流。
 
+### <a href="https://github.com/Provenance-Emu/Provenance"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Provenance/icon.png" alt="Provenance icon" width="24" align="top"> Provenance</a>
+开源多系统复古模拟器，支持 NES、SNES、N64、Genesis、PlayStation、GBA 等 60 余种主机。
+
 ### <a href="https://github.com/xmiguel911x/PSX3IOS"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/PSX3IOS/icon.png" alt="PSX3IOS icon" width="24" align="top"> PSX3IOS</a>
 A PlayStation 3 emulator for iPhone and iPad, built on RPCS3.
 
 ### <a href="https://github.com/liuchuancong/pure_live"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/PureLive/icon.png" alt="PureLive icon" width="24" align="top"> PureLive</a>
 基于 Flutter 的开源多平台直播聚合播放器，支持 Bilibili、虎牙、斗鱼、快手、抖音、网易 CC、Twitch 及自定义 M3U/M3U8 直播源。
 
+### <a href="https://github.com/RajnishOne/qbitconnect"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/qBitConnect/icon.png" alt="qBitConnect icon" width="24" align="top"> qBitConnect</a>
+开源跨平台 qBittorrent 远程客户端，用磁力链接或种子文件管理下载。
+
+### <a href="https://github.com/Michael-128/qBitControl"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/qBitControl/icon.png" alt="qBitControl icon" width="24" align="top"> qBitControl</a>
+开源 qBittorrent 远程控制客户端，添加种子、浏览文件并监控下载。
+
 ### <a href="https://github.com/Reukix/Reloc"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Reloc/icon.png" alt="Reloc icon" width="24" align="top"> Reloc</a>
 开源 iOS 定位模拟工具，通过本地回环以 iAP2 / NMEA 向系统注入 GPS 坐标。
 
 ### <a href="https://github.com/TarbleFR/RewindBox"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/RewindBox/icon.png" alt="RewindBox icon" width="24" align="top"> RewindBox</a>
 独立维护的 NeoStation iOS 分支，内嵌 Libretro、MeloNX、Dolphin、ARMSX2 与 RPCS3。
+
+### <a href="https://github.com/minh-ton/reynard-browser"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Reynard-Browser/icon.png" alt="Reynard Browser icon" width="24" align="top"> Reynard Browser</a>
+实验性 Gecko 内核 iOS 浏览器，不走 WebKit。
 
 ### <a href="https://github.com/iam567/rich4-renew-app"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Rich4Renew/icon.webp" alt="Rich4Renew icon" width="24" align="top"> Rich4Renew</a>
 大富翁4 高清重制版，新增歌舞伎町地图与大富豪模式 — Vite + TypeScript 重写的游戏本体，Capacitor 打包成 iOS App，规则依原版反组译还原。
@@ -352,6 +376,9 @@ A full featured virtual machine host for iOS — run Windows, Android, and more 
 ### <a href="https://github.com/CyrilPeng/Venera-Next"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Venera-Next/icon.png" alt="VeneraNext icon" width="24" align="top"> VeneraNext</a>
 基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源。
 
+### <a href="https://github.com/VortXTV/VortX"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/VortX/icon.png" alt="VortX icon" width="24" align="top"> VortX</a>
+GPL-3.0 开源原生 Stremio 客户端，基于 stremio-core 与 libmpv。
+
 ### <a href="https://github.com/vrcm-team/VRCM"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/VRCM/icon.png" alt="VRCM icon" width="24" align="top"> VRCM</a>
 把 VRChat 社交带到手机上：好友网络、共同游玩记录、双向相册与见面名片。
 
@@ -375,6 +402,9 @@ iOS 沙盒越权检测与侧载 IPA 审查工具，面向 iOS 26.2+ / 27.x。
 
 ### <a href="https://github.com/suversal/WrapPin"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/WrapPin/icon.webp" alt="WrapPin icon" width="24" align="top"> WrapPin</a>
 本机虚拟定位与步行路线测试工具 — 通过设备配对在 iPhone 上固定位置、模拟步行或驾车路线，停止时恢复真实位置。
+
+### <a href="https://github.com/yattee/yattee"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Yattee/icon.png" alt="Yattee icon" width="24" align="top"> Yattee</a>
+AGPL-3.0 开源隐私向视频客户端，通过 Invidious / Piped 观看 YouTube，支持 PiP、后台音频与 SponsorBlock。
 
 ### <a href="https://github.com/mrdrvt99/YouProEXTRA"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/YouProEXTRA/icon.png" alt="YouProEXTRA icon" width="24" align="top"> YouProEXTRA</a>
 YouTube mod for iOS packed with customizable tweaks — no ads, background playback, downloads, and more.

@@ -1,0 +1,37 @@
+# altgen config for the Yattee AltStore source.
+# Yattee 2.0 ships only as prerelease tags (2.0.0-beta.N) with Yattee-2.0.0-iOS.ipa.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "yattee/yattee"
+
+[source]
+name = "Yattee"
+subtitle = "Yattee AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for Yattee"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Yattee/icon.png"
+website = "https://github.com/yattee/yattee"
+tint_color = "#5B8DF5"
+
+[app]
+name = "Yattee"
+bundle_identifier = "stream.yattee.app"
+developer_name = "Yattee"
+subtitle = "隐私向视频播放器"
+description = "Yattee，AGPL-3.0 开源视频客户端。通过 Invidious、Piped 或自建 Yattee Server 观看 YouTube，支持 PiP、后台音频、SponsorBlock 与下载。当前发布为 2.0 beta，包未签名，需自行签名。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Yattee/icon.png"
+screenshots = []
+tint_color = "#5B8DF5"
+min_os_version = "18.0"
+
+[versions]
+strip_v_prefix = false
+include_prereleases = true
+asset_pattern = "Yattee-.*-iOS\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Yattee/images/news.png"
+
+[output]
+path = "apps.json"

@@ -1,0 +1,7 @@
+# render_news.py config: python3 templates/render_news.py --out apps/Yattee
+
+name = "Yattee"
+tagline = "Privacy-focused\nvideo player"
+
+[colors]
+tint = "#5B8DF5"

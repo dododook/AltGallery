@@ -1,0 +1,41 @@
+# altgen config for the qBitConnect AltStore source.
+# GitHub Releases ship qBitConnect.ipa; PAL ADP builds are ignored.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "RajnishOne/qbitconnect"
+
+[source]
+name = "qBitConnect"
+subtitle = "qBitConnect AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for qBitConnect"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/icon.png"
+website = "https://github.com/RajnishOne/qbitconnect"
+tint_color = "#2196F3"
+
+[app]
+name = "qBitConnect"
+bundle_identifier = "com.bluematter.qbitconnect"
+developer_name = "Rajnish Sharma"
+subtitle = "qBittorrent 远程客户端"
+description = "qBitConnect，开源跨平台 qBittorrent 远程客户端。通过磁力链接或种子文件管理下载。发布包未签名，需自行签名。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/images/1.png",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/images/2.png",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/images/3.png",
+]
+tint_color = "#2196F3"
+min_os_version = "15.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+asset_pattern = "^qBitConnect\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/images/news.png"
+
+[output]
+path = "apps.json"

@@ -1,0 +1,37 @@
+# altgen config for the AnymeX AltStore source.
+# Official source tint is gray #71717A; the logo is white-on-black so the sampler hits pale #C0D0D0.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "RyanYuuki/AnymeX"
+
+[source]
+name = "AnymeX"
+subtitle = "AnymeX AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for AnymeX"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AnymeX/icon.png"
+website = "https://github.com/RyanYuuki/AnymeX"
+tint_color = "#71717A"
+
+[app]
+name = "AnymeX"
+bundle_identifier = "com.ryan.anymex"
+developer_name = "RyanYuuki"
+subtitle = "动漫漫画多平台追踪客户端"
+description = "AnymeX，开源跨平台动漫 / 漫画追踪客户端，支持 AniList、MyAnimeList 与 Simkl。发布包未签名，需自行签名。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AnymeX/icon.png"
+screenshots = []
+tint_color = "#71717A"
+min_os_version = "13.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+asset_pattern = "AnymeX-iOS-.*\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AnymeX/images/news.png"
+
+[output]
+path = "apps.json"

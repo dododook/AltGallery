@@ -1,0 +1,8 @@
+# render_news.py config: python3 templates/render_news.py --out apps/VortX
+
+name = "VortX"
+tagline = "Native Stremio\nclient"
+
+[colors]
+tint = "#6030F0"
+tint_alt = "#C8A24B"

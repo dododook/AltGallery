@@ -1,0 +1,37 @@
+# altgen config for the Reynard Browser AltStore source.
+# Skip Reynard-Jailbroken.ipa; tags have no v prefix.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "minh-ton/reynard-browser"
+
+[source]
+name = "Reynard Browser"
+subtitle = "Reynard Browser AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for Reynard Browser"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Reynard-Browser/icon.png"
+website = "https://github.com/minh-ton/reynard-browser"
+tint_color = "#FB3728"
+
+[app]
+name = "Reynard Browser"
+bundle_identifier = "com.minh-ton.Reynard"
+developer_name = "Minh Ton"
+subtitle = "实验性 Gecko 浏览器"
+description = "Reynard Browser，开源实验性 Gecko 内核 iOS 浏览器，不走 WebKit。每个发行同时含越狱包，这里只取 Reynard.ipa。包未签名，需自行签名。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Reynard-Browser/icon.png"
+screenshots = []
+tint_color = "#FB3728"
+min_os_version = "13.0"
+
+[versions]
+strip_v_prefix = false
+include_prereleases = false
+asset_pattern = "^Reynard\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Reynard-Browser/images/news.png"
+
+[output]
+path = "apps.json"

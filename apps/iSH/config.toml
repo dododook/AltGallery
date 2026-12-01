@@ -1,0 +1,41 @@
+# altgen config for the iSH AltStore source.
+# Every public IPA is a prerelease tagged builds/<n> with asset iSH.ipa.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "ish-app/ish"
+
+[source]
+name = "iSH"
+subtitle = "iSH AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for iSH"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/icon.png"
+website = "https://github.com/ish-app/ish"
+tint_color = "#111111"
+
+[app]
+name = "iSH"
+bundle_identifier = "app.ish.iSH"
+developer_name = "Theodore Dubois"
+subtitle = "iOS 上的 Linux shell"
+description = "iSH，开源 usermode x86 模拟器，在 iPhone / iPad 上本地运行 Linux shell 环境。每日构建以 prerelease 发布，包未签名，需自行签名。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/images/front.png",
+]
+tint_color = "#111111"
+min_os_version = "12.0"
+
+[versions]
+strip_v_prefix = false
+include_prereleases = true
+asset_pattern = "^iSH\\.ipa$"
+version_pattern = "builds/(\\d+)"
+version_source = "release"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/images/news.png"
+
+[output]
+path = "apps.json"

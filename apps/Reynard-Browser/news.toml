@@ -1,0 +1,7 @@
+# render_news.py config: python3 templates/render_news.py --out apps/Reynard-Browser
+
+name = "Reynard Browser"
+tagline = "Experimental\nGecko browser"
+
+[colors]
+tint = "#FB3728"

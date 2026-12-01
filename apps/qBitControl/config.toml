@@ -1,0 +1,41 @@
+# altgen config for the qBitControl AltStore source.
+# Skip build-ci-* prereleases; stable tags ship qBitControl.ipa.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "Michael-128/qBitControl"
+
+[source]
+name = "qBitControl"
+subtitle = "qBitControl AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for qBitControl"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/icon.png"
+website = "https://github.com/Michael-128/qBitControl"
+tint_color = "#449FFF"
+
+[app]
+name = "qBitControl"
+bundle_identifier = "MikeMichael225.qBitControl"
+developer_name = "Michael-128"
+subtitle = "qBittorrent 远程控制"
+description = "qBitControl，开源 qBittorrent 远程客户端。添加种子、浏览文件、监控下载。CI 构建为 prerelease，这里只取正式版 qBitControl.ipa。包未签名，需自行签名。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/images/sc1.png",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/images/sc2.png",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/images/sc3.png",
+]
+tint_color = "#449FFF"
+min_os_version = "16.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+asset_pattern = "^qBitControl\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/images/news.png"
+
+[output]
+path = "apps.json"
