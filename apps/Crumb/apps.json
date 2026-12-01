@@ -1,0 +1,42 @@
+{
+  "name": "Crumb",
+  "subtitle": "Crumb AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for Crumb",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Crumb/icon.png",
+  "website": "https://github.com/boierito/Crumb",
+  "tintColor": "#30D0F0",
+  "apps": [
+    {
+      "name": "Crumb",
+      "bundleIdentifier": "com.certlium.crumb",
+      "developerName": "boierito",
+      "subtitle": "App Store IPA 下载与版本选择",
+      "localizedDescription": "Crumb，基于 WaffleStore 与 ipatool 的开源 App Store 下载器。用自己的 Apple ID 搜索应用、选择版本并导出 IPA，无需越狱或 JIT。发布包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Crumb/icon.png",
+      "tintColor": "#30D0F0",
+      "versions": [
+        {
+          "version": "2.0.3",
+          "date": "2026-11-22T04:15:30Z",
+          "localizedDescription": "more fixes",
+          "downloadURL": "https://github.com/boierito/Crumb/releases/download/v2.0.3/Crumb-Release.ipa",
+          "size": 42111737,
+          "minOSVersion": "16.4"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.certlium.crumb",
+      "title": "Crumb 2.0.3 · 22 Nov 2026",
+      "identifier": "Crumb-release-v2.0.3",
+      "caption": "Crumb 2.0.3 is available.",
+      "date": "2026-11-22T04:15:30Z",
+      "tintColor": "#30D0F0",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Crumb/images/news.png",
+      "notify": true,
+      "url": "https://github.com/boierito/Crumb/releases/tag/v2.0.3"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "IPA Decrypt",
+  "subtitle": "IPA Decrypt AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for IPA Decrypt",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/IPA-Decrypt/icon.png",
+  "website": "https://github.com/Re13orn/IPA-Decrypt",
+  "tintColor": "#5B4BB5",
+  "apps": [
+    {
+      "name": "IPA Decrypt",
+      "bundleIdentifier": "local.ipalab.app",
+      "developerName": "Re13orn",
+      "subtitle": "下载并解密 App Store / TestFlight IPA",
+      "localizedDescription": "IPA Decrypt，GPL-3.0 开源工具。用自己的账户搜索、下载 App Store 与 TestFlight 应用，并导出解密 IPA，支持历史版本。发布包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/IPA-Decrypt/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/IPA-Decrypt/images/ios-search.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/IPA-Decrypt/images/ios-app-details.png"
+      ],
+      "tintColor": "#5B4BB5",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-11-29T12:08:07Z",
+          "localizedDescription": "# IPA Decrypt · iOS 1.1.1 / macOS 1.2.0\n\n## iOS 1.1.1 (build 11)\n\n- Use the TCI interpreter for the native App Store engine, removing its need for dynamic executable memory and addressing the known permission-switch crash path in #3 and startup failure in #4.\n- Bundle and verify seven pinned native resources; first sign-in no longer extracts them from an Apple restore image on the device.\n- Distinguish missing, corrupt or unreadable resources and individual SAP setup/signing failures.\n\nThe maintainer confirmed successful sign-in in iAppVM. Cold-start resource loading, no-account provisioning, SAP signing, executable-memory denial regression and package checks passed. The original LCSign / TrollStore device configurations, downloads and decryption still require separate acceptance.\n\n## 中文\n\niOS 登录引擎改用无需动态可执行内存的 TCI 解释器，并随包提供、校验原生登录资源。改进首次登录兼容性及资源／SAP 错误诊断。维护者已确认 iAppVM 可以登录；原 issue 中的 LCSign／TrollStore 真机组合及完整下载、解密仍待回测。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-iOS-1.1.1-unsigned.ipa` — iOS 16+; install using a signing or installation method supported by your device.\n- `IPA-Decrypt-macOS-1.2.0-arm64.dmg` — unchanged Mac package; Apple Silicon, macOS 15+. Ad-hoc signed, not notarized.\n- `IPA-Decrypt-source.zip` and `SHA256SUMS` included. Generated runtime resources must be prepared when building from source; see the build guide.\n\nThe iOS asset is byte-for-byte identical to the build 11 compatibility package tested by the maintainer.",
+          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.1/IPA-Decrypt-iOS-1.1.1-unsigned.ipa",
+          "size": 100153769,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "local.ipalab.app",
+      "title": "IPA Decrypt 1.1.1 · 29 Nov 2026",
+      "identifier": "IPA Decrypt-release-v1.2.1",
+      "caption": "IPA Decrypt 1.1.1 is available.",
+      "date": "2026-11-29T12:08:07Z",
+      "tintColor": "#5B4BB5",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/IPA-Decrypt/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Re13orn/IPA-Decrypt/releases/tag/v1.2.1"
+    }
+  ]
+}
