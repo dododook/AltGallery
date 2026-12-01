@@ -195,6 +195,25 @@
       ]
     },
     {
+      "name": "AnymeX",
+      "bundleIdentifier": "com.ryan.anymex",
+      "developerName": "RyanYuuki",
+      "subtitle": "动漫漫画多平台追踪客户端",
+      "localizedDescription": "AnymeX，开源跨平台动漫 / 漫画追踪客户端，支持 AniList、MyAnimeList 与 Simkl。发布包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AnymeX/icon.png",
+      "tintColor": "#71717A",
+      "versions": [
+        {
+          "version": "3.2.2",
+          "date": "2026-11-30T20:03:43Z",
+          "localizedDescription": "### 🆕 Changelog\n### 🌟 Features\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/57a2892e) remaining time toggle + orientation lock when lock mode is on by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/758d7a3c) new player engine (airplay, ios pip)  avplayer for ios, exo player for android by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/94f87aca) optional blur control for sheets and dialog by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/22d47e35) before and after full screen preview for shaders and colors by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/e3df4d46) full dns support for bridge as well by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/821c1c84) more translations by @maxcodl\n\n\n### 🔧 Bug Fixes & Improvements\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/413933c6) keyboard closing issue fix by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/b5219169) fixed black lines between images by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/7e1f13ef) fixed dc rpc issues by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/9665368b) fixed scanlator index mismatching issue on chapter section by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/883f1eae) fixed heart icon not updating immediately by @RyanYuuki\n\n\n### 🎨 Style Changes\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/cc355083) improved ui of episode tiles of all styles by @RyanYuuki\n\n\n### 🧹 Chores & Documentation\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/afe65236) bump version to v3.2.2 (patch release) by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/45348044) update bridge plugin ref by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/9274a661) ran dart fix by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/51f3ac45) update sideloading source by @ghost\n\n\n![Total Downloads](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&labelColor=black&color=white) ![Current Release](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/v3.2.2/total?style=for-the-badge&label=CURRENT%20RELEASE&labelColor=black&color=white)",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
+          "size": 88779730,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
       "name": "Apollo for Reddit - GLASS",
       "bundleIdentifier": "com.christianselig.Apollo",
       "developerName": "Christian Selig (& Apollo-Reborn contributors)",
@@ -234,11 +253,11 @@
       "tintColor": "#5394F7",
       "versions": [
         {
-          "version": "3.0.1",
-          "date": "2026-11-30T17:23:42Z",
-          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.改进：HDR色彩\r\n\r\n```\r\n<img width=\"1320\" height=\"973\" alt=\"image\" src=\"https://github.com/user-attachments/assets/6beb3753-8f3a-468b-a21d-7408a4119def\" />\r\n<img width=\"1320\" height=\"1257\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0e4a9f4d-8b66-4cc5-9e6c-11c8ad052dcb\" />",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.1/APP_3.0.1.ipa",
-          "size": 73405377,
+          "version": "3.0.2",
+          "date": "2026-12-01T05:14:10Z",
+          "localizedDescription": "#修改\r\n\r\n```js\r\n\r\n1.修复：解压缩增量问题（下载第1个ipa正常，下载第2个出现增量包错误导致失败问题）\r\n2.修改：调整HDR代码\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.2/APP_3.0.2.ipa",
+          "size": 73423174,
           "minOSVersion": "17.4"
         }
       ]
@@ -856,6 +875,30 @@
       ]
     },
     {
+      "name": "Flycast iOS",
+      "bundleIdentifier": "com.chachirie.FlycastiOS",
+      "developerName": "chachillie",
+      "subtitle": "Dreamcast / Naomi 模拟器",
+      "localizedDescription": "Flycast iOS，GPL-2.0 开源 Dreamcast、Naomi 与 Atomiswave 模拟器的 iOS 构建。官方 flyinghead 发行已不再附带 IPA，这里跟踪 chachillie 的 iOS 包。发布包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/images/screenshot1.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/images/screenshot2.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/images/screenshot3.png"
+      ],
+      "tintColor": "#9B54FD",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-01-22T02:53:54Z",
+          "localizedDescription": "TXM and Non-TXM devices tested and working with iOS26. \r\n- **[StikDebug 2.3.7](https://github.com/StephenDev0/StikDebug/releases/tag/2.3.7)** (required for debugging)\r\n-   - Flycast-iOS automatically routes to the correct .js",
+          "downloadURL": "https://github.com/chachillie/Flycast-iOS/releases/download/v1.0/Flycast-iOS.ipa",
+          "size": 8292812,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "FmRadio",
       "bundleIdentifier": "com.oaife.radio",
       "developerName": "braless",
@@ -1151,6 +1194,28 @@
       ]
     },
     {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "Theodore Dubois",
+      "subtitle": "iOS 上的 Linux shell",
+      "localizedDescription": "iSH，开源 usermode x86 模拟器，在 iPhone / iPad 上本地运行 Linux shell 环境。每日构建以 prerelease 发布，包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/images/front.png"
+      ],
+      "tintColor": "#111111",
+      "versions": [
+        {
+          "version": "builds/813",
+          "date": "2026-08-22T06:20:14Z",
+          "localizedDescription": "Automated daily build",
+          "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
+          "size": 4602446,
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
       "name": "iTorrent",
       "bundleIdentifier": "com.xitrix.iTorrent2",
       "developerName": "XITRIX",
@@ -1265,6 +1330,25 @@
           "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.3.0/_2.3.0_22.2.ipa",
           "size": 3836900,
           "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Kodi",
+      "bundleIdentifier": "org.xbmc.kodi-ios",
+      "developerName": "Kodi Team",
+      "subtitle": "Kodi 媒体中心 iOS 构建",
+      "localizedDescription": "Kodi，GPL 开源媒体中心。此条目跟踪 ohaiibuzzle 的 GitHub Actions iOS IPA 自动构建，非 Kodi 官方签名包。发布包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Kodi/icon.png",
+      "tintColor": "#83AFE2",
+      "versions": [
+        {
+          "version": "21.3-30209586308",
+          "date": "2026-07-26T16:05:22Z",
+          "localizedDescription": "Kodi iOS 21.3 release created from Kodi.tv deb package.",
+          "downloadURL": "https://github.com/ohaiibuzzle/kodi-ios-ipa-builds/releases/download/v21.3-30209586308/Kodi-iOS.ipa",
+          "size": 214057605,
+          "minOSVersion": "13.0"
         }
       ]
     },
@@ -1624,9 +1708,9 @@
         {
           "version": "2.0.18",
           "date": "2026-11-30T23:03:38Z",
-          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.0.18`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **修复 AgentPets 自主移动失效（#120）**：移除联邦插件壳 `plugin-shell` 对 AgentPets `/settings` 接口的 `surfaces -> { roam: \"free\", movement: \"fixed\" }` 强行改写，三端完整保留用户的「自主活动」与漫游范围配置；同时修正 iOS 舞台状态中 `reducedMotion` 字段使其仅反映系统「减少动态效果」设置。\n- **「继续观看」支持自动连播下一集与选集切集（#121 / #122）**：iOS、Android、HarmonyOS NEXT 三端从发现页「继续观看」卡片进入剧集播放时，自动并发解析同季分集队列与当前集索引，播完自动连播下一集并支持播放器内选集与上下集切换（电影与单集季静默跳过，拉取失败不影响正常起播）。\n- **订阅卡片支持触发订阅搜索**：对齐 Web 端 `POST /api/v1/subscribe/search/{id}` 实现，三端订阅卡片长按菜单与「更多」菜单新增「立即搜索」，提交期间防连点并区分「已安排搜索」与「已在搜索中」状态提示。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS** | `2.0.18` | `MoviePilot-2.0.18-ios-unsigned.ipa` | 需要 **iOS 16+**（小组件需 iOS 17+），下载后使用个人或企业证书重签安装（重签小组件请保持一致的 App Groups）。 |\n| **Android（推荐）** | `2.0.18` | `MoviePilot-2.0.18-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android（通用）** | `2.0.18` | `MoviePilot-2.0.18-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备、电视盒子与桌面模拟器。 |\n| **HarmonyOS NEXT** | `2.0.18` | `MoviePilot-2.0.18-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）**，供开发者使用 DevEco Studio / 签名工具配置证书后安装至真机或模拟器。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。\n\n构建源码：[4cbafb183dd31e5311d6d11978dc63c32fc8a329](https://github.com/jxxghp/MoviePilot-App/commit/4cbafb183dd31e5311d6d11978dc63c32fc8a329)。",
+          "localizedDescription": "MoviePilot 现已全面提供 **iOS / iPadOS**、**Android** 与 **HarmonyOS NEXT** 三端全原生客户端（统一版本 **`2.0.18`**），基于 Rust 共享业务内核直连 MoviePilot V3 后端。\n\n### 本版本核心亮点\n\n- **完善三端原生通行密钥**：保持默认启用，密码登录后可在“设置 → 通行密钥”添加 App 密钥；新实例管理员可直接确认并启用当前地址，无需手工填写域名环境变量（需同步更新后端）。原生认证调用系统窗口。\n- **修复跨端认证兼容性**：HarmonyOS 将系统返回的 `clientDataJson` 转换为标准 WebAuthn 字段；统一中文路径、IDNA 域名、IPv6、百分号转义与反代子路径的实例摘要，防止入口规范化不一致导致认证失败。\n- **加强发行校验与故障提示**：检查实际鸿蒙字节码和商店域名声明，提供 iOS 最终重签身份/权限校验，并补充系统版本、密码管理器与域名关联失败提示。\n- **修复 AgentPets 自主移动失效（#120）**：移除联邦插件壳 `plugin-shell` 对 AgentPets `/settings` 接口的 `surfaces -> { roam: \"free\", movement: \"fixed\" }` 强行改写，三端完整保留用户的「自主活动」与漫游范围配置；同时修正 iOS 舞台状态中 `reducedMotion` 字段使其仅反映系统「减少动态效果」设置。\n- **「继续观看」支持自动连播下一集与选集切集（#121 / #122）**：iOS、Android、HarmonyOS NEXT 三端从发现页「继续观看」卡片进入剧集播放时，自动并发解析同季分集队列与当前集索引，播完自动连播下一集并支持播放器内选集与上下集切换（电影与单集季静默跳过，拉取失败不影响正常起播）。\n- **订阅卡片支持触发订阅搜索**：对齐 Web 端 `POST /api/v1/subscribe/search/{id}` 实现，三端订阅卡片长按菜单与「更多」菜单新增「立即搜索」，提交期间防连点并区分「已安排搜索」与「已在搜索中」状态提示。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS** | `2.0.18` | `MoviePilot-2.0.18-ios-unsigned.ipa` | 需要 **iOS 16+**（小组件需 iOS 17+），下载后使用个人或企业证书重签安装（重签小组件请保持一致的 App Groups）。 |\n| **Android（推荐）** | `2.0.18` | `MoviePilot-2.0.18-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android（通用）** | `2.0.18` | `MoviePilot-2.0.18-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备、电视盒子与桌面模拟器。 |\n| **HarmonyOS NEXT** | `2.0.18` | `MoviePilot-2.0.18-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）**，供开发者使用 DevEco Studio / 签名工具配置证书后安装至真机或模拟器。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次同版本重建的内部构建号为 `45`（Android / HarmonyOS 版本代码 `2001845`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[a16b2752966ee691b758c041779d4d8cf0a71566](https://github.com/jxxghp/MoviePilot-App/commit/a16b2752966ee691b758c041779d4d8cf0a71566)。\n\n另附 `MoviePilot-2.0.18-harmony-appgallery.zip`，包含正式签名的 `com.moviepilot.client` 应用市场 APP、来源清单和内层校验文件；ZIP 外层校验见 `SHA256SUMS-HARMONY-APPGALLERY-ZIP`。解压后的 APP 用于应用市场分发。本次仅更新 GitHub 附件，未改动原华为提审构建 44。",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.18/MoviePilot-2.0.18-ios-unsigned.ipa",
-          "size": 52368450,
+          "size": 52383706,
           "minOSVersion": "17.0"
         }
       ]
@@ -1974,6 +2058,25 @@
       ]
     },
     {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "developerName": "Provenance-EMU",
+      "subtitle": "多系统复古模拟器",
+      "localizedDescription": "Provenance，开源多系统复古模拟器。支持 NES、SNES、N64、Genesis、PlayStation、GBA 等 60 余种主机，带 iCloud 同步与 RetroAchievements。发布包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Provenance/icon.png",
+      "tintColor": "#8A2BE2",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-03-14T02:17:44Z",
+          "localizedDescription": "## What's New in 3.3.0\n\nThis is a big one. Four months of work since 3.2.1 covering iCloud sync, a completely revamped tvOS interface, video filters, and a ton of core and stability fixes.\n\n### ☁️ iCloud / CloudKit Sync\n- ROMs, save states, BIOS files, and artwork now sync across devices via iCloud\n- Real-time download progress indicators when loading cloud save states\n- Auto BIOS sync on game load when available in iCloud\n- ROM metadata syncs alongside files\n- Artwork syncs after library updates\n- CloudKit records management tab in Settings\n- iCloud upsell UI for new users with empty libraries\n- Sync queue pauses during emulation and resumes after\n\n### 📺 New tvOS UI (Default)\n- Completely redesigned tvOS interface now enabled by default\n- RetroWave-themed side menu with smooth animations\n- Save states browser accessible from the main UI with artwork and core name\n- \"View All\" saves section with per-system filtering\n- TopShelf v2: recent games and save states with artwork and timestamps\n- Cheats UI in the pause menu\n- Game \"More Info\" panel\n- Log viewer tab\n- Import status view in side menu\n- Search with persistent history\n- Dozens of focus, navigation, and theming fixes throughout\n\n### 🎨 Video Filters & Shaders\n- Unified filter pipeline works across native and RetroArch cores\n- GB and VHS filters improved\n- Filters accessible from the pause menu\n- RetroArch GLES 3D cores now supported (Vecx/GLiden, etc.)\n- Dolphin shader/filter support\n- PPSSPP filter support\n\n### 🎮 Core & Controller Fixes\n- **RetroArch**: Fixed player index mapping for MFi, PS4, and Xbox controllers; PS4 start/select fixed; 32x controls added; GameCube controller responder added\n- **Mupen64Plus**: Fixed PS4 start button; fixed tvOS scaling and placement; better save error messages\n- **Dolphin**: Fixed Vulkan landscape rendering\n- **GenPluGX**: Added CHD support; added wide-screen GameGear core\n- **PicoDrive**: Fixed crash on unload; fixed 32x controller mapping\n- **FCEUmm**: Fixed start/select button mapping\n- **Mednafen**: Fixed DualShock/DualSense pause/play button mapping\n- **GameBatte / TGDB Dual**: Fixed PSX/Xbox pause/select button mapping\n\n### 🐛 Bug Fixes & Stability\n- Fixed multiple app hangs from main-thread Realm access (moved to background)\n- Fixed crash in pause menu when closing core\n- Fixed potential crash if audio ring buffer init fails\n- Fixed crash in share/import extension\n- Fixed aspect ratio issues in Stella and some other cores\n- Fixed FPS label appearing in screenshots\n- Fixed artwork not refreshing in game library after sync\n- Fixed game importer re-queuing already-imported items\n- Fixed Realm contentless core crash\n- Fixed \"Continue\" carousel metadata mismatch\n- Skin selector refreshes orientation previews on rotation change\n- ManicSkin/DeltaSkin files can now be opened directly from Safari\n- iPad import status modal clipped layout fixed\n- DSP audio engine fixes\n\n### ⚡ Performance\n- Artwork loading significantly faster\n- Game library UI rendering optimizations (removed unnecessary Observable wrappers)\n- Async tab bar icon loading\n- CloudKit sync deduplication and repeat-lookup fixes\n- Game importer skips MD5 hashing for large non-BIOS files\n\n**Full Changelog**: https://github.com/Provenance-Emu/Provenance/compare/3.2.1...3.3.0",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+          "size": 1076407494,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "PSX3IOS",
       "bundleIdentifier": "com.miguel.psx3ios",
       "developerName": "xmiguel911x",
@@ -2022,6 +2125,54 @@
       ]
     },
     {
+      "name": "qBitConnect",
+      "bundleIdentifier": "com.bluematter.qbitconnect",
+      "developerName": "Rajnish Sharma",
+      "subtitle": "qBittorrent 远程客户端",
+      "localizedDescription": "qBitConnect，开源跨平台 qBittorrent 远程客户端。通过磁力链接或种子文件管理下载。发布包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/images/1.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/images/2.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/images/3.png"
+      ],
+      "tintColor": "#2196F3",
+      "versions": [
+        {
+          "version": "1.6.6",
+          "date": "2025-11-02T13:53:14Z",
+          "localizedDescription": "This release includes:\n• Minor improvements and bug fixes\n• UI Enhancements",
+          "downloadURL": "https://github.com/RajnishOne/qbitconnect/releases/download/v1.6.6/qBitConnect.ipa",
+          "size": 11798221,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "qBitControl",
+      "bundleIdentifier": "MikeMichael225.qBitControl",
+      "developerName": "Michael-128",
+      "subtitle": "qBittorrent 远程控制",
+      "localizedDescription": "qBitControl，开源 qBittorrent 远程客户端。添加种子、浏览文件、监控下载。CI 构建为 prerelease，这里只取正式版 qBitControl.ipa。包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/images/sc1.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/images/sc2.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/images/sc3.png"
+      ],
+      "tintColor": "#449FFF",
+      "versions": [
+        {
+          "version": "release-1.4.1",
+          "date": "2026-07-23T18:28:15Z",
+          "localizedDescription": "## 📊 Performance & Efficiency\r\n\r\n- **Reduced Data Usage:** Network traffic reduced by **93%** thanks to optimized data syncing.\r\n- **Smooth Charts:** Statistics charts now scroll continuously and smoothly instead of updating every two seconds.\r\n- **Responsive Progress Bars:** Progress indicators now feature fluid animations for a more natural feel.\r\n\r\n## 🛠️ Interface & Usability\r\n\r\n- **Custom Headers:** Specify custom HTTP headers for server connections—offering seamless support for reverse proxies and zero-trust networks (e.g., Cloudflare Access, Authelia).\r\n- **Reworked Server Addition:** Redesigned server setup and edit screens with an updated *Advanced* settings page and deferred saving.\r\n- **Limit Configuration:** Configure precise speed limits, seeding time limits, and share ratios for individual torrents directly in-app.\r\n- **Cleaner Torrent List:** Torrent rows now adapt dynamically to show the most relevant details depending on whether a transfer is downloading, seeding, or paused.\r\n- **Repositioned Add Button:** Moved the \"Add Torrent\" button to the toolbar for cleaner, more intuitive access.\r\n- **Offline Banner:** A clear overlay banner now appears whenever your connection drops.\r\n- **In-App Logs:** Added a built-in log viewer to review and easily share system events directly inside the app.\r\n\r\n## 🐛 Fixes & Refinements\r\n\r\n- **Self-Signed Certificate Support:** Full support for untrusted and self-signed SSL certificates, making it easier to connect to home-hosted servers.\r\n- **Stable RSS Downloads:** Fixed an issue in the RSS view where tapping a row to download a torrent caused the confirmation sheet to glitch and reopen unexpectedly.\r\n- **Connection Timeouts:** Implemented strict network timeouts to prevent the app from hanging indefinitely on the launch screen if a server is unresponsive.\r\n- **Clearer Error Alerts:** If adding a `.torrent` file or magnet link fails, a clear error message now pops up explaining what went wrong.",
+          "downloadURL": "https://github.com/Michael-128/qBitControl/releases/download/release-1.4.1/qBitControl.ipa",
+          "size": 4777720,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Reloc",
       "bundleIdentifier": "dev.reloc.ios",
       "developerName": "Reukix",
@@ -2060,6 +2211,25 @@
           "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
           "size": 267033667,
           "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Reynard Browser",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "Minh Ton",
+      "subtitle": "实验性 Gecko 浏览器",
+      "localizedDescription": "Reynard Browser，开源实验性 Gecko 内核 iOS 浏览器，不走 WebKit。每个发行同时含越狱包，这里只取 Reynard.ipa。包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Reynard-Browser/icon.png",
+      "tintColor": "#FB3728",
+      "versions": [
+        {
+          "version": "0.23.3",
+          "date": "2026-11-29T13:40:49Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.1...0.23.3\r\n\r\nThis is a minor release that fixes issues found in 0.23.1. For the complete list of changes, see the [0.23.1 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.23.1).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where time labels would flicker in the native full screen video player while scrubbing.\r\n- Fixed an issue where certain video formats, such as AV1, VP8, VP9, 4:4:4, 12-bit, and WebM with transparency, would appear blank in the native full screen video player.\r\n- Fixed a crash on launch on iPadOS 26 and later.\r\n- Fixed a crash when closing tabs on some older iOS versions.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
+          "size": 115468532,
+          "minOSVersion": "13.0"
         }
       ]
     },
@@ -2592,6 +2762,25 @@
       ]
     },
     {
+      "name": "VortX",
+      "bundleIdentifier": "com.stremiox.app.native",
+      "developerName": "Mamaclapper",
+      "subtitle": "开源 Stremio 客户端",
+      "localizedDescription": "VortX，GPL-3.0 开源原生流媒体客户端，基于 stremio-core 与 libmpv。支持多配置、HDR / Dolby Vision。发布同时含 tvOS 包，这里只取 iOS IPA。包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/VortX/icon.png",
+      "tintColor": "#6030F0",
+      "versions": [
+        {
+          "version": "0.5.7",
+          "date": "2026-11-17T04:41:28Z",
+          "localizedDescription": "# VortX 0.5.7 – Account Recovery, Offline Playback and Better Browsing\n\nBuild 302 for Apple TV, iPhone, iPad, Mac, and Android phones, tablets and TVs. This stable release brings together the changes since 0.5.5, including profile recovery tools, AetherEngine on Apple devices, saved playlists, better add-on and subtitle handling, and playback straight from your downloads.\n\n## Fixed\n\n### Accounts, profiles and cloud sync\n\n- **Older profiles that stalled at sign-in.** Recovery recognizes tagged names and titles such as `[RD] [4K]` and preserves valid older display values. If a supported saved preference is unreadable, recovery sets it aside in the repaired copy. A name that cannot be read can display as “Untitled.” Recovery keeps the original encrypted backup and distinguishes missing data from an unreadable copy. [#262](https://github.com/VortXTV/VortX/issues/262) · [#263](https://github.com/VortXTV/VortX/issues/263) · [#265](https://github.com/VortXTV/VortX/issues/265)\n- **Accounts that stopped partway through setup or restore.** Apple and Android can reopen a matching local account from the signed-in backup. Android brings back the choices to merge, use account data or keep device data. A queued upload stays queued, and local edits survive a request to sign in again. [#263](https://github.com/VortXTV/VortX/issues/263)\n- **First sign-in for accounts made on the website.** Apple and Android check for an existing backup and its profiles before creating a first backup. If another device writes while setup is running, the app checks the newer copy and resumes with the matching account.\n- **Staying signed in.** Apple and Android renew a VortX session while you use it and retain the new session. Android keeps a saved session through a realtime connection failure. When the account service requires a fresh sign-in, profiles and Library show how to continue.\n- **Android account setup and Add-ons.** Sign-in, profile initialization and sync do more of their work away from the interface. If setup needs attention, the Add-ons screen opens VortX Account and keeps the manifest URL you entered. Completing setup makes installation available again. [#270](https://github.com/VortXTV/VortX/issues/270) · [#277](https://github.com/VortXTV/VortX/issues/277)\n- **Mac password and QR sign-in.** The app can save sign-in information when the streaming server has already created the app’s support folder. [#296](https://github.com/VortXTV/VortX/issues/296)\n- **QR approval and retry.** A temporary follow-up lookup failure on Android can be retried after approval. The approval stays with the sign-in that started it, so you can continue using the same code.\n- **Equivalent settings and Watchlist dates.** On Apple, a browser writing the same number differently can sync the original settings event, including person IDs in For You and collection rules. Apple and Android accept different decimal spellings of the same stored Watchlist time and preserve the original entry.\n- **Encrypted backups.** Cloud reads accept larger encrypted backups and preserve the account’s encryption format. Incomplete repairs and reads keep the last complete account copy, newer edits and pending history. Unknown saved fields are preserved.\n- **Switching accounts and profiles.** A late catalog, season, episode, source, settings, Continue Watching or Watch Stats response stays with the account and profile that requested it. Selecting a profile keeps the live updates and playback-progress sync working for that profile.\n- **Stremio library and history.** Connected Stremio accounts bring the owner’s saved titles and eligible watched history into the native Library, alongside add-ons. Library, Continue Watching, filters, search and title detail use the same saved result. Removed titles stay removed, and movies and series that share an ID keep separate resume points. **Refresh Stremio import** works after reopening the app. An interrupted import can retry from the original account. [#267](https://github.com/VortXTV/VortX/issues/267)\n- **Trakt connection and renewal.** The app accepts compressed connection responses. When another device has just renewed a shared Trakt session, Apple and Android give sync time to receive it before prompting for sign-in again. Errors are clearer. Trakt watched history reads every page before replacing the saved list. [#187](https://github.com/VortXTV/VortX/issues/187) · [#271](https://github.com/VortXTV/VortX/issues/271)\n- **SIMKL and provider updates.** A cancelled refresh keeps the last complete history. Pending provider Watchlist changes on Android can retry under the account that made them. Android keeps credential edits for debrid services and configured Usenet servers with the account whose settings you opened.\n- **Recovery Tools on Apple.** Mac opens the panel at a usable size. Apple TV puts **Back**, backup actions and **Diagnostics** within reach of the remote. File-selection cancellation returns control, recovery messages explain the next step, and a sole profile can open Tools, including a PIN-protected adult profile after unlocking it.\n- **Recovery Tools on Android.** Tools and the account controls remain reachable while profiles are loading or unavailable. Status, file choices and errors have readable contrast. Android TV focus can reach the next file action, and interrupted recovery can show its previous restore status after reopening.\n- **Safer diagnostic exports.** Limited diagnostics are available from the profile picker when profiles fail to open. Add-on addresses in exported diagnostics hide the path data that can contain configuration secrets. Ordinary Mac quits are recorded as normal.\n\n### Catalogs, artwork and the Library\n\n- **Home and Continue Watching artwork.** A genuine wide backdrop gets priority. Mac, iPhone and iPad can use the original poster when it is unavailable, and Android can fall back to original catalog artwork. Apple wide cards fit the portrait poster without cropping its title or hiding the rating badge.\n- **Mac and iOS catalog grids.** Wide cards and their columns now use the same width, which keeps labels and artwork from overlapping. The same layout setting applies in filmographies.\n- **Discover and personal TMDB keys.** Trending, Popular, Genres, Streaming Services, For You and public backdrop requests can use VortX’s catalog service when a custom-key request fails or times out. The fallback keeps your key on the direct TMDB request. Completed titles can still display when some metadata requests are slow.\n- **Retrying catalog pages.** On Mac, iPhone, iPad and Apple TV, leaving a catalog or switching its category retires the old request. A temporary failure offers **Try Again** for the affected page and keeps titles that have already loaded.\n- **Library refresh.** The initial results stay visible during refresh. Filters no longer change whether a title’s detail page knows it is saved. Downloaded episodes stay visible if season metadata is incomplete.\n- **For You and Collections.** An open interests editor is tied to the profile you started with. Unreadable local Collections stay on disk, an older import refresh cannot overwrite recent changes, and a broken catalog in one imported add-on leaves the remaining collections available.\n- **Opening a title on iPhone.** Large detail pages no longer build all of their information in one step, addressing a crash when tapping some movies. [#279](https://github.com/VortXTV/VortX/issues/279)\n- **Apple TV search from your iPhone.** Remote keyboard input keeps the text you entered during search updates. [#274](https://github.com/VortXTV/VortX/pull/274)\n\n### Add-ons, streams and subtitles\n\n- **Multiple configurations of the same add-on.** AIOStreams and other configured instances keep separate source sections and filters even when they share a name. An opened stream stays tied to the instance that returned it.\n- **Add-ons that need more time.** Apple and Android give stream requests up to 40 seconds. Fast results still appear as they arrive, and metadata keeps its own shorter timeout.\n- **Updating and managing add-ons.** **Refresh manifest** fetches the current configuration at its existing URL. **Update URL** changes the address. The active add-on stays until the update is confirmed. Turning an add-on off keeps it in the management list, and saving visibility changes gives feedback on the correct profile. Reinstalled native add-ons are no longer hidden by older removal records.\n- **Self-hosted add-ons.** User-selected LAN, localhost and Tailscale endpoints can be installed, loaded and restored on Apple and Android. Requests still check certificates and enforce destination and response limits.\n- **Singularity sources on Apple.** Eligible torrent rows can resolve through your connected debrid account even before they have a stream URL. Episode selections keep the requested season and episode. The Apple source list can page past the first 100 results.\n- **Retrying subtitle add-ons.** Reopening the subtitle menu can retry a provider whose request failed. Tracks that already loaded remain available. Public subtitle hosts with names starting in `fc` or `fd` are handled as hostnames.\n- **Subtitle switching and timing.** Manual selections take precedence over late automatic results. Subtitle preparation follows the current playback, track and account, including after an engine switch. Timing adjustments retain overlapping cues, and Android keeps embedded and external tracks when adding a sidecar or playing a download.\n- **Saved seek previews.** A fresh blank memory capture no longer replaces a good saved preview. Android ties preview work to the correct stream and limits download and image sizes.\n\n### Playback and platform fixes\n\n- **Pause, resume and seek recovery.** Mac playback resumes after replacing a stream and keeps its original position. Apple seek and mid-play recovery share a retry limit so the same failed point cannot reopen indefinitely. An unfinished episode keeps its place.\n- **Short add-on error clips.** A short response in place of a full movie or episode no longer marks the title watched, clears its resume point or advances to the next episode. Short titles with matching runtime information still complete normally.\n- **Trailers during playback.** On Apple, Home and details stop ambient trailer work while a full-screen video plays. Late results are retired when you leave a title. A trailer that repeatedly seeks with an empty buffer stops sooner and leaves the artwork visible. Silent previews stay out of the playback audio session.\n- **Skip Intro, recap and credits.** Apple and Android use IntroDB v4 and apply the response to the correct episode. Apple TV timing updates and Android cached timings follow the current episode. On Mac, Skip stays above the player controls when the mouse moves. [#266](https://github.com/VortXTV/VortX/issues/266)\n- **Player controls and auto-hide.** Apple controls follow the current interaction. On Apple TV, Up reveals the controls promptly, and Up Next work starts when the prompt is eligible to appear. Track badges follow the current load and wait for its track list.\n- **Android TV Back and controls.** Back dismisses visible playback controls before leaving the player. While playback is active, controls hide after three seconds and stay available while a control sheet is in use. The behavior applies to the Full and Play players. [#297](https://github.com/VortXTV/VortX/issues/297)\n- **Apple TV Top Shelf after signing.** Full can use the shared group granted to the app and extension, and can refresh from a saved snapshot after launch. Progress, queue and artwork changes update the shelf. Movies and series keep separate identities, and long lists are trimmed after validation. Trakt and SIMKL rows use a trusted shared container. Signing setups that only support the local fallback can still show eligible local rows. [#229](https://github.com/VortXTV/VortX/issues/229)\n- **Mac startup and shutdown.** A player callback that could crash before the profile picker now uses the right thread. Mac quits wait for their owned streaming server to shut down, and restarts are bounded. A background notification handling crash on Apple is also fixed.\n- **Android TV Play Next and episode alerts.** Play Next tracks the profile that started playback, retires rows owned by a previous profile and keeps movie and episode identities distinct. Scheduled episode alerts also follow the profile that requested them.\n- **Finding and opening app updates.** Apple recognizes build numbers in GitHub release notes when a feed is behind. The Mac update button no longer crashes when opening the browser, and Apple TV opens the page for the selected release. Android separates Full and Play update choices, and AltStore package generation recognizes the versioned AetherEngine framework.\n\n## New\n\n- **AetherEngine on Apple.** The Apple TV Full and Lite player option is also available on iPhone and iPad with iOS or iPadOS 18 or later and on Mac with macOS 15 or later. Choose it in **Settings > Playback > Player engine**, for one source, or from the in-player settings. It carries your resume position and subtitle selection. If it cannot play a source, VortX Player can continue on the same source and position. **Auto** is the default. Picture-based PGS tracks can be played with VortX Player.\n- **Add-on subtitles in the built-in players.** Installed subtitle add-ons can supply tracks to Apple and Android playback. Automatic alignment uses the source and tracks that are actually playing when reference timing is available. Android also offers community subtitle fallback and consent controls.\n- **Keyboard shortcuts.** With focus in the player, use **Space** or **K** to play or pause, **J** and **L** to seek, **M** to mute, **C** to toggle a preferred subtitle track, **S** to skip an available intro, recap or credits, **A** for audio and **T** for subtitle controls. **P** and **N** select available adjacent episodes, **I** shows playback information, **V** cycles aspect and **[** or **]** changes playback speed where supported. Apple also supports **F** for full screen where available. Android has percentage jumps on **0–9** and **O** for picture-in-picture where supported, and keeps arrow keys for TV navigation.\n- **Session audio presets.** **Normal**, **Dialogue** and **Night** in the MPV audio controls adjust compatible output paths for the current playback. Dialogue emphasizes speech and Night softens loud peaks. The options depend on the active player and audio route.\n- **Google Cast.** On iPhone and iPad, hand playback to a Cast receiver and take it back. Android supports compatible self-hosted Cast sources and can cast eligible torrents through a selected streaming server. Progress follows the active video when returning from Cast.\n- **Play Download on the title page.** Open a downloaded movie or episode and choose **Play Download** on Apple and Android. Continue Watching resumes the matching local file offline. Autoplay can advance through downloaded episodes, including across a known season boundary when the next file is available.\n- **Choose a Mac downloads folder.** Save new downloads to a selected folder on your Mac or a connected drive, including supported exFAT drives. If that drive is unavailable, the app asks you to reconnect it before trying again.\n- **Playback queues.** Choose **Play next** or add a title to the end of the queue, then manage upcoming titles in the player. Queues are saved on the device for the account and profile and can advance after normal playback completion.\n- **Saved playlists.** Create named playlists, arrange titles and sync the playlist with its profile on Apple and Android. Playlist edits are kept with the profile that opened them.\n- **Surprise me and random picks.** Home can pick an unwatched title from loaded recommendations and visible catalogs, then open its title page. Apple and Android can pick a title from Library or an episode from a show, with separate actions to open the pick or play it.\n- **A richer Quick View.** Mac, iPhone and iPad show larger artwork, a title logo when available, compact facts and genres, a cast row and **View streams**. Mac and iPad use a wider floating panel. Android keeps artwork clearer in its preview.\n- **Artwork while a video opens.** Apple and Android show the selected title’s artwork or logo until playback starts. Startup artwork keeps controls, loading errors and Back reachable.\n- **Playback badges.** Icons, playback details and the selected audio language describe the video and tracks actually playing, then reset for the next item.\n- **Library genres and source filters.** Filter saved titles by genre. Apple and Android offer optional source filtering by title match for release names. You can also narrow the display of source results without changing the stream you already selected. [#172](https://github.com/VortXTV/VortX/issues/172)\n- **Richer Collections.** Create and browse nested groups with their own ordering, artwork and presentation. Compatible Xperience Collections can be imported or refreshed in the editor on Apple and Android. The VortX catalog service supplies bounded default Collections through its existing catalog access. [#269](https://github.com/VortXTV/VortX/issues/269)\n- **Profile picker Tools.** Download an encrypted backup, prepare and save a separate repaired copy, restore after reviewing the replacement, verify an uncertain restore, or export diagnostics. **Sign in** and **Sign out** are separate controls. On Apple TV, scan the Tools QR code with a phone on the same trusted local network to move backup files, then review the restore on the TV. Android uses the system file picker and offers backup-recovery sign-in on eligible Android 14 or later devices. Available actions follow your device, sign-in and profile protection.\n- **Searchable Apple TV Settings categories.** Settings is organized into focused sections and keeps search. [#268](https://github.com/VortXTV/VortX/issues/268)\n\n## Changed\n\n- **Faster startup and less background work.** Accounts with a readable local copy can open from it and catch up with the cloud afterward. Apple defers nonessential work until after the splash animation. Home, Discover, catalog sorting, preview wakeups and episode checks do less repeated work, and Android profile refresh moves off the interface thread.\n- **Fewer uploads while watching.** Local progress still saves during playback. Cloud updates batch in the background, and pausing or stopping brings the next upload forward so other devices can pick up your place.\n- **Lighter player glass.** On Mac, iPhone and iPad, player chrome is more translucent with clearer time labels. Shared control styles keep disabled buttons legible and respect Reduce Transparency and Effects Off. Desktop text contrast is improved in the source.\n- **Updated playback components.** Apple and Android Full use the updated custom mpv/libplacebo stack with FFmpeg 9.0.2. Android Play uses Media3 1.11.1. Subtitle, font and codec components received updates, with tighter transport certificate checks.\n- **Native app internals.** Apple and Android use the VortX engine throughout. The retired comparison engine, Node helper and legacy web-host target were removed from their package paths. Stremio-compatible add-ons, Cinemeta and optional Stremio account import continue to work. Apple native builds use Swift 6 checking, with further improvements to how playback, profile and background tasks handle late results.\n- **Dashboard add-on changes.** The website now keeps the latest pending change per add-on and preserves the order you set. A valid queue filled by duplicate changes compacts on the next accepted edit. Refresh the dashboard and retry if you hit that message. Devices pick up the saved changes on their next sync. The dashboard also shows the actual backup revision. [Add-ons dashboard](https://vortx.tv/dashboard/addons/) · [Queue change](https://github.com/VortXTV/vortx-site/pull/10)\n- **Web and desktop source work.** The source includes expanded keyboard controls and account/add-on recovery on Web and desktop, tighter browser session and account boundaries, bounded desktop diagnostics, and native-only desktop engine wiring. Watch Party preparation is in the source for a future service launch.\n- **Release and component verification.** Build checks now cover more native packages, component provenance, archive content, signing, account recovery, source and subtitle ownership, and per-platform release feeds. Dependency tracking records release history across more native inputs.\n\n## Please test\n\n- If your existing account stalled at the profile picker, try signing in and opening **Tools** on your usual device. Try the applicable backup or verification actions and check that your profiles, Library and add-ons load. For a repeat failure, share a diagnostic export before changing the account.\n- On Apple TV Full, try Continue Watching in Top Shelf after signing with your usual tool. If the shelf stays static, include the signing tool and variant in your report. On Android TV, try Back with playback controls open and check that you can navigate Tools with the remote.\n- On Mac, check a wide catalog and Continue Watching with your usual TMDB settings. Try a movie or episode with a downloaded file from its title page, resume it offline, and try autoplay with the next episode already downloaded.\n- While playing, try a preferred subtitle with **C**, an add-on subtitle track, and switching Apple players while retaining the current position.\n- On the website, try adding or reordering add-ons, then check that your app receives the changes on its next normal sync.\n\n## Install\n\n**Mac (.dmg).** Download `VortX-macOS-v0.5.7-ci.dmg` and drag VortX into Applications. The Apple-silicon app requires macOS 14 or later and has an ad hoc signature without notarization. If macOS blocks the official download, use **System Settings > Privacy & Security > Open Anyway**, or clear the quarantine flag on that copy with:\n\n```sh\nxattr -dr com.apple.quarantine /Applications/VortX.app\n```\n\nThis clears the download flag. The signature and notarization status remain as packaged. [Install on Mac](https://github.com/VortXTV/VortX/wiki/Install-on-Mac)\n\n**iPhone, iPad and Apple TV (.ipa).** Use `VortX-iOS-v0.5.7-ci.ipa` on iPhone and iPad with iOS or iPadOS 16 or later. On Apple TV, use `VortX-tvOS-v0.5.7-ci.ipa` for Full with Top Shelf or `VortX-tvOS-lite-v0.5.7-ci.ipa` for Lite with direct links. Apple TV requires tvOS 18 or later. The IPAs require compatible sideload signing. Use the same app variant when updating. [Installing on iPhone, iPad and Apple TV](https://github.com/VortXTV/VortX/wiki/Installing)\n\n**Android phone, tablet and TV (.apk).** Use `VortX-0.5.7-full-mpv-universal.apk` for Full with mpv or `VortX-0.5.7-play-media3-universal.apk` for Play with Media3. Each APK includes phone, tablet and TV interfaces and requires Android 8.0 or later. Keep the same app variant and signer for an in-place update. `VortX-0.5.7-play-media3.aab` is for store distribution.\n\nVerify any download against the checksums. The CI provenance records the exact source and build behind each package. [SHA-256 checksums](https://github.com/VortXTV/VortX/releases/download/v0.5.7/SHA256SUMS.txt) · [CI provenance](https://github.com/VortXTV/VortX/releases/download/v0.5.7/VortX-CI-Provenance.json)\n\n[Compare the source changes since 0.5.5](https://github.com/VortXTV/VortX/compare/v0.5.5...v0.5.7)\n\n<!-- vortx-ci-provenance-sha256: 22ef8da46482b9f3a9987aec465dd032d5a3142085a374f3c780db9e3b3e5520 -->",
+          "downloadURL": "https://github.com/VortXTV/VortX/releases/download/v0.5.7/VortX-iOS-v0.5.7-ci.ipa",
+          "size": 70046400,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "VRCM",
       "bundleIdentifier": "io.github.vrcmteam.vrcm",
       "developerName": "vrcm-team",
@@ -2779,6 +2968,25 @@
       ]
     },
     {
+      "name": "Yattee",
+      "bundleIdentifier": "stream.yattee.app",
+      "developerName": "Yattee",
+      "subtitle": "隐私向视频播放器",
+      "localizedDescription": "Yattee，AGPL-3.0 开源视频客户端。通过 Invidious、Piped 或自建 Yattee Server 观看 YouTube，支持 PiP、后台音频、SponsorBlock 与下载。当前发布为 2.0 beta，包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Yattee/icon.png",
+      "tintColor": "#5B8DF5",
+      "versions": [
+        {
+          "version": "2.0.0-beta.278",
+          "date": "2026-10-31T19:49:09Z",
+          "localizedDescription": "## What's Changed\n\n### Bug fixes\n* Log and alert when hardware decoding falls back to software mid-playback\n* Reload the avfoundation audio output when it restarts while paused\n* Keep the display link paused while the app is in the background\n* Open SwiftData and TipKit stores after didFinishLaunching on iOS",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa",
+          "size": 39795855,
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
       "name": "YouProEXTRA",
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "alibusut",
@@ -2829,6 +3037,17 @@
   ],
   "news": [
     {
+      "appID": "com.pxx917144686.App",
+      "title": "APP 3.0.2 · 01 Dec 2026",
+      "identifier": "APP-release-3.0.2",
+      "caption": "APP 3.0.2 is available.",
+      "date": "2026-12-01T05:14:10Z",
+      "tintColor": "#5394F7",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.0.2"
+    },
+    {
       "appID": "org.moviepilot.app",
       "title": "MoviePilot 2.0.18 · 30 Nov 2026",
       "identifier": "MoviePilot-release-v2.0.18",
@@ -2840,6 +3059,17 @@
       "url": "https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.0.18"
     },
     {
+      "appID": "com.ryan.anymex",
+      "title": "AnymeX 3.2.2 · 30 Nov 2026",
+      "identifier": "AnymeX-release-v3.2.2",
+      "caption": "AnymeX 3.2.2 is available.",
+      "date": "2026-11-30T20:03:43Z",
+      "tintColor": "#71717A",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AnymeX/images/news.png",
+      "notify": true,
+      "url": "https://github.com/RyanYuuki/AnymeX/releases/tag/v3.2.2"
+    },
+    {
       "appID": "app.aidoku.Aidoku",
       "title": "Aidoku 0.9.1 · 30 Nov 2026",
       "identifier": "Aidoku-release-v0.9.1",
@@ -2849,17 +3079,6 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Aidoku/images/news.png",
       "notify": true,
       "url": "https://github.com/Aidoku/Aidoku/releases/tag/v0.9.1"
-    },
-    {
-      "appID": "com.pxx917144686.App",
-      "title": "APP 3.0.1 · 30 Nov 2026",
-      "identifier": "APP-release-3.0.1",
-      "caption": "APP 3.0.1 is available.",
-      "date": "2026-11-30T17:23:42Z",
-      "tintColor": "#5394F7",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.0.1"
     },
     {
       "appID": "com.example.HermesEnabler",
@@ -2948,6 +3167,17 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/GhostRemote/images/news.webp",
       "notify": true,
       "url": "https://github.com/owngoal-dev/iGhostVT/releases/tag/v1.6.43-456"
+    },
+    {
+      "appID": "com.minh-ton.Reynard",
+      "title": "Reynard Browser 0.23.3 · 29 Nov 2026",
+      "identifier": "Reynard Browser-release-0.23.3",
+      "caption": "Reynard Browser 0.23.3 is available.",
+      "date": "2026-11-29T13:40:49Z",
+      "tintColor": "#FB3728",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Reynard-Browser/images/news.png",
+      "notify": true,
+      "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.23.3"
     },
     {
       "appID": "com.ligg.anime_flow",
@@ -3423,6 +3653,17 @@
       "url": "https://github.com/yaog6700-bit/Odysseus1/releases/tag/1.0.1"
     },
     {
+      "appID": "com.stremiox.app.native",
+      "title": "VortX 0.5.7 · 17 Nov 2026",
+      "identifier": "VortX-release-v0.5.7",
+      "caption": "VortX 0.5.7 is available.",
+      "date": "2026-11-17T04:41:28Z",
+      "tintColor": "#6030F0",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/VortX/images/news.png",
+      "notify": true,
+      "url": "https://github.com/VortXTV/VortX/releases/tag/v0.5.7"
+    },
+    {
       "appID": "io.github.vrcmteam.vrcm",
       "title": "VRCM 1.1.6 · 16 Nov 2026",
       "identifier": "VRCM-release-1.1.6",
@@ -3707,6 +3948,17 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/TDrive/images/news.webp",
       "notify": true,
       "url": "https://github.com/ndgthuan/tdrive/releases/tag/v3.1.9"
+    },
+    {
+      "appID": "stream.yattee.app",
+      "title": "Yattee 2.0.0-beta.278 · 31 Oct 2026",
+      "identifier": "Yattee-release-2.0.0-beta.278",
+      "caption": "Yattee 2.0.0-beta.278 is available.",
+      "date": "2026-10-31T19:49:09Z",
+      "tintColor": "#5B8DF5",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Yattee/images/news.png",
+      "notify": true,
+      "url": "https://github.com/yattee/yattee/releases/tag/2.0.0-beta.278"
     },
     {
       "appID": "cn.bobochang.sonar",
@@ -4027,6 +4279,17 @@
       "url": "https://github.com/dododook/AltGallery"
     },
     {
+      "appID": "app.ish.iSH",
+      "title": "iSH builds/813 · 22 Aug 2026",
+      "identifier": "iSH-release-builds/813",
+      "caption": "iSH builds/813 is available.",
+      "date": "2026-08-22T06:20:14Z",
+      "tintColor": "#111111",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ish-app/ish/releases/tag/builds/813"
+    },
+    {
       "appID": "io.github.johnny901901901.applesauce",
       "title": "Applesauce 0.4.2 · 15 Aug 2026",
       "identifier": "Applesauce-release-ios-v0.4.2",
@@ -4060,6 +4323,17 @@
       "url": "https://github.com/AhmedBafkir/DLiPA/releases/tag/v1.4"
     },
     {
+      "appID": "org.xbmc.kodi-ios",
+      "title": "Kodi 21.3-30209586308 · 26 Jul 2026",
+      "identifier": "Kodi-release-v21.3-30209586308",
+      "caption": "Kodi 21.3-30209586308 is available.",
+      "date": "2026-07-26T16:05:22Z",
+      "tintColor": "#83AFE2",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Kodi/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ohaiibuzzle/kodi-ios-ipa-builds/releases/tag/v21.3-30209586308"
+    },
+    {
       "appID": "com.example.joycomic",
       "title": "JoyComic 1.0.0 · 24 Jul 2026",
       "identifier": "JoyComic-release-v1.0.0",
@@ -4069,6 +4343,17 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/JoyComic/images/news.png",
       "notify": true,
       "url": "https://github.com/xiaoqi419/JoyComic/releases/tag/v1.0.0"
+    },
+    {
+      "appID": "MikeMichael225.qBitControl",
+      "title": "qBitControl release-1.4.1 · 23 Jul 2026",
+      "identifier": "qBitControl-release-release-1.4.1",
+      "caption": "qBitControl release-1.4.1 is available.",
+      "date": "2026-07-23T18:28:15Z",
+      "tintColor": "#449FFF",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Michael-128/qBitControl/releases/tag/release-1.4.1"
     },
     {
       "appID": "app.ehpanda",
@@ -4137,6 +4422,17 @@
       "url": "https://github.com/OatmealDome/dolphin-ios/releases/tag/v5.0.0b6"
     },
     {
+      "appID": "org.provenance-emu.provenance",
+      "title": "Provenance 3.3.0 · 14 Mar 2026",
+      "identifier": "Provenance-release-3.3.0",
+      "caption": "Provenance 3.3.0 is available.",
+      "date": "2026-03-14T02:17:44Z",
+      "tintColor": "#8A2BE2",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Provenance/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/3.3.0"
+    },
+    {
       "appID": "com.macxk.KMusic",
       "title": "KMusic 2.3.0 · 12 Mar 2026",
       "identifier": "KMusic-release-歌一刀2.3.0",
@@ -4146,6 +4442,28 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/KMusic/images/news.png",
       "notify": true,
       "url": "https://github.com/Mac-XK/KMusic/releases/tag/歌一刀2.3.0"
+    },
+    {
+      "appID": "com.chachirie.FlycastiOS",
+      "title": "Flycast iOS 1.0 · 22 Jan 2026",
+      "identifier": "Flycast iOS-release-v1.0",
+      "caption": "Flycast iOS 1.0 is available.",
+      "date": "2026-01-22T02:53:54Z",
+      "tintColor": "#9B54FD",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/images/news.png",
+      "notify": true,
+      "url": "https://github.com/chachillie/Flycast-iOS/releases/tag/v1.0"
+    },
+    {
+      "appID": "com.bluematter.qbitconnect",
+      "title": "qBitConnect 1.6.6 · 02 Nov 2025",
+      "identifier": "qBitConnect-release-v1.6.6",
+      "caption": "qBitConnect 1.6.6 is available.",
+      "date": "2025-11-02T13:53:14Z",
+      "tintColor": "#2196F3",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/images/news.png",
+      "notify": true,
+      "url": "https://github.com/RajnishOne/qbitconnect/releases/tag/v1.6.6"
     },
     {
       "appID": "lo.cafe.winston",

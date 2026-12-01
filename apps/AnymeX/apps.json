@@ -1,0 +1,42 @@
+{
+  "name": "AnymeX",
+  "subtitle": "AnymeX AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for AnymeX",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AnymeX/icon.png",
+  "website": "https://github.com/RyanYuuki/AnymeX",
+  "tintColor": "#71717A",
+  "apps": [
+    {
+      "name": "AnymeX",
+      "bundleIdentifier": "com.ryan.anymex",
+      "developerName": "RyanYuuki",
+      "subtitle": "动漫漫画多平台追踪客户端",
+      "localizedDescription": "AnymeX，开源跨平台动漫 / 漫画追踪客户端，支持 AniList、MyAnimeList 与 Simkl。发布包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AnymeX/icon.png",
+      "tintColor": "#71717A",
+      "versions": [
+        {
+          "version": "3.2.2",
+          "date": "2026-11-30T20:03:43Z",
+          "localizedDescription": "### 🆕 Changelog\n### 🌟 Features\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/57a2892e) remaining time toggle + orientation lock when lock mode is on by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/758d7a3c) new player engine (airplay, ios pip)  avplayer for ios, exo player for android by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/94f87aca) optional blur control for sheets and dialog by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/22d47e35) before and after full screen preview for shaders and colors by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/e3df4d46) full dns support for bridge as well by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/821c1c84) more translations by @maxcodl\n\n\n### 🔧 Bug Fixes & Improvements\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/413933c6) keyboard closing issue fix by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/b5219169) fixed black lines between images by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/7e1f13ef) fixed dc rpc issues by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/9665368b) fixed scanlator index mismatching issue on chapter section by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/883f1eae) fixed heart icon not updating immediately by @RyanYuuki\n\n\n### 🎨 Style Changes\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/cc355083) improved ui of episode tiles of all styles by @RyanYuuki\n\n\n### 🧹 Chores & Documentation\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/afe65236) bump version to v3.2.2 (patch release) by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/45348044) update bridge plugin ref by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/9274a661) ran dart fix by @RyanYuuki\n- [֍](https://github.com/RyanYuuki/AnymeX/commit/51f3ac45) update sideloading source by @ghost\n\n\n![Total Downloads](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/total?style=for-the-badge&label=TOTAL%20DOWNLOADS&labelColor=black&color=white) ![Current Release](https://img.shields.io/github/downloads/RyanYuuki/AnymeX/v3.2.2/total?style=for-the-badge&label=CURRENT%20RELEASE&labelColor=black&color=white)",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
+          "size": 88779730,
+          "minOSVersion": "13.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.ryan.anymex",
+      "title": "AnymeX 3.2.2 · 30 Nov 2026",
+      "identifier": "AnymeX-release-v3.2.2",
+      "caption": "AnymeX 3.2.2 is available.",
+      "date": "2026-11-30T20:03:43Z",
+      "tintColor": "#71717A",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AnymeX/images/news.png",
+      "notify": true,
+      "url": "https://github.com/RyanYuuki/AnymeX/releases/tag/v3.2.2"
+    }
+  ]
+}

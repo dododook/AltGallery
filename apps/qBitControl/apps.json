@@ -1,0 +1,47 @@
+{
+  "name": "qBitControl",
+  "subtitle": "qBitControl AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for qBitControl",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/icon.png",
+  "website": "https://github.com/Michael-128/qBitControl",
+  "tintColor": "#449FFF",
+  "apps": [
+    {
+      "name": "qBitControl",
+      "bundleIdentifier": "MikeMichael225.qBitControl",
+      "developerName": "Michael-128",
+      "subtitle": "qBittorrent 远程控制",
+      "localizedDescription": "qBitControl，开源 qBittorrent 远程客户端。添加种子、浏览文件、监控下载。CI 构建为 prerelease，这里只取正式版 qBitControl.ipa。包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/images/sc1.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/images/sc2.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/images/sc3.png"
+      ],
+      "tintColor": "#449FFF",
+      "versions": [
+        {
+          "version": "release-1.4.1",
+          "date": "2026-07-23T18:28:15Z",
+          "localizedDescription": "## 📊 Performance & Efficiency\r\n\r\n- **Reduced Data Usage:** Network traffic reduced by **93%** thanks to optimized data syncing.\r\n- **Smooth Charts:** Statistics charts now scroll continuously and smoothly instead of updating every two seconds.\r\n- **Responsive Progress Bars:** Progress indicators now feature fluid animations for a more natural feel.\r\n\r\n## 🛠️ Interface & Usability\r\n\r\n- **Custom Headers:** Specify custom HTTP headers for server connections—offering seamless support for reverse proxies and zero-trust networks (e.g., Cloudflare Access, Authelia).\r\n- **Reworked Server Addition:** Redesigned server setup and edit screens with an updated *Advanced* settings page and deferred saving.\r\n- **Limit Configuration:** Configure precise speed limits, seeding time limits, and share ratios for individual torrents directly in-app.\r\n- **Cleaner Torrent List:** Torrent rows now adapt dynamically to show the most relevant details depending on whether a transfer is downloading, seeding, or paused.\r\n- **Repositioned Add Button:** Moved the \"Add Torrent\" button to the toolbar for cleaner, more intuitive access.\r\n- **Offline Banner:** A clear overlay banner now appears whenever your connection drops.\r\n- **In-App Logs:** Added a built-in log viewer to review and easily share system events directly inside the app.\r\n\r\n## 🐛 Fixes & Refinements\r\n\r\n- **Self-Signed Certificate Support:** Full support for untrusted and self-signed SSL certificates, making it easier to connect to home-hosted servers.\r\n- **Stable RSS Downloads:** Fixed an issue in the RSS view where tapping a row to download a torrent caused the confirmation sheet to glitch and reopen unexpectedly.\r\n- **Connection Timeouts:** Implemented strict network timeouts to prevent the app from hanging indefinitely on the launch screen if a server is unresponsive.\r\n- **Clearer Error Alerts:** If adding a `.torrent` file or magnet link fails, a clear error message now pops up explaining what went wrong.",
+          "downloadURL": "https://github.com/Michael-128/qBitControl/releases/download/release-1.4.1/qBitControl.ipa",
+          "size": 4777720,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "MikeMichael225.qBitControl",
+      "title": "qBitControl release-1.4.1 · 23 Jul 2026",
+      "identifier": "qBitControl-release-release-1.4.1",
+      "caption": "qBitControl release-1.4.1 is available.",
+      "date": "2026-07-23T18:28:15Z",
+      "tintColor": "#449FFF",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitControl/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Michael-128/qBitControl/releases/tag/release-1.4.1"
+    }
+  ]
+}

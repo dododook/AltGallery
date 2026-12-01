@@ -1,0 +1,42 @@
+{
+  "name": "Kodi",
+  "subtitle": "Kodi AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for Kodi",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Kodi/icon.png",
+  "website": "https://github.com/ohaiibuzzle/kodi-ios-ipa-builds",
+  "tintColor": "#83AFE2",
+  "apps": [
+    {
+      "name": "Kodi",
+      "bundleIdentifier": "org.xbmc.kodi-ios",
+      "developerName": "Kodi Team",
+      "subtitle": "Kodi 媒体中心 iOS 构建",
+      "localizedDescription": "Kodi，GPL 开源媒体中心。此条目跟踪 ohaiibuzzle 的 GitHub Actions iOS IPA 自动构建，非 Kodi 官方签名包。发布包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Kodi/icon.png",
+      "tintColor": "#83AFE2",
+      "versions": [
+        {
+          "version": "21.3-30209586308",
+          "date": "2026-07-26T16:05:22Z",
+          "localizedDescription": "Kodi iOS 21.3 release created from Kodi.tv deb package.",
+          "downloadURL": "https://github.com/ohaiibuzzle/kodi-ios-ipa-builds/releases/download/v21.3-30209586308/Kodi-iOS.ipa",
+          "size": 214057605,
+          "minOSVersion": "13.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "org.xbmc.kodi-ios",
+      "title": "Kodi 21.3-30209586308 · 26 Jul 2026",
+      "identifier": "Kodi-release-v21.3-30209586308",
+      "caption": "Kodi 21.3-30209586308 is available.",
+      "date": "2026-07-26T16:05:22Z",
+      "tintColor": "#83AFE2",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Kodi/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ohaiibuzzle/kodi-ios-ipa-builds/releases/tag/v21.3-30209586308"
+    }
+  ]
+}

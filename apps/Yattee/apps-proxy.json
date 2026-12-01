@@ -1,0 +1,42 @@
+{
+  "name": "Yattee",
+  "subtitle": "Yattee AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for Yattee",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Yattee/icon.png",
+  "website": "https://github.com/yattee/yattee",
+  "tintColor": "#5B8DF5",
+  "apps": [
+    {
+      "name": "Yattee",
+      "bundleIdentifier": "stream.yattee.app",
+      "developerName": "Yattee",
+      "subtitle": "隐私向视频播放器",
+      "localizedDescription": "Yattee，AGPL-3.0 开源视频客户端。通过 Invidious、Piped 或自建 Yattee Server 观看 YouTube，支持 PiP、后台音频、SponsorBlock 与下载。当前发布为 2.0 beta，包未签名，需自行签名。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Yattee/icon.png",
+      "tintColor": "#5B8DF5",
+      "versions": [
+        {
+          "version": "2.0.0-beta.278",
+          "date": "2026-10-31T19:49:09Z",
+          "localizedDescription": "## What's Changed\n\n### Bug fixes\n* Log and alert when hardware decoding falls back to software mid-playback\n* Reload the avfoundation audio output when it restarts while paused\n* Keep the display link paused while the app is in the background\n* Open SwiftData and TipKit stores after didFinishLaunching on iOS",
+          "downloadURL": "https://gh-proxy.com/https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa",
+          "size": 39795855,
+          "minOSVersion": "18.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "stream.yattee.app",
+      "title": "Yattee 2.0.0-beta.278 · 31 Oct 2026",
+      "identifier": "Yattee-release-2.0.0-beta.278",
+      "caption": "Yattee 2.0.0-beta.278 is available.",
+      "date": "2026-10-31T19:49:09Z",
+      "tintColor": "#5B8DF5",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Yattee/images/news.png",
+      "notify": true,
+      "url": "https://github.com/yattee/yattee/releases/tag/2.0.0-beta.278"
+    }
+  ]
+}

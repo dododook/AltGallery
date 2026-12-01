@@ -1,0 +1,47 @@
+{
+  "name": "Flycast iOS",
+  "subtitle": "Flycast iOS AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for Flycast iOS",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/icon.png",
+  "website": "https://github.com/chachillie/Flycast-iOS",
+  "tintColor": "#9B54FD",
+  "apps": [
+    {
+      "name": "Flycast iOS",
+      "bundleIdentifier": "com.chachirie.FlycastiOS",
+      "developerName": "chachillie",
+      "subtitle": "Dreamcast / Naomi 模拟器",
+      "localizedDescription": "Flycast iOS，GPL-2.0 开源 Dreamcast、Naomi 与 Atomiswave 模拟器的 iOS 构建。官方 flyinghead 发行已不再附带 IPA，这里跟踪 chachillie 的 iOS 包。发布包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/images/screenshot1.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/images/screenshot2.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/images/screenshot3.png"
+      ],
+      "tintColor": "#9B54FD",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-01-22T02:53:54Z",
+          "localizedDescription": "TXM and Non-TXM devices tested and working with iOS26. \r\n- **[StikDebug 2.3.7](https://github.com/StephenDev0/StikDebug/releases/tag/2.3.7)** (required for debugging)\r\n-   - Flycast-iOS automatically routes to the correct .js",
+          "downloadURL": "https://github.com/chachillie/Flycast-iOS/releases/download/v1.0/Flycast-iOS.ipa",
+          "size": 8292812,
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.chachirie.FlycastiOS",
+      "title": "Flycast iOS 1.0 · 22 Jan 2026",
+      "identifier": "Flycast iOS-release-v1.0",
+      "caption": "Flycast iOS 1.0 is available.",
+      "date": "2026-01-22T02:53:54Z",
+      "tintColor": "#9B54FD",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Flycast-iOS/images/news.png",
+      "notify": true,
+      "url": "https://github.com/chachillie/Flycast-iOS/releases/tag/v1.0"
+    }
+  ]
+}

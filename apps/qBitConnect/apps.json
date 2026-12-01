@@ -1,0 +1,47 @@
+{
+  "name": "qBitConnect",
+  "subtitle": "qBitConnect AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for qBitConnect",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/icon.png",
+  "website": "https://github.com/RajnishOne/qbitconnect",
+  "tintColor": "#2196F3",
+  "apps": [
+    {
+      "name": "qBitConnect",
+      "bundleIdentifier": "com.bluematter.qbitconnect",
+      "developerName": "Rajnish Sharma",
+      "subtitle": "qBittorrent 远程客户端",
+      "localizedDescription": "qBitConnect，开源跨平台 qBittorrent 远程客户端。通过磁力链接或种子文件管理下载。发布包未签名，需自行签名。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/images/1.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/images/2.png",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/images/3.png"
+      ],
+      "tintColor": "#2196F3",
+      "versions": [
+        {
+          "version": "1.6.6",
+          "date": "2025-11-02T13:53:14Z",
+          "localizedDescription": "This release includes:\n• Minor improvements and bug fixes\n• UI Enhancements",
+          "downloadURL": "https://github.com/RajnishOne/qbitconnect/releases/download/v1.6.6/qBitConnect.ipa",
+          "size": 11798221,
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.bluematter.qbitconnect",
+      "title": "qBitConnect 1.6.6 · 02 Nov 2025",
+      "identifier": "qBitConnect-release-v1.6.6",
+      "caption": "qBitConnect 1.6.6 is available.",
+      "date": "2025-11-02T13:53:14Z",
+      "tintColor": "#2196F3",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/qBitConnect/images/news.png",
+      "notify": true,
+      "url": "https://github.com/RajnishOne/qbitconnect/releases/tag/v1.6.6"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "iSH",
+  "subtitle": "iSH AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for iSH",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/icon.png",
+  "website": "https://github.com/ish-app/ish",
+  "tintColor": "#111111",
+  "apps": [
+    {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "Theodore Dubois",
+      "subtitle": "iOS 上的 Linux shell",
+      "localizedDescription": "iSH，开源 usermode x86 模拟器，在 iPhone / iPad 上本地运行 Linux shell 环境。每日构建以 prerelease 发布，包未签名，需自行签名。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/icon.png",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/images/front.png"
+      ],
+      "tintColor": "#111111",
+      "versions": [
+        {
+          "version": "builds/813",
+          "date": "2026-08-22T06:20:14Z",
+          "localizedDescription": "Automated daily build",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
+          "size": 4602446,
+          "minOSVersion": "12.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "app.ish.iSH",
+      "title": "iSH builds/813 · 22 Aug 2026",
+      "identifier": "iSH-release-builds/813",
+      "caption": "iSH builds/813 is available.",
+      "date": "2026-08-22T06:20:14Z",
+      "tintColor": "#111111",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ish-app/ish/releases/tag/builds/813"
+    }
+  ]
+}
