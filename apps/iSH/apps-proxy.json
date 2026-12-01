@@ -20,7 +20,7 @@
       "versions": [
         {
           "version": "builds/813",
-          "date": "2026-08-22T06:20:14Z",
+          "date": "2026-08-22T06:20:17Z",
           "localizedDescription": "Automated daily build",
           "downloadURL": "https://gh-proxy.com/https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
           "size": 4602446,
@@ -35,7 +35,7 @@
       "title": "iSH builds/813 · 22 Aug 2026",
       "identifier": "iSH-release-builds/813",
       "caption": "iSH builds/813 is available.",
-      "date": "2026-08-22T06:20:14Z",
+      "date": "2026-08-22T06:20:17Z",
       "tintColor": "#111111",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/images/news.png",
       "notify": true,

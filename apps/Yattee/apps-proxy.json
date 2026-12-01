@@ -17,7 +17,7 @@
       "versions": [
         {
           "version": "2.0.0-beta.278",
-          "date": "2026-10-31T19:49:09Z",
+          "date": "2026-10-31T19:49:17Z",
           "localizedDescription": "## What's Changed\n\n### Bug fixes\n* Log and alert when hardware decoding falls back to software mid-playback\n* Reload the avfoundation audio output when it restarts while paused\n* Keep the display link paused while the app is in the background\n* Open SwiftData and TipKit stores after didFinishLaunching on iOS",
           "downloadURL": "https://gh-proxy.com/https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa",
           "size": 39795855,
@@ -32,7 +32,7 @@
       "title": "Yattee 2.0.0-beta.278 · 31 Oct 2026",
       "identifier": "Yattee-release-2.0.0-beta.278",
       "caption": "Yattee 2.0.0-beta.278 is available.",
-      "date": "2026-10-31T19:49:09Z",
+      "date": "2026-10-31T19:49:17Z",
       "tintColor": "#5B8DF5",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Yattee/images/news.png",
       "notify": true,
