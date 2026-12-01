@@ -1,0 +1,47 @@
+# altgen config for the IPA Decrypt AltStore source.
+# IPA from Re13orn/IPA-Decrypt releases (IPA-Decrypt-iOS-X.Y.Z-unsigned.ipa).
+# GitHub tags mix iOS and macOS packages, so the iOS version is taken from
+# the asset filename (tag v1.2.1 ships iOS 1.1.1).
+# No project AltStore source; fields taken from README and Xcode project.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "Re13orn/IPA-Decrypt"
+
+[source]
+name = "IPA Decrypt"
+subtitle = "IPA Decrypt AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for IPA Decrypt"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/IPA-Decrypt/icon.png"
+website = "https://github.com/Re13orn/IPA-Decrypt"
+tint_color = "#5B4BB5"
+
+[app]
+name = "IPA Decrypt"
+bundle_identifier = "local.ipalab.app"
+developer_name = "Re13orn"
+subtitle = "下载并解密 App Store / TestFlight IPA"
+description = "IPA Decrypt，GPL-3.0 开源工具。用自己的账户搜索、下载 App Store 与 TestFlight 应用，并导出解密 IPA，支持历史版本。发布包未签名，需自行签名。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/IPA-Decrypt/icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/IPA-Decrypt/images/ios-search.png",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/IPA-Decrypt/images/ios-app-details.png",
+]
+tint_color = "#5B4BB5"
+min_os_version = "16.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Releases also ship a macOS DMG and source zip; only take the iOS IPA.
+asset_pattern = "^IPA-Decrypt-iOS-.*-unsigned\\.ipa$"
+# Tag is the combined release (v1.2.1); the iOS app version is in the filename.
+version_pattern = "IPA-Decrypt-iOS-([0-9.]+)-unsigned\\.ipa$"
+version_source = "filename"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/IPA-Decrypt/images/news.png"
+
+[output]
+path = "apps.json"

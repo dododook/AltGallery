@@ -49,6 +49,9 @@ Riley Testut 的官方侧载商店，2.3 起支持远程 AltServer。
 ### <a href="https://github.com/Apollo-Reborn/Apollo-Reborn"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Apollo-Reborn/icon.png" alt="Apollo Reborn icon" width="24" align="top"> Apollo Reborn</a>
 A community-maintained iOS tweak that keeps Apollo for Reddit working after its June 2023 shutdown.
 
+### <a href="https://github.com/pxx917144686/APP"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/APP/icon.png" alt="APP icon" width="24" align="top"> APP</a>
+开源侧载工具：用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。
+
 ### <a href="https://github.com/0xjohnnydev/Applesauce"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Applesauce/icon.webp" alt="Applesauce icon" width="24" align="top"> Applesauce</a>
 一款好玩的 iOS 模拟器——无需越狱即可在 iOS 15+ 上运行受支持的 32 位 iPhone 游戏，但每次启动都需要 JIT。
 
@@ -81,6 +84,9 @@ A native ARM64 PlayStation 2 emulator for iOS and iPadOS, forked from PCSX2.
 
 ### <a href="https://github.com/mengangs/Cloudn"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Cloudn/icon.png" alt="Cloudn icon" width="24" align="top"> Cloudn</a>
 开源网盘与短视频解析下载器，粘贴链接即可本地解析并高速下载。
+
+### <a href="https://github.com/boierito/Crumb"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Crumb/icon.png" alt="Crumb icon" width="24" align="top"> Crumb</a>
+开源 App Store 下载器，用自己的 Apple ID 搜索、选择版本并导出 IPA，无需越狱。
 
 ### <a href="https://github.com/d2r-mobile/d2r-mobile"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/D2RMobile/icon.webp" alt="D2R Mobile icon" width="24" align="top"> D2R Mobile</a>
 在 iPhone 和 iPad 上玩《暗黑破坏神 II：狱火重生》——离线运行，支持触屏或手柄，自备 Switch 游戏文件。
@@ -150,6 +156,9 @@ iOS 27 MobileGestalt 编辑器，支持地区代码、设备预设与备份。
 
 ### <a href="https://github.com/kuscholar/iDeck"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/iDeck/icon.png" alt="iDeck icon" width="24" align="top"> iDeck</a>
 通过 Madeira 在 iPhone / iPad 上运行 Steam Big Picture 和兼容的 Windows 游戏。
+
+### <a href="https://github.com/Re13orn/IPA-Decrypt"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/IPA-Decrypt/icon.png" alt="IPA Decrypt icon" width="24" align="top"> IPA Decrypt</a>
+开源工具，用自己的账户下载并解密 App Store / TestFlight IPA，支持历史版本。
 
 ### <a href="https://github.com/mengangs/ipadn"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/iPadn/icon.png" alt="iPadn icon" width="24" align="top"> iPadn</a>
 开源 App Store 客户端，用自己的 Apple 账号搜索、下载已购应用与历史版本。

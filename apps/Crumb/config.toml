@@ -1,0 +1,38 @@
+# altgen config for the Crumb AltStore source.
+# IPA from boierito/Crumb releases (Crumb-Release.ipa).
+# No project AltStore source; fields taken from README and Xcode project.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "boierito/Crumb"
+
+[source]
+name = "Crumb"
+subtitle = "Crumb AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for Crumb"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Crumb/icon.png"
+website = "https://github.com/boierito/Crumb"
+tint_color = "#30D0F0"
+
+[app]
+name = "Crumb"
+bundle_identifier = "com.certlium.crumb"
+developer_name = "boierito"
+subtitle = "App Store IPA 下载与版本选择"
+description = "Crumb，基于 WaffleStore 与 ipatool 的开源 App Store 下载器。用自己的 Apple ID 搜索应用、选择版本并导出 IPA，无需越狱或 JIT。发布包未签名，需自行签名。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Crumb/icon.png"
+tint_color = "#30D0F0"
+min_os_version = "16.4"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Releases also ship Crumb-Debug.ipa; only take the Release IPA.
+asset_pattern = "^Crumb-Release\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Crumb/images/news.png"
+
+[output]
+path = "apps.json"

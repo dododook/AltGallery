@@ -1,0 +1,8 @@
+# render_news.py config: python3 templates/render_news.py --out apps/IPA-Decrypt
+
+name = "IPA Decrypt"
+tagline = "Download and\ndecrypt IPAs"
+
+[colors]
+tint = "#5B4BB5"
+tint_alt = "#F5C14A"

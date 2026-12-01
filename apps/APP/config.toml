@@ -1,0 +1,43 @@
+# altgen config for the APP AltStore source.
+# IPA from pxx917144686/APP releases (APP_X.Y.Z.ipa).
+# No project AltStore source; fields taken from README and Xcode project.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "pxx917144686/APP"
+
+[source]
+name = "APP"
+subtitle = "APP AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for APP"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/icon.png"
+website = "https://github.com/pxx917144686/APP"
+tint_color = "#5394F7"
+
+[app]
+name = "APP"
+bundle_identifier = "com.pxx917144686.App"
+developer_name = "pxx917144686"
+subtitle = "设备上签名、下载与安装 IPA"
+description = "APP，Unlicense 开源侧载工具。用自己的 Apple ID 搜索 App Store、下载 IPA，并在设备上签名安装。发布包未签名，签名时需同时签 Widget 与匹配的 App Group。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/images/login.png",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/images/store.png",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/images/install.png",
+]
+tint_color = "#5394F7"
+min_os_version = "17.4"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Releases also ship APP.zip and delta patches; only take APP_X.Y.Z.ipa.
+asset_pattern = "^APP_.*\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/images/news.png"
+
+[output]
+path = "apps.json"
