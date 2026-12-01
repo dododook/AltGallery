@@ -1,0 +1,8 @@
+# render_news.py config: python templates/render_news.py --out apps/Coda
+
+name = "Coda"
+tagline = "多平台原生音乐客户端"
+
+[colors]
+tint = "#EC4949"
+tint_alt = "#EC4949"

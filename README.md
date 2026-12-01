@@ -88,6 +88,9 @@ A native ARM64 PlayStation 2 emulator for iOS and iPadOS, forked from PCSX2.
 ### <a href="https://github.com/mengangs/Cloudn"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Cloudn/icon.png" alt="Cloudn icon" width="24" align="top"> Cloudn</a>
 开源网盘与短视频解析下载器，粘贴链接即可本地解析并高速下载。
 
+### <a href="https://github.com/Wow-CaiCai/Coda"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Coda/icon.png" alt="Coda icon" width="24" align="top"> Coda</a>
+原生 SwiftUI 多平台音乐客户端，同一界面搜索、收藏、播放网易云、QQ、酷狗、汽水与波点。
+
 ### <a href="https://github.com/boierito/Crumb"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Crumb/icon.png" alt="Crumb icon" width="24" align="top"> Crumb</a>
 开源 App Store 下载器，用自己的 Apple ID 搜索、选择版本并导出 IPA，无需越狱。
 
