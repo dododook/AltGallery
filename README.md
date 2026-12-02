@@ -157,6 +157,9 @@ iOS 27 MobileGestalt 编辑器，支持地区代码、设备预设与备份。
 ### <a href="https://github.com/Yoroin/GlobalRefresh-PiP"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/GlobalRefresh/icon.webp" alt="GlobalRefresh icon" width="24" align="top"> GlobalRefresh</a>
 基于 iOS 画中画的悬浮窗高刷辅助工具——后台保活与完全隐藏，适配 iOS 15–27。
 
+### <a href="https://github.com/81199000/GuoDuo"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/GuoDuo/icon.png" alt="GuoDuo icon" width="24" align="top"> GuoDuo</a>
+开源红果短剧客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。
+
 ### <a href="https://github.com/pookjw/HermesEnabler"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/HermesEnabler/icon.png" alt="HermesEnabler icon" width="24" align="top"> HermesEnabler</a>
 给任意 Apple Watch 开启 Hermès / Ultra 表盘，以及显示、传感器与 Siri 调整。需要 watchOS 27.0–27.3 beta 1。
 
