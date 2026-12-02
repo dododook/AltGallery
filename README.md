@@ -109,6 +109,9 @@ A native ARM64 PlayStation 2 emulator for iOS and iPadOS, forked from PCSX2.
 ### <a href="https://github.com/OatmealDome/dolphin-ios"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/DolphiniOS/icon.png" alt="DolphiniOS icon" width="24" align="top"> DolphiniOS</a>
 Dolphin for iOS, reborn — a GameCube and Wii emulator for iPhone and iPad.
 
+### <a href="https://github.com/81199000/DouDuo"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/DouDuo/icon.png" alt="DouDuo icon" width="24" align="top"> DouDuo</a>
+开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。
+
 ### <a href="https://github.com/MaftyManicEMU/DukeX"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/DukeX/icon.png" alt="DukeX icon" width="24" align="top"> DukeX</a>
 Original Xbox emulation for iOS, built from xemu with a native Swift interface.
 
