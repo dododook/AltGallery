@@ -301,11 +301,11 @@
       "tintColor": "#3CAEFF",
       "versions": [
         {
-          "version": "nightly-20261129",
-          "date": "2026-11-29T17:28:13Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- No notable changes since the last nightly.\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261128...c727c2d13c973a8144cf5abfb553b060d0c90d01",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261129/ARMSX2-nightly-20261129-c727c2d13c-iOS-arm64.ipa",
-          "size": 41401946,
+          "version": "nightly-20261202",
+          "date": "2026-12-02T06:19:40Z",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- OSD: ARMSX2 3.0 on Android\n- Android: a pause asked for while a game boots is kept\n- Android: notifications wait while the game is paused\n- PS2 Mode: Delete for imported songs and videos\n- About: the licenses test counts FFmpeg's entry\n- About: FFmpeg in the third-party licenses\n- Controller Preview: the readings beside the pad on a wide screen\n- Controller Preview: a screen of its own, from Settings > Controls and the quick menu\n- Controller Preview: PS2 Mode's page fits on one screen\n- PS2 Mode: Icon in the in-game menu, under Transparent\n- PS2 Mode: the saves' icons carry on under a save's Information; an album's stand-in room in its colour\n- Controller Preview: holding B leaves PS2 Mode's page; the hold counts the button mapped to Circle\n- PS2 Mode: an album opens without a flash of black\n- Icons: an icon loaded once is kept a while, so one drawn again shows at once\n- PS2 Mode: Transparent in the in-game menu, under Restart\n- Controls: Settings > Controls opens the Controller Preview too\n- PS2 Mode: Time Notation, Date Notation and Aspect Ratio stand under Use Device Time; one Language\n- PS2 Mode: the Controls tab ends with the Controller Preview too\n- PS2 Mode: a settings tab opens without a flash of its name or of the cubes\n- Controller Preview: drawn with the on-screen controls' own art, and in PS2 Mode\n- PS2 Mode: Leave the Browser? asks first; Browser Settings can turn it off\n- PS2 Mode: a save's Information stands on its card's saves however it is opened, out to the edges in Full Screen\n- Android(controls): add live controller preview panel\n- Remote Play: offers and answers go out after the usual four seconds again\n- PS2 Mode: Format now? takes a tap on Yes or No\n- PS2 Mode: the DVD player's video shaders look up Vulkan 1.1's functions, so the Android 8 build links\n- Remote Play: the router search's comments give how long it takes\n- Remote Play: the first online invite after the app starts carries the router's port too\n- PS2 Mode: Arabic and Persian read right to left, their letters joined\n- PS2 Mode: its on-screen keyboard never mirrors either\n- PS2 Mode: its screens never mirror, whatever language the app or the phone reads in\n- Android: the layout reads the way ARMSX2's language reads, not the phone's\n- Touch controls: a tap on an on-screen stick can click it (L3 / R3)\n- PS2 Mode: a dialog stands on a cleared screen; the page's own items fade out under it\n- PS2 Mode: the memory card import's Replace / Keep both and slot prompts as the console's dialog\n- Memory Cards: an import named as a card already here asks Replace or Keep both, and a new card offers its slots\n- PS2 Mode: Menu Style, System Configuration's lists several settings at a time; Apply & Restart only in a game\n- PS2 Mode: a grid's name in the in-game menu starts after START Resume\n- PS2 Mode: Copy, Delete and Format as the BIOS does them; Version Information beside the orbs\n- PS2 Mode: CD track cubes wear the album cover, the playing track goes on when reopened, Now Playing line\n- Arcade: a light gun game's test menu enters with Cross or Square\n- PS2 Mode: Album Covers switches, Change Cover, resume from any spot; a solid color library background\n- Arcade: Service, and the test menu's Up and Down, reach a light gun game on Android\n- PS2 Mode: song titles and album covers on the CD Player; Screen Mode, Aspect Ratio and resume on the DVD player\n- PS2 Mode: the Browser fades out whole from its Memory Card/Media page; a memory card's sound heard\n- PS2 Mode: AVI, WMV, VOB and films with AC3 or DTS sound on the DVD player; ALAC, AIFF and WMA on the CD Player\n- PS2 Mode: the Browser's memory card page is Memory Card/Media\n- Second screen: a new game's title until its cover arrives\n- Credit LuK1337 in code for PRs #1089, #1090 and #1092\n- Android: match OSD FPS on second screen FPS tile\n- Android: show second screen cover title only as fallback\n- Android: top-align second screen tiles\n- PS2 Mode: RetroArch shaders on the DVD player, its Setup as the console draws it\n- PS2 Mode: the CD Player and a DVD player, the discs beside the memory cards\n- Android: draw the folder icon instead of a font character\n- PS2 Mode: the menu orbs' trails add up and fade as the BIOS's do\n- PS2 Mode: a new game's block hangs still in the startup, as the BIOS draws it\n- PS2 Mode: Full Screen, the startup's towers and Clock Adjustment\n- PS2 Mode: the picture lands on its pixels on Mali and PowerVR\n- PS2 Mode: the way out holds the stick back and leaves the volume keys alone\n- Friends: the pad reaches the friends list\n- Second screen: cold-start retries start over each time and wait longer\n- Credit LuK1337 in code for PR #1088\n- Android: retry second screen panel on cold start\n- Remote Play: online offers and answers wait for the address the internet sees; each attempt logged\n- PS2 Mode: touch after rotating, the in-game menu's settings, safer card changes, less work per frame\n- Gallery leaves the resources folder alone; Remote Play joins by IPv6; shader changes redraw once\n- PS2 Mode: the game's icon and Dynamic colour in its in-game menu; the second screen in the Browser's colour\n- PS2 Mode: taps judged on the rows as they are, stepped values shown as they change, the second screen in PS2 Mode's look\n- PS2 Mode: rows open out under a finger; START Resume on the in-game menu\n- PS2 Mode in-game menu: icon clear of the names, taps on the letters, Back closes where it is, the Browser's colour\n- PS2 Mode: the in-game menu without its Options list, the game's icon on every list\n- In-game menu keeps its place for the pad; shader parameters change the paused frame live\n- PS2 Mode: one System Configuration in the in-game menu\n- PS2 Mode test16: the save's Information as the BIOS lays it out, a way to close the app, Version's way out\n- PS2 Mode: translate the file browser's Other location and all-files prompt\n- PS2 Mode test15: no tunnel under the main menu's orbs at rest\n- PS2 Mode test14: the menu's tunnel, its tint and the veil in the GS's whole steps\n- PS2 Mode test13: the orbs' glow and the softening in the GS's whole steps\n- PS2 Mode test12: the orbs set by the clock as the BIOS sets them, the boot's lights to the fade\n- PS2 Mode test10: the orbs' glow as the GS sees it, the music as the BIOS keeps it, the card's own sound\n- Covers: choose where they download from, and read the covers folder as desktop PCSX2 does (#1086)\n- PS2 Mode test9: orb trails added as the BIOS's are, 3D Memory Cards, music that keeps its place, 4:3\n- PS2 Mode test8: Color Cycle crash, clean hand-overs, battery in the top bar\n- PS2 Mode test7: the Browser's memory cards in 3D, flown into and back out of as the BIOS does\n- PS2 Mode test6: Browser settings page, save Information, softer orbs, System Configuration way out\n- PS2 Mode: a memory card's free space; icon download failures told once\n- PS2 Mode: memory cards flown into, covers, and the test3 round\n- Online Icons: ask again for icons the server turned away\n- PS2 Mode: the scene's images checked against what was uploaded\n- PS2 Mode: the in-game menu fills the screen and keeps its screens\n- PS2 Mode: Copy and Delete a memory card's saves in the Browser\n- PS2 Mode: sharp, full-screen scene; the Browser's way in and out\n- PS2 Mode: the BIOS's own music and sounds, never the app's\n- PS2 Mode: BIOS sounds play at their own pitch\n- PS2 Mode: the drawer shows the menu's ring of orbs\n- PS2 Mode: leave it the way a console is switched between systems\n- PS2 Mode: the boot, the menu and System Configuration's entry as the BIOS draws them\n- PS2 Mode: the menu's orbs as the BIOS moves them\n- Icons: an optional eye distance for perspective; the Browser's cards seen as the BIOS sees them\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261128...b97f4f1e499da20c6a4e979a9340c26929ea7685",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261202/ARMSX2-nightly-20261202-b97f4f1e49-iOS-arm64.ipa",
+          "size": 41401936,
           "minOSVersion": "17.0"
         }
       ]
@@ -677,6 +677,28 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
           "size": 17963367,
           "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad",
+      "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DouDuo/icon.png",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DouDuo/images/hero.png"
+      ],
+      "tintColor": "#FE2C55",
+      "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2026-12-01T13:03:04Z",
+          "localizedDescription": "# DouDuo 2.0.5 · 直播发言更稳 · 图文音乐可暂停 · 横屏右侧栏不再顶出屏幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 直播\n- **发言更稳**：消息直接发出去，不再依赖网页输入框。没登录会直接提示；直播间还没连上时先排队，连上后自动发出。\n\n## 图文\n- **背景音乐单击可暂停**；没有单独配乐的图文，用作品原声播放。\n- 照片和背景音乐提前加载，翻到就能看、能听。\n\n## 分享\n- 分享给好友时好友列表出得更快；列表来得晚也会补上，不会混进上一条作品的结果。\n\n## 登录\n- 抖音要求二次验证时，会显示官方的验证页面，按提示完成就能登录。\n\n## 界面\n- 横屏且屏幕较矮时，右侧按钮列收紧，不再顶出屏幕；外屏横屏、摄像头在下方时，右侧栏也跟着下移。\n- 宽屏下视频设置和分享面板居中显示。\n- 默认和简洁模式点赞时有轻微震动。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n## 验证\n- 作者在 iPhone Duo 和 iPhone Air 上真机验证过。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v2.0.5/DouDuo-2.0.5-unsigned.ipa",
+          "size": 21986304,
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -1324,11 +1346,11 @@
       "tintColor": "#45A992",
       "versions": [
         {
-          "version": "3.1.3",
-          "date": "2026-11-25T02:28:50Z",
-          "localizedDescription": "### 修复\n\n- 修复点全屏后画面有时缩到左下角并越出边界、必须退出再进一次才恢复的问题\n- 修复在 Bangumi 上标记单集看过失败时只说一句「失败」、看不出原因的问题，现在会说明是令牌失效、单集不存在还是番剧未收藏\n- 修复时间表滑到底后大量过滤或切换排序时整页空白的问题\n- 修复番剧详情页的验证码弹窗在大字号或横屏下撑满整屏的问题，现在限制在半屏高度、内容可滚动\n- 修复截图偶发失败：`screenshot-raw` 取不到帧时先在 GPU 侧按片源分辨率读回，不再为此切换解码器\n\n### 优化\n\n- 横屏播放页的进度条改用独立布局，与时间显示对齐更整齐\n- 弹幕：屏蔽规则预编译复用、轨道判定提速，无弹幕时段降低刷新频率，高密度弹幕下更省电\n- 追番页只按需加载可视区封面，之后 15 张提前预取，滚动更顺\n- 下载重试改为 0.5 秒 → 1.5 秒 → 3 秒的退避；App 被强杀后重开也能按已下载的分片恢复进度\n- 云同步内容没有变化时不再重复上传，上传过程中的提示会分阶段显示进度\n- 更新提醒的封面改为复用同一张图，不再为每条提醒重复准备\n- 图片搜索选图后改为后台压缩再上传，选择大图时不再卡顿\n- 日志缓冲改为固定容量的环形结构，长时间使用后内存占用更稳定\n\n### 已知问题\n\n- 部分番剧的详情页侧滑退出无法打断，按钮悬空慢淡出。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>",
-          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.3/Kazumi_ios_v3.1.3_no_sign.ipa",
-          "size": 21572090,
+          "version": "3.1.4",
+          "date": "2026-12-02T05:39:07Z",
+          "localizedDescription": "### 推荐页\n\n- 主视觉改为可循环的 Cover Flow，突出当前封面并展示相邻封面，适配窄屏、横竖屏和 Duo/iPad 布局，支持系统的「减弱动态效果」设置\n- 优化封面尺寸、倒影、简介和播放入口；切换页面或转屏后重新校准轮播位置，避免转场错位\n- 调整货架布局和排序，主轮播扩至最多 10 部，并加入缓存、下拉刷新和收藏标记\n\n### 时间表与追番页\n\n- 时间表改用原生季度菜单，筛选集中到同一入口；快速切季时只应用最后一次选择，避免较早的缓存或网络结果覆盖当前列表，刷新失败时保留已有内容\n- 手动补番仅加入本季；查看往季时保留该季官方条目和手动设置的播出星期。首屏对齐所选日期，转屏后重新校准分页位置\n- 追番页的分类、排序、搜索和同步控件随列表滚动，标题由系统导航栏适配常规与窄窗口\n\n### 其他修正与回归\n\n- 修正播放器的 AniSkip 进度标记；验证页现在会等 WebKit 完成 Cookie 清理后再加载\n- 更新推荐页、时间表和追番页截图；PR 与发版工作流升级至 `actions/cache@v5`，仅改文档或截图的 PR 不再触发构建\n- 新增回归用例，覆盖推荐页轮播、布局和缓存，以及时间表切季、刷新失败和手动补番范围\n\n### 已知问题\n\n- 部分番剧的详情页侧滑退出无法打断，按钮悬空慢淡出。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>",
+          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.4/Kazumi_ios_v3.1.4_no_sign.ipa",
+          "size": 21577359,
           "minOSVersion": "26.0"
         }
       ]
@@ -2348,11 +2370,11 @@
       "tintColor": "#C96FAD",
       "versions": [
         {
-          "version": "4.2.0",
-          "date": "2026-11-25T22:41:34Z",
-          "localizedDescription": "## What's new in 4.2.0\r\n\r\n### New\r\n\r\n- Added on-device pairing on iOS 27, no computer needed for a pairing file\r\n- Added certificate reordering with Move to Top, used everywhere you pick a certificate\r\n- Added certificate search\r\n- Added Japanese translation by @kinboy56\r\n\r\n### Improvements\r\n\r\n- Improved installs to show progress while the app is sent to iOS\r\n\r\n### Fixes\r\n\r\n- Fixed installs failing after the SSL certificate renews\r\n- Fixed installs staying stuck halfway when iOS hides install progress\r\n- Fixed untranslated text in the Tweak Manager\r\n\r\n\r\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.1.0...v4.2.0\r\n\r\n<sub>Built 2026-11-25 from [`49ccb30`](https://github.com/faroukbmiled/RyukSign/commit/49ccb3040ad6cf9753a420a8619f33faa186ca31)</sub>",
-          "downloadURL": "https://gh-proxy.com/https://github.com/faroukbmiled/RyukSign/releases/download/v4.2.0/RyukSign.ipa",
-          "size": 22247678,
+          "version": "4.3.0",
+          "date": "2026-12-02T03:07:32Z",
+          "localizedDescription": "## What's new in 4.3.0\r\n\r\n### New\r\n\r\n- Added signing presets that save every signing setting, including bundle ID, icon and tweaks\r\n- Added Undo when deleting apps, sources and tweaks\r\n- Added Library sorting by name, date or size\r\n- Added Settings search that finds any option and jumps right to it\r\n- Added retry for failed downloads and a Recent downloads list\r\n- Added certificate expiry reminders\r\n- Added in-app translation for descriptions and release notes in other languages\r\n- Added Re-sign, Install and Get Info when swiping right on a Library app\r\n- Added a Reset button to the Name, Identifier and Version editors\r\n- Added an Add Certificate shortcut when signing without a certificate\r\n- Added a confirmation before deleting a certificate\r\n- Added a Library Identifiers toggle in Signing Options\r\n\r\n### Improvements\r\n\r\n- Improved the Settings layout with clear sections and a new App Updates screen\r\n- Improved translations across alerts, notifications and Live Activities\r\n- Improved accessibility labels for icon buttons\r\n\r\n### Fixes\r\n\r\n- Fixed the library and certificates being wiped when the device is low on storage\r\n- Fixed changing the app icon on iPad\r\n- Fixed reordering or deleting certificates changing which certificate signs\r\n- Fixed unrelated apps showing up in the identifier picker\r\n- Fixed downloads getting stuck when saving the file fails\r\n\r\n\r\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.2.0...v4.3.0\r\n\r\n<sub>Built 2026-12-02 from [`720868e`](https://github.com/faroukbmiled/RyukSign/commit/720868eef407634ac0e101dcdafd53ec1c34c882)</sub>",
+          "downloadURL": "https://gh-proxy.com/https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
+          "size": 22479916,
           "minOSVersion": "16.0"
         }
       ]
@@ -3061,6 +3083,39 @@
   ],
   "news": [
     {
+      "appID": "com.armsx2.ios",
+      "title": "ARMSX2 nightly-20261202 · 02 Dec 2026",
+      "identifier": "ARMSX2-release-nightly-20261202",
+      "caption": "ARMSX2 nightly-20261202 is available.",
+      "date": "2026-12-02T06:19:40Z",
+      "tintColor": "#3CAEFF",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261202"
+    },
+    {
+      "appID": "com.linkpass.kazumi",
+      "title": "Kazumi-Swift 3.1.4 · 02 Dec 2026",
+      "identifier": "Kazumi-Swift-release-v3.1.4",
+      "caption": "Kazumi-Swift 3.1.4 is available.",
+      "date": "2026-12-02T05:39:07Z",
+      "tintColor": "#45A992",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/news.png",
+      "notify": true,
+      "url": "https://github.com/LinkPass888/Kazumi-Swift/releases/tag/v3.1.4"
+    },
+    {
+      "appID": "ryuk2.anoxclan.com",
+      "title": "RyukSign 4.3.0 · 02 Dec 2026",
+      "identifier": "RyukSign-release-v4.3.0",
+      "caption": "RyukSign 4.3.0 is available.",
+      "date": "2026-12-02T03:07:32Z",
+      "tintColor": "#C96FAD",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/RyukSign/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/faroukbmiled/RyukSign/releases/tag/v4.3.0"
+    },
+    {
       "appID": "com.pxx917144686.App",
       "title": "APP 3.0.4 · 01 Dec 2026",
       "identifier": "APP-release-3.0.4",
@@ -3125,6 +3180,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTorrent/images/news.png",
       "notify": true,
       "url": "https://github.com/XITRIX/iTorrent/releases/tag/v2.3.0-1"
+    },
+    {
+      "appID": "me.rrmm.douduo",
+      "title": "DouDuo 2.0.5 · 01 Dec 2026",
+      "identifier": "DouDuo-release-v2.0.5",
+      "caption": "DouDuo 2.0.5 is available.",
+      "date": "2026-12-01T13:03:04Z",
+      "tintColor": "#FE2C55",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DouDuo/images/news.png",
+      "notify": true,
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v2.0.5"
     },
     {
       "appID": "com.zarz.mornye",
@@ -3246,17 +3312,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Coda/images/news.png",
       "notify": true,
       "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.4"
-    },
-    {
-      "appID": "com.armsx2.ios",
-      "title": "ARMSX2 nightly-20261129 · 29 Nov 2026",
-      "identifier": "ARMSX2-release-nightly-20261129",
-      "caption": "ARMSX2 nightly-20261129 is available.",
-      "date": "2026-11-29T17:28:13Z",
-      "tintColor": "#3CAEFF",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
-      "notify": true,
-      "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261129"
     },
     {
       "appID": "com.github.cyrilpeng.veneranext",
@@ -3413,17 +3468,6 @@
       "url": "https://github.com/Predidit/Kazumi/releases/tag/2.4.7"
     },
     {
-      "appID": "ryuk2.anoxclan.com",
-      "title": "RyukSign 4.2.0 · 25 Nov 2026",
-      "identifier": "RyukSign-release-v4.2.0",
-      "caption": "RyukSign 4.2.0 is available.",
-      "date": "2026-11-25T22:41:34Z",
-      "tintColor": "#C96FAD",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/RyukSign/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/faroukbmiled/RyukSign/releases/tag/v4.2.0"
-    },
-    {
       "appID": "com.huamu013.ZhihuMinusMinus",
       "title": "ZhihuMinusMinus 0.10.1 · 25 Nov 2026",
       "identifier": "ZhihuMinusMinus-release-v0.10.1",
@@ -3455,17 +3499,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LightNovelShelf/images/news.png",
       "notify": true,
       "url": "https://github.com/LightNovelShelf/Flutter/releases/tag/v1.13.3"
-    },
-    {
-      "appID": "com.linkpass.kazumi",
-      "title": "Kazumi-Swift 3.1.3 · 25 Nov 2026",
-      "identifier": "Kazumi-Swift-release-v3.1.3",
-      "caption": "Kazumi-Swift 3.1.3 is available.",
-      "date": "2026-11-25T02:28:50Z",
-      "tintColor": "#45A992",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/news.png",
-      "notify": true,
-      "url": "https://github.com/LinkPass888/Kazumi-Swift/releases/tag/v3.1.3"
     },
     {
       "appID": "ani.aayush262.dartotsu",
