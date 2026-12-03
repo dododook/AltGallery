@@ -1,0 +1,42 @@
+{
+  "name": "VCMI",
+  "subtitle": "VCMI AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for VCMI",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/VCMI/icon.png",
+  "website": "https://vcmi.eu/",
+  "tintColor": "#CD8526",
+  "apps": [
+    {
+      "name": "VCMI",
+      "bundleIdentifier": "eu.vcmi.vcmiclient",
+      "developerName": "VCMI Team",
+      "subtitle": "Heroes of Might & Magic III engine",
+      "localizedDescription": "VCMI 是从零编写的开源《英雄无敌 III》引擎。需要自行拷贝原版游戏数据，说明见 https://vcmi.eu/players/Installation_iOS/",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/VCMI/icon.png",
+      "tintColor": "#CD8526",
+      "versions": [
+        {
+          "version": "1.7.5",
+          "date": "2026-08-15T12:02:44Z",
+          "localizedDescription": "Note: saved games from 1.6 release can be loaded in 1.7\r\n\r\n### Changelog\r\n- Player Changelog: [1.7.4 -> 1.7.5](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#174---175)\r\n- Full Changelog: https://github.com/vcmi/vcmi/compare/1.7.4..1.7.5\r\n\r\n### Additional builds\r\n<!-- - Android release will be available on Google Play shortly -->\r\n<!-- - Linux release will be available on Flathub shortly -->\r\n<!-- - Ubuntu release will be available on VCMI PPA shortly -->\r\n<!-- - Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) -->\r\n<!-- - Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI) -->\r\n<!-- - Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa) -->\r\n\r\n- Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) and [F-Droid](https://f-droid.org/en/packages/is.xyz.vcmi/)\r\n- iOS release is available on [TestFlight](https://testflight.apple.com/join/pJWHSbmu) (AppStore version coming soon)\r\n- Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI)\r\n- Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)\r\n- macOS release can be installed via Homebrew: `brew install --cask vcmi` (official) or `brew install --cask vcmi/vcmi/vcmi` (from our tap)",
+          "downloadURL": "https://gh-proxy.com/https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-iOS.ipa",
+          "size": 28187923,
+          "minOSVersion": "12.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "eu.vcmi.vcmiclient",
+      "title": "VCMI 1.7.5 · 15 Aug 2026",
+      "identifier": "VCMI-release-1.7.5",
+      "caption": "VCMI 1.7.5 is available.",
+      "date": "2026-08-15T12:02:44Z",
+      "tintColor": "#CD8526",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/VCMI/images/news.png",
+      "notify": true,
+      "url": "https://github.com/vcmi/vcmi/releases/tag/1.7.5"
+    }
+  ]
+}

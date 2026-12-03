@@ -1,0 +1,47 @@
+{
+  "name": "iTransmission",
+  "subtitle": "iTransmission AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for iTransmission",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTransmission/icon.png",
+  "website": "https://github.com/alexsvitlov/iTransmission",
+  "tintColor": "#C76AA2",
+  "apps": [
+    {
+      "name": "iTransmission",
+      "bundleIdentifier": "com.plusmediapps.itransmission",
+      "developerName": "Alex Svitlov",
+      "subtitle": "Transmission torrent client for iOS",
+      "localizedDescription": "iTransmission 把 Transmission BT 客户端带到 iPhone 与 iPad：磁力链与种子文件、队列、速度与节点，界面尽量保持轻量。支持 iOS 13+。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTransmission/icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTransmission/images/home.jpg",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTransmission/images/detail.jpg",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTransmission/images/queue.jpg"
+      ],
+      "tintColor": "#C76AA2",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2024-01-12T20:05:56Z",
+          "localizedDescription": "The very first release of iTransmission app for iOS.",
+          "downloadURL": "https://github.com/alexsvitlov/iTransmission/releases/download/1.0.0/iTransmission.ipa",
+          "size": 3718662,
+          "minOSVersion": "13.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.plusmediapps.itransmission",
+      "title": "iTransmission 1.0.0 · 12 Jan 2024",
+      "identifier": "iTransmission-release-1.0.0",
+      "caption": "iTransmission 1.0.0 is available.",
+      "date": "2024-01-12T20:05:56Z",
+      "tintColor": "#C76AA2",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTransmission/images/news.png",
+      "notify": true,
+      "url": "https://github.com/alexsvitlov/iTransmission/releases/tag/1.0.0"
+    }
+  ]
+}

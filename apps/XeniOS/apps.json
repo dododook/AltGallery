@@ -1,0 +1,42 @@
+{
+  "name": "XeniOS",
+  "subtitle": "XeniOS AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for XeniOS",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/XeniOS/icon.png",
+  "website": "https://xenios.jp",
+  "tintColor": "#F0D050",
+  "apps": [
+    {
+      "name": "XeniOS",
+      "bundleIdentifier": "com.xenios.jp",
+      "developerName": "xenios-jp",
+      "subtitle": "Xbox 360 emulator for iPhone and iPad",
+      "localizedDescription": "XeniOS 是 Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。Metal 渲染，ARM64 CPU 模拟。需要自备游戏文件。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/XeniOS/icon.png",
+      "tintColor": "#F0D050",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-26T14:30:13Z",
+          "localizedDescription": "# 2.3.5-12326\n\n- Channel: release\n- Stage: stable\n- Version: 2.3.5\n- Build number: 12326\n- Commit: 0761cac73\n- Published at: 2026-11-26T13:49:13Z\n- Source ref: refs/heads/xenios",
+          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.3.5-build-12326/xenios_ios_iphone_ipad.ipa",
+          "size": 41096850,
+          "minOSVersion": "26.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.xenios.jp",
+      "title": "XeniOS 2.3.5 · 26 Nov 2026",
+      "identifier": "XeniOS-release-release-v2.3.5-build-12326",
+      "caption": "XeniOS 2.3.5 is available.",
+      "date": "2026-11-26T14:30:13Z",
+      "tintColor": "#F0D050",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/XeniOS/images/news.png",
+      "notify": true,
+      "url": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.3.5-build-12326"
+    }
+  ]
+}

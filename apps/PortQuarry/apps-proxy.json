@@ -1,0 +1,46 @@
+{
+  "name": "PortQuarry",
+  "subtitle": "PortQuarry AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for PortQuarry",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/icon.png",
+  "website": "https://github.com/atomsprout/portquarry",
+  "tintColor": "#70C0F0",
+  "apps": [
+    {
+      "name": "PortQuarry",
+      "bundleIdentifier": "dev.portquarry.ios",
+      "developerName": "atomsprout",
+      "subtitle": "The original iOS 6 on your iPhone and iPad",
+      "localizedDescription": "PortQuarry 用 Rust ARMv7 解释器在现代 iPhone / iPad 上运行 iPhone 4 原版 iOS 6.0，无需 JIT。IPA 未签名，装之前要签。iOS / iPadOS 17+。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/icon.png",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/home.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/settings.png"
+      ],
+      "tintColor": "#70C0F0",
+      "versions": [
+        {
+          "version": "0.2.11",
+          "date": "2026-12-01T12:44:07Z",
+          "localizedDescription": "## Android performance\n\n- The ARMv7 JIT now runs more guest instructions natively and reuses translated blocks across decode-cache collisions.\n- Accelerates composition of eligible CoreGraphics bitmaps and improves Home and Settings responsiveness on Android.\n\nOn a Pixel 6, the median Notes keyboard delay fell from 2.531 s to 1.242 s, and final-keystroke-to-visible-text delay fell from 429 ms to 191 ms. Each version was measured five times against the same workload. These are reductions of 50.9% and 55.5%, respectively.\n\nThe Android candidate was also tested with Settings, Photos albums, Calculator, BuzzBee, Calendar, Clock, Messages, and Videos.\n\n## Downloads\n\n- Android users can install the signed arm64 APK as an update to 0.2.10.\n- iOS users can sideload the unsigned arm64 IPA. The IPA updates the version and build number and preserves the 0.2.10 iOS executable and bundled assets.\n- SHA-256 checksums for both downloads are included.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.2.11/PortQuarry-0.2.11-iOS-arm64-unsigned.ipa",
+          "size": 3817931,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "dev.portquarry.ios",
+      "title": "PortQuarry 0.2.11 · 01 Dec 2026",
+      "identifier": "PortQuarry-release-v0.2.11",
+      "caption": "PortQuarry 0.2.11 is available.",
+      "date": "2026-12-01T12:44:07Z",
+      "tintColor": "#70C0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/news.png",
+      "notify": true,
+      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.2.11"
+    }
+  ]
+}

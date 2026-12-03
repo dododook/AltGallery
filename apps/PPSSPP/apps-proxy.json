@@ -1,0 +1,42 @@
+{
+  "name": "PPSSPP",
+  "subtitle": "PPSSPP AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for PPSSPP",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PPSSPP/icon.png",
+  "website": "https://www.ppsspp.org",
+  "tintColor": "#5587A3",
+  "apps": [
+    {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp-free",
+      "developerName": "Henrik Rydgård",
+      "subtitle": "PSP emulator for iPhone and iPad",
+      "localizedDescription": "PPSSPP 是开源 PSP 模拟器，在 iPhone 与 iPad 上运行 PlayStation Portable 游戏，通常比掌机更清晰。不需要 BIOS。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PPSSPP/icon.png",
+      "tintColor": "#5587A3",
+      "versions": [
+        {
+          "version": "1.20.4",
+          "date": "2026-05-16T12:35:08Z",
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
+          "size": 31124277,
+          "minOSVersion": "11.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "org.ppsspp.ppsspp-free",
+      "title": "PPSSPP 1.20.4 · 16 May 2026",
+      "identifier": "PPSSPP-release-v1.20.4",
+      "caption": "PPSSPP 1.20.4 is available.",
+      "date": "2026-05-16T12:35:08Z",
+      "tintColor": "#5587A3",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PPSSPP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/hrydgard/ppsspp/releases/tag/v1.20.4"
+    }
+  ]
+}
