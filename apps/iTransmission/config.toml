@@ -1,0 +1,43 @@
+# altgen config for the iTransmission AltStore source.
+# Fields taken from https://itransmissiondev.web.app/apps.json
+# IPA from GitHub Releases: iTransmission.ipa
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "alexsvitlov/iTransmission"
+
+[source]
+name = "iTransmission"
+subtitle = "iTransmission AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for iTransmission"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTransmission/icon.png"
+website = "https://github.com/alexsvitlov/iTransmission"
+tint_color = "#C76AA2"
+
+[app]
+name = "iTransmission"
+bundle_identifier = "com.plusmediapps.itransmission"
+developer_name = "Alex Svitlov"
+subtitle = "Transmission torrent client for iOS"
+description = "iTransmission 把 Transmission BT 客户端带到 iPhone 与 iPad：磁力链与种子文件、队列、速度与节点，界面尽量保持轻量。支持 iOS 13+。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTransmission/icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTransmission/images/home.jpg",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTransmission/images/detail.jpg",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTransmission/images/queue.jpg",
+]
+tint_color = "#C76AA2"
+min_os_version = "13.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Filename is always iTransmission.ipa; version comes from the tag.
+asset_pattern = "^iTransmission\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iTransmission/images/news.png"
+
+[output]
+path = "apps.json"

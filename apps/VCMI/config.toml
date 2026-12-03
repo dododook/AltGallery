@@ -1,0 +1,39 @@
+# altgen config for the VCMI AltStore source.
+# Fields taken from vcmi/vcmi-updates altstore.json.
+# IPA from GitHub Releases: VCMI-iOS.ipa
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "vcmi/vcmi"
+
+[source]
+name = "VCMI"
+subtitle = "VCMI AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for VCMI"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/VCMI/icon.png"
+website = "https://vcmi.eu/"
+tint_color = "#CD8526"
+
+[app]
+name = "VCMI"
+bundle_identifier = "eu.vcmi.vcmiclient"
+developer_name = "VCMI Team"
+subtitle = "Heroes of Might & Magic III engine"
+description = "VCMI 是从零编写的开源《英雄无敌 III》引擎。需要自行拷贝原版游戏数据，说明见 https://vcmi.eu/players/Installation_iOS/"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/VCMI/icon.png"
+screenshots = []
+tint_color = "#CD8526"
+min_os_version = "12.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Filename is always VCMI-iOS.ipa; version comes from the tag.
+asset_pattern = "^VCMI-iOS\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/VCMI/images/news.png"
+
+[output]
+path = "apps.json"

@@ -1,0 +1,8 @@
+# render_news.py config: python templates/render_news.py --out apps/iTransmission
+
+name = "iTransmission"
+tagline = "iOS 上的 Transmission BT 客户端"
+
+[colors]
+tint = "#C76AA2"
+tint_alt = "#C76AA2"

@@ -1,0 +1,43 @@
+# altgen config for the XeniOS AltStore source.
+# IPA from GitHub Releases: xenios_ios_iphone_ipad.ipa
+# Tags look like release-v2.3.5-build-12326; version is extracted from the tag.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "xenios-jp/XeniOS"
+
+[source]
+name = "XeniOS"
+subtitle = "XeniOS AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for XeniOS"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/XeniOS/icon.png"
+website = "https://xenios.jp"
+tint_color = "#F0D050"
+
+[app]
+name = "XeniOS"
+bundle_identifier = "com.xenios.jp"
+developer_name = "xenios-jp"
+subtitle = "Xbox 360 emulator for iPhone and iPad"
+description = "XeniOS 是 Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。Metal 渲染，ARM64 CPU 模拟。需要自备游戏文件。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/XeniOS/icon.png"
+screenshots = []
+tint_color = "#F0D050"
+min_os_version = "26.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Filename is always xenios_ios_iphone_ipad.ipa; tags look like
+# release-v2.3.5-build-12326. Extract 2.3.5 from the tag.
+asset_pattern = "xenios_ios_iphone_ipad\\.ipa$"
+version_source = "release"
+# Release name is 2.3.5-12326 (no leading v); tag is release-v2.3.5-build-12326.
+version_pattern = "v?(\\d+\\.\\d+\\.\\d+)"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/XeniOS/images/news.png"
+
+[output]
+path = "apps.json"

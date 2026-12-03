@@ -190,6 +190,9 @@ iOS 27 MobileGestalt 编辑器，支持地区代码、设备预设与备份。
 ### <a href="https://github.com/XITRIX/iTorrent"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/iTorrent/icon.png" alt="iTorrent icon" width="24" align="top"> iTorrent</a>
 Torrent client for iOS.
 
+### <a href="https://github.com/alexsvitlov/iTransmission"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/iTransmission/icon.png" alt="iTransmission icon" width="24" align="top"> iTransmission</a>
+把 Transmission BT 客户端带到 iPhone 与 iPad：磁力链、种子文件与队列。
+
 ### <a href="https://github.com/xiaoqi419/JoyComic"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/JoyComic/icon.png" alt="JoyComic icon" width="24" align="top"> JoyComic</a>
 哔咔 & 禁漫双源 iOS 漫画阅读器。
 
@@ -295,6 +298,12 @@ Orca（智能体开发环境）的 iPhone 客户端——与智能体对话、�
 ### <a href="https://github.com/playportdev/playport"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Playport/icon.png" alt="Playport icon" width="24" align="top"> Playport</a>
 在未越狱 iPhone 上原生运行 64 位和 32 位 Windows 游戏，无需电脑或串流。
 
+### <a href="https://github.com/atomsprout/portquarry"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/PortQuarry/icon.png" alt="PortQuarry icon" width="24" align="top"> PortQuarry</a>
+用 ARMv7 解释器在现代 iPhone / iPad 上运行原版 iOS 6，无需 JIT。
+
+### <a href="https://github.com/hrydgard/ppsspp"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/PPSSPP/icon.png" alt="PPSSPP icon" width="24" align="top"> PPSSPP</a>
+开源 PSP 模拟器，在 iPhone 与 iPad 上运行 PlayStation Portable 游戏。
+
 ### <a href="https://github.com/Provenance-Emu/Provenance"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Provenance/icon.png" alt="Provenance icon" width="24" align="top"> Provenance</a>
 开源多系统复古模拟器，支持 NES、SNES、N64、Genesis、PlayStation、GBA 等 60 余种主机。
 
@@ -382,6 +391,9 @@ A native manga & manhwa reader for Suwayomi-Server, built for long webtoon binge
 ### <a href="https://github.com/utmapp/UTM"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/UTM/icon.png" alt="UTM icon" width="24" align="top"> UTM</a>
 A full featured virtual machine host for iOS — run Windows, Android, and more on your iPhone and iPad.
 
+### <a href="https://github.com/vcmi/vcmi"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/VCMI/icon.png" alt="VCMI icon" width="24" align="top"> VCMI</a>
+开源《英雄无敌 III》引擎，需要自行拷贝原版游戏数据。
+
 ### <a href="https://github.com/CyrilPeng/Venera-Next"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Venera-Next/icon.png" alt="VeneraNext icon" width="24" align="top"> VeneraNext</a>
 基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源。
 
@@ -411,6 +423,9 @@ iOS 沙盒越权检测与侧载 IPA 审查工具，面向 iOS 26.2+ / 27.x。
 
 ### <a href="https://github.com/suversal/WrapPin"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/WrapPin/icon.webp" alt="WrapPin icon" width="24" align="top"> WrapPin</a>
 本机虚拟定位与步行路线测试工具 — 通过设备配对在 iPhone 上固定位置、模拟步行或驾车路线，停止时恢复真实位置。
+
+### <a href="https://github.com/xenios-jp/XeniOS"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/XeniOS/icon.png" alt="XeniOS icon" width="24" align="top"> XeniOS</a>
+Xenia 的 Apple 向分支，在 iPhone 与 iPad 上模拟 Xbox 360。
 
 ### <a href="https://github.com/yattee/yattee"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Yattee/icon.png" alt="Yattee icon" width="24" align="top"> Yattee</a>
 AGPL-3.0 开源隐私向视频客户端，通过 Invidious / Piped 观看 YouTube，支持 PiP、后台音频与 SponsorBlock。

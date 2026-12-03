@@ -1,0 +1,39 @@
+# altgen config for the PPSSPP AltStore source.
+# Fields from hrydgard/ppsspp iOS Info.plist and GitHub Releases.
+# IPA from GitHub Releases: PPSSPP-iOS-vX.Y.Z.ipa
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "hrydgard/ppsspp"
+
+[source]
+name = "PPSSPP"
+subtitle = "PPSSPP AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for PPSSPP"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PPSSPP/icon.png"
+website = "https://www.ppsspp.org"
+tint_color = "#5587A3"
+
+[app]
+name = "PPSSPP"
+bundle_identifier = "org.ppsspp.ppsspp-free"
+developer_name = "Henrik Rydgård"
+subtitle = "PSP emulator for iPhone and iPad"
+description = "PPSSPP 是开源 PSP 模拟器，在 iPhone 与 iPad 上运行 PlayStation Portable 游戏，通常比掌机更清晰。不需要 BIOS。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PPSSPP/icon.png"
+screenshots = []
+tint_color = "#5587A3"
+min_os_version = "11.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Releases ship PPSSPP-iOS-vX.Y.Z.ipa.
+asset_pattern = "^PPSSPP-iOS-v.*\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PPSSPP/images/news.png"
+
+[output]
+path = "apps.json"

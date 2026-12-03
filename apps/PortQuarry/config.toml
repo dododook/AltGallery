@@ -1,0 +1,41 @@
+# altgen config for the PortQuarry AltStore source.
+# IPA from GitHub Releases: PortQuarry-X.Y.Z-iOS-arm64-unsigned.ipa
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "atomsprout/portquarry"
+
+[source]
+name = "PortQuarry"
+subtitle = "PortQuarry AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for PortQuarry"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/icon.png"
+website = "https://github.com/atomsprout/portquarry"
+tint_color = "#70C0F0"
+
+[app]
+name = "PortQuarry"
+bundle_identifier = "dev.portquarry.ios"
+developer_name = "atomsprout"
+subtitle = "The original iOS 6 on your iPhone and iPad"
+description = "PortQuarry 用 Rust ARMv7 解释器在现代 iPhone / iPad 上运行 iPhone 4 原版 iOS 6.0，无需 JIT。IPA 未签名，装之前要签。iOS / iPadOS 17+。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/home.png",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/settings.png",
+]
+tint_color = "#70C0F0"
+min_os_version = "17.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Releases ship PortQuarry-<version>-iOS-arm64-unsigned.ipa plus an Android APK.
+asset_pattern = "^PortQuarry-.*-iOS-arm64-unsigned\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/news.png"
+
+[output]
+path = "apps.json"
