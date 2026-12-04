@@ -1,0 +1,42 @@
+{
+  "name": "iap2loc",
+  "subtitle": "iap2loc AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for iap2loc",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iap2loc/icon.png",
+  "website": "https://github.com/D1ngtalk/iap2loc",
+  "tintColor": "#33D1F5",
+  "apps": [
+    {
+      "name": "iap2loc",
+      "bundleIdentifier": "io.github.d1ngtalk.iap2loc",
+      "developerName": "D1ngtalk",
+      "subtitle": "Cross-platform iOS location changer over iAP2",
+      "localizedDescription": "iap2loc 通过 iAP2 向 iOS 下发 NMEA 定位。iOS 版在本机进程内注册虚拟配件，不需要蓝牙配对或电脑。IPA 未签名，装之前要签；Live Activity 扩展 io.github.d1ngtalk.iap2loc.activity 需要一并签名。MFi 身份在 App 内导入，仓库不打包。需要 iOS 16+。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iap2loc/icon.png",
+      "tintColor": "#33D1F5",
+      "versions": [
+        {
+          "version": "0.2.3",
+          "date": "2026-12-04T07:24:54Z",
+          "localizedDescription": "## v0.2.3\r\n**现已支持 iOS 独立应用，无需其他设备即可使用**\r\n\r\nbundled版内置密钥，其他版本需要自行提取 `identity.pk8` + `certificate.p7b` 放入 `./identity` 文件夹",
+          "downloadURL": "https://github.com/D1ngtalk/iap2loc/releases/download/v0.2.3/iap2loc-ios.ipa",
+          "size": 4107638,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "io.github.d1ngtalk.iap2loc",
+      "title": "iap2loc 0.2.3 · 04 Dec 2026",
+      "identifier": "iap2loc-release-v0.2.3",
+      "caption": "iap2loc 0.2.3 is available.",
+      "date": "2026-12-04T07:24:54Z",
+      "tintColor": "#33D1F5",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iap2loc/images/news.png",
+      "notify": true,
+      "url": "https://github.com/D1ngtalk/iap2loc/releases/tag/v0.2.3"
+    }
+  ]
+}

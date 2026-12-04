@@ -1248,6 +1248,25 @@
       ]
     },
     {
+      "name": "iap2loc",
+      "bundleIdentifier": "io.github.d1ngtalk.iap2loc",
+      "developerName": "D1ngtalk",
+      "subtitle": "Cross-platform iOS location changer over iAP2",
+      "localizedDescription": "iap2loc 通过 iAP2 向 iOS 下发 NMEA 定位。iOS 版在本机进程内注册虚拟配件，不需要蓝牙配对或电脑。IPA 未签名，装之前要签；Live Activity 扩展 io.github.d1ngtalk.iap2loc.activity 需要一并签名。MFi 身份在 App 内导入，仓库不打包。需要 iOS 16+。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iap2loc/icon.png",
+      "tintColor": "#33D1F5",
+      "versions": [
+        {
+          "version": "0.2.3",
+          "date": "2026-12-04T07:24:54Z",
+          "localizedDescription": "## v0.2.3\r\n**现已支持 iOS 独立应用，无需其他设备即可使用**\r\n\r\nbundled版内置密钥，其他版本需要自行提取 `identity.pk8` + `certificate.p7b` 放入 `./identity` 文件夹",
+          "downloadURL": "https://github.com/D1ngtalk/iap2loc/releases/download/v0.2.3/iap2loc-ios.ipa",
+          "size": 4107638,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "iBuilder",
       "bundleIdentifier": "dev.ibuilder.app",
       "developerName": "Absenti",
@@ -2205,11 +2224,11 @@
       "tintColor": "#151619",
       "versions": [
         {
-          "version": "0.1.7",
-          "date": "2026-12-03T09:22:54Z",
-          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.6...v0.1.7",
-          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.7/Orca-iOS-v0.1.7-unsigned.ipa",
-          "size": 15094322,
+          "version": "0.1.8",
+          "date": "2026-12-04T06:15:20Z",
+          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.7...v0.1.8",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.8/Orca-iOS-v0.1.8-unsigned.ipa",
+          "size": 15340743,
           "minOSVersion": "26.0"
         }
       ]
@@ -2346,11 +2365,11 @@
       "tintColor": "#70C0F0",
       "versions": [
         {
-          "version": "0.3.2",
-          "date": "2026-12-03T18:34:15Z",
-          "localizedDescription": "## Game icon fix\n\nRestores missing iOS 6 Home Screen icons for games that use indexed PNGs, including Fruit Ninja: Puss in Boots and Jetpack Joyride. Imported apps and saves carry over when updating PortQuarry in place.\n\n## Downloads\n\n- iPhone and iPad. Sign and sideload the arm64 IPA. Requires iOS or iPadOS 17 or later.\n- Android. Install the signed arm64 APK over your existing PortQuarry installation.\n\nBring your own lawfully obtained game files. Third-party games and iOS firmware are supplied separately by users.",
-          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.3.2/PortQuarry-0.3.2-iOS-arm64-unsigned.ipa",
-          "size": 3850497,
+          "version": "0.3.3",
+          "date": "2026-12-04T08:18:34Z",
+          "localizedDescription": "## Game audio\n\nReduces repeated breaks in background music from games that stream audio with OpenAL. PortQuarry now gives the game's audio thread time to refill a low playback queue.\n\nVerified with Fruit Ninja: Puss in Boots 1.0.4 on an iPhone 17 Pro, including the main menu and gameplay.\n\n## Downloads\n\n- **iPhone and iPad:** Sign and sideload the arm64 IPA. Requires iOS or iPadOS 17 or later.\n- **Android:** Install the signed arm64 APK over your existing PortQuarry installation. It uses the same signing certificate as 0.3.2.\n\nThe public packages include BuzzBee. Apple firmware and third-party games are supplied separately.",
+          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.3.3/PortQuarry-0.3.3-iOS-arm64-unsigned.ipa",
+          "size": 3853359,
           "minOSVersion": "17.0"
         }
       ]
@@ -2951,7 +2970,7 @@
         {
           "version": "2.2.7",
           "date": "2026-12-03T14:22:42Z",
-          "localizedDescription": "## Swift C001APK（S001）v2.2.7\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v2.2.7`\n- **Commit**：`f0af1b2` — 动态详情页点赞/收藏/转发按钮UI修改，修复Live图保存失败\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.7-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-v2.2.7-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **TrollStore（巨魔商店）**：下载 `.ipa` 后直接分享至 TrollStore 永久安装。\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.5...v2.2.7",
+          "localizedDescription": "## Swift C001APK（S001）v2.2.7\r\n\r\n> **iOS 端最好的酷安第三方客户端，没有之一**\r\n\r\n### 🏷️ 版本与提交信息\r\n- **Tag 版本**：`v2.2.7`\r\n- **Commit**：`f0af1b2` — 动态详情页点赞/收藏/转发按钮UI修改，修复Live图保存失败\r\n\r\n\r\n### 📦 安装包下载与加速镜像\r\n- **直接下载（指定版本）**：[`Swift-C001APK-v2.2.7-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-v2.2.7-unsigned.ipa)\r\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\r\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-unsigned.ipa)\r\n\r\n### 🔧 安装方式\r\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\r\n\r\n\r\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.2.5...v2.2.7",
           "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v2.2.7/Swift-C001APK-v2.2.7-unsigned.ipa",
           "size": 10354082,
           "minOSVersion": "26.0"
@@ -3468,6 +3487,39 @@
   ],
   "news": [
     {
+      "appID": "dev.portquarry.ios",
+      "title": "PortQuarry 0.3.3 · 04 Dec 2026",
+      "identifier": "PortQuarry-release-v0.3.3",
+      "caption": "PortQuarry 0.3.3 is available.",
+      "date": "2026-12-04T08:18:34Z",
+      "tintColor": "#70C0F0",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/news.png",
+      "notify": true,
+      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.3.3"
+    },
+    {
+      "appID": "io.github.d1ngtalk.iap2loc",
+      "title": "iap2loc 0.2.3 · 04 Dec 2026",
+      "identifier": "iap2loc-release-v0.2.3",
+      "caption": "iap2loc 0.2.3 is available.",
+      "date": "2026-12-04T07:24:54Z",
+      "tintColor": "#33D1F5",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iap2loc/images/news.png",
+      "notify": true,
+      "url": "https://github.com/D1ngtalk/iap2loc/releases/tag/v0.2.3"
+    },
+    {
+      "appID": "com.thm.orcaios",
+      "title": "Orca 0.1.8 · 04 Dec 2026",
+      "identifier": "Orca-release-v0.1.8",
+      "caption": "Orca 0.1.8 is available.",
+      "date": "2026-12-04T06:15:20Z",
+      "tintColor": "#151619",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Orca/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/huami1314/orca-ios/releases/tag/v0.1.8"
+    },
+    {
       "appID": "com.thebcd69.bcd",
       "title": "BCD 0.1.1000 · 04 Dec 2026",
       "identifier": "BCD-release-v0.1.1000",
@@ -3510,17 +3562,6 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LSX4/images/news.png",
       "notify": true,
       "url": "https://github.com/lpfoj/lsx4/releases/tag/ios-jit-128.9954"
-    },
-    {
-      "appID": "dev.portquarry.ios",
-      "title": "PortQuarry 0.3.2 · 03 Dec 2026",
-      "identifier": "PortQuarry-release-v0.3.2",
-      "caption": "PortQuarry 0.3.2 is available.",
-      "date": "2026-12-03T18:34:15Z",
-      "tintColor": "#70C0F0",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/news.png",
-      "notify": true,
-      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.3.2"
     },
     {
       "appID": "me.rrmm.douduo",
@@ -3587,17 +3628,6 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/cilicili/images/news.webp",
       "notify": true,
       "url": "https://github.com/Rone89/cilicili/releases/tag/v2.0.1"
-    },
-    {
-      "appID": "com.thm.orcaios",
-      "title": "Orca 0.1.7 · 03 Dec 2026",
-      "identifier": "Orca-release-v0.1.7",
-      "caption": "Orca 0.1.7 is available.",
-      "date": "2026-12-03T09:22:54Z",
-      "tintColor": "#151619",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Orca/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/huami1314/orca-ios/releases/tag/v0.1.7"
     },
     {
       "appID": "com.coolapk.desktop",
