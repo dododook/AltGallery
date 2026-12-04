@@ -7,6 +7,29 @@
   "tintColor": "#C41E3A",
   "apps": [
     {
+      "name": "Account Atlas",
+      "bundleIdentifier": "dev.huichen.atlas",
+      "developerName": "Ckxkx",
+      "subtitle": "记录邮箱和手机号绑定的各类账号",
+      "localizedDescription": "记录每个邮箱、手机号注册或绑定了哪些网站和 App。支持卡包视图、关系图、隐私打码与可选的端到端加密同步，数据默认仅保存在本地。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AccountAtlas/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AccountAtlas/images/wallet.webp"
+      ],
+      "tintColor": "#0A84FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.7",
+          "date": "2026-12-02T10:43:44Z",
+          "localizedDescription": "## 更新内容\n\n- 可更换 App 图标：新增「星轨」图标（iOS / Android）\n- 密码（iOS / 安卓，仅本机）：网站与 App 的详情页加「密码」——可以存一个密码，只放在这台设备的系统钥匙串里，查看和复制都要先验证面容 / 指纹或锁屏密码，复制 30 秒后自动清除；不同步、不备份、不导出。同时去掉 dev 上还没发布的「密码存在哪」（选择密码管理器 + 一键打开）\n- iOS：卡包 AppGrid 拆出的 grid 加 @ViewBuilder，修复「不透明返回类型没有 return 语句」导致 iOS 编译失败\n- 卡包：选中卡片下面的网站与 App 最多显示两行——超过 8 个时显示 7 个加一个「+N 全部」，8 个以内全部显示、不加「+N」（原来最多三行：11 个加「+N 全部」）\n- 卡包：滑到最后一张虚线「添加邮箱 / 添加手机号 / 添加微信或 QQ」卡片时，下面不再突然换成「全部网站与 App」和全部 App，改成一行灰色小字「添加后，它注册过的网站会出现在这里」，淡入淡出切换；「最近添加」不变\n- 关系图：右边的 App 也能点一下聚焦——第一次点 App 只聚焦它（放大一点、只亮它的连线和它连着的邮箱 / 手机号 / 微信或 QQ 卡片，其他都变暗），再点一次才打开详情，和左边卡片一样；点卡片会把聚焦换到卡片，点空白处取消；网页缓存 atlas-v33\n- 密码存在哪（iOS / 安卓）：网站与 App 可以记下密码存在哪个密码管理器——「密码」App / iCloud 钥匙串、Google 密码管理器、Bitwarden、1Password、KeePass（iOS：KeePassium / Strongbox；安卓：KeePassDX）、浏览器、其他（自定义名称），默认未设置；编辑页加「密码存在哪」选择行，详情页显示它并可一键「打开」\n\n## 下载\n\n- **Atlas.apk**：安卓（Android 8.0+），直接安装；覆盖安装，数据保留。\n- **Atlas.ipa**：iPhone（iOS 17+），未签名，用 SideStore / 爱思助手 / Sideloadly / 全能签自签后安装。\n- 网页版：https://huichen.dev/account-atlas/\n\n完整改动：https://github.com/Ckxkx/account-atlas/compare/v2.6...v2.7",
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.7/Atlas.ipa",
+          "size": 4780507,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Aidoku",
       "bundleIdentifier": "app.aidoku.Aidoku",
       "developerName": "Skitty",
@@ -382,6 +405,32 @@
       ]
     },
     {
+      "name": "BiliFast",
+      "bundleIdentifier": "com.kaichuan.bilifast",
+      "developerName": "KaiC",
+      "subtitle": "还是熟悉的味道，就是快了亿点点",
+      "localizedDescription": "从零写的第三方 B 站客户端：界面和官方 App 一样，内置 BTR 下载引擎，视频同时从多个 CDN 节点拉取，播放更快。非官方的个人项目，与哔哩哔哩无关。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BiliFast/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BiliFast/images/home.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BiliFast/images/video.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BiliFast/images/landscape.webp"
+      ],
+      "tintColor": "#FB7299",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "4",
+          "date": "2026-12-03T07:11:18Z",
+          "localizedDescription": "## 更新内容\n\n- 新增更多播放设置（小屏 ⋮ 里）：可关闭全屏时的同时在看人数，可选是否优先播放 HDR\n- 弹幕开关改为默认不记忆，和官方一致；想记住可在 播放设置 → 弹幕/字幕设置 打开“记忆弹幕开关状态”\n- 修复直接搜索默认词时带上“几小时前更新”的问题\n- 细节优化\n\n## 安装\n\n未签名的 IPA，用 SideStore、AltStore、Sideloadly 或 Feather 签名后安装。免费 Apple ID 的签名 7 天后过期，到期重签就行，数据不会丢。\n\nSideStore、AltStore Classic 和 Feather 可以添加源 `https://github.com/KaiC5504/BiliFast/releases/latest/download/source.json`，之后新版本直接在里面更新。",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.5.0-4/BiliFast-1.5.0-4.ipa",
+          "size": 19391555,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "BiliSponsorBlock",
       "bundleIdentifier": "tv.danmaku.bilianime",
       "developerName": "lcmovie",
@@ -449,6 +498,34 @@
       ]
     },
     {
+      "name": "Camlo",
+      "bundleIdentifier": "com.kianuni.Camlo",
+      "developerName": "Kianuni",
+      "subtitle": "开幕 · 零门槛「滑动解锁变身 + 动态锁屏」壁纸工坊",
+      "localizedDescription": "Camlo（开幕）是一款零门槛 iOS / iPadOS 原生 Core Animation 动态与滑动变身锁屏制作工坊：120Hz 实时试穿、陀螺仪 3D 裸眼视差、昼夜双生壁纸、AI 主体抠图遮挡时钟、视频/实况抽帧无缝循环，并支持免电脑一键直写锁屏。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Camlo/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Camlo/images/rembrandt_cellist_reverie.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Camlo/images/anime_ink_sketch_bloom.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Camlo/images/anime_cyber_visor_protocol.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Camlo/images/vangogh_cypress_wheatfield.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Camlo/images/guoxi_early_spring_jade_mist.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Camlo/images/saturn_equinox_eclipse.webp"
+      ],
+      "tintColor": "#6B4EFF",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "1.3.4",
+          "date": "2026-11-20T07:44:48Z",
+          "localizedDescription": "## Camlo v1.3.4 (Build 27)\n\n### 彻底修复 iOS 真机锁屏景深破框不触发 (#7, #3)\n- **定位并满足 `WallpaperKit` 原生景深白名单校验**：通过逆向 iOS `WallpaperKit.framework` (`supportsDepthEffect`)，确认系统会在切换真机锁屏前强制检查路径中是否包含 `Clownfish` 标记（`ParameterizedCA` 检查 `wallpaper.ca` 所在 `.wallpaper` 路径；`LayeredAnimation` 检查 `floatingAnimationFileNameKey` 指向的 `Floating.ca` 路径）；若不满足，系统即记录 `Depth not supported, collapsing floating view into foreground view` 并将前景层降级压到系统时间之后（导致在 Camlo App 内能遮挡 `09:41`，回到系统真机锁屏却总是时间压人物）。\n- **双引擎与历史壁纸自动原地自愈**：现已全面升级 3D `ParameterizedCA`（`7920.Camlo_Clownfish_3D-...wallpaper`）与滑动变身/实况 `LayeredAnimation`（`7400.Clownfish_WWDC_2022-...wallpaper` / `7400.WWDC_2022_Clownfish_Floating-...ca`）；**已保存在金库或外部导入的旧版 `.tendies` 壁纸**在升级至 `v1.3.4` 后会自动原地自愈迁移，无需重新创作。\n\n### 重塑 3D 陀螺仪 (`ParameterizedCA`) 立体视差与消重影 (#3)\n- **消除主体背后「双重轮廓重影」**：将背景 (`BG`) 与前景抠图 (`FG`) 的静止超采样倍率对齐为严格 `1:1`（`1.065x`），彻底解决旧版 `1.104x` 与 `1.052x` 尺寸不一致导致静止或晃动时人物头部、剑柄外侧露出一圈较大残影的问题。\n- **自动背景遮挡补全 (Occlusion Inpainting)**：在编译 3D 陀螺仪壁纸及金库自愈旧包时，自动对被前景抠图遮住的背景区域执行多尺度金字塔与水平扫线上下文补全，晃动手机错位时背后露出自然衔接的天空/云海/背景纹理，不再出现克隆人影。\n- **增加 `sublayerTransform` 3D 透视与立体倾斜**：收窄合理平移幅度并加入 `transform.rotation.x` / `transform.rotation.y` 空间倾角变换，还原接近原生的立体视差体验。\n- **云端全部 76 套官方 `.tendies` 同步升级**：涵盖「次元 3D」「海岸海报 3D」「iPhone Duo」「馆藏名画」共 76 套官方云端包已全部重新编译并通过 `CAPackage` 与 SHA-256 校验。\n\n---\n\n### Fix On-Device Lock Screen Clock-Depth (#7, #3)\n- **Satisfies `WallpaperKit` `Clownfish` Depth Gate**: Disassembling `WallpaperKit.framework` (`supportsDepthEffect`) confirmed that iOS collapses `FLOATING` behind the system clock (`\"Depth not supported, collapsing floating view into foreground view\"`) unless `\"Clownfish\"` appears in the `ParameterizedCA` bundle path or `LayeredAnimation` `Floating.ca` path. Both Camlo compilers (`7920.Camlo_Clownfish_3D-...wallpaper` & `7400.WWDC_2022_Clownfish_Floating-...ca`), all 76 cloud `.tendies` packs, and automatic in-place Vault/import self-healing now conform cleanly.\n\n### Overhaul 3D Gyroscope (`ParameterizedCA`) Spatial Depth & Ghosting Fix (#3)\n- **Exact 1:1 Rest Registration (`1.065x`)**: Aligns `Camlo_BG_Overscan` and `Camlo_FG_Overscan` scale identically so subjects register pixel-for-pixel at neutral rest.\n- **Exterior-Inward Background Occlusion Inpainting**: Automatically inpaints the occluded region behind `cutout_lock.png` / `cutout_unlock.png` in background JPEGs so tilting reveals continuous background scenery instead of a duplicated ghost silhouette.\n- **True 3D Perspective Tilt**: Adds `sublayerTransform` perspective projection (`m34 = -0.0010`), matched `zPosition=\"0\"` parallax planes, and subtle `transform.rotation.x/y` angular tilt alongside tight balanced translation.\n\n> ⚠️ **iOS Compatibility Reminder**: On-device Computer-Free Direct Write supports **iOS / iPadOS 26.0 – 27.3 beta 1** (Apple patched `worse_query` in `27.3 beta 2`). Creation, 120Hz preview, and `.tendies` export continue to work on all versions.",
+          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.4/Camlo_v1.3.4_Bilingual.ipa",
+          "size": 9563095,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "CarCanvas",
       "bundleIdentifier": "com.carcanvas.wq",
       "developerName": "LinkPass888",
@@ -489,6 +566,30 @@
           "downloadURL": "https://github.com/moffatman/chan/releases/download/v1.2.9%2B126-forked-engine/Chance.ipa",
           "size": 32818095,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "cilicili",
+      "bundleIdentifier": "com.rayc.cilicili",
+      "developerName": "Rone89",
+      "subtitle": "使用 SwiftUI 开发的哔哩哔哩第三方客户端",
+      "localizedDescription": "使用 SwiftUI 开发的第三方 iOS 客户端实验项目，重点探索更轻量的 B 站浏览、动态、视频播放和弹幕体验。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/cilicili/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/cilicili/images/home.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/cilicili/images/play.webp"
+      ],
+      "tintColor": "#F06090",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-03T09:38:46Z",
+          "localizedDescription": "## v2.0.1 更新说明（Build 334）\n\n本版本在 `v2.0.0` 基础上累计推进 80 个提交，重点补齐 **iOS 原生搜索联想词与最近历史体验**，全面重塑 **直播广场与直播间播放/聊天交互**，采用 **Apple HIG 与 Liquid Glass 规范升级播放器控件与设置面板**，并统一全端自适应页面边距与弹幕渲染架构。\n\n---\n\n### 一、搜索体验升级\n\n- **iOS 原生搜索联想词**：\n  - 修复 B 站联想词接口地址为 `https://s.search.bilibili.com/main/suggest`，将输入防抖缩短至 `200ms`，并在输入与请求在途期间保持联想态，避免每次键入时闪回“大家都在搜”。\n  - 采用 iOS `InsetGrouped` 圆角分组卡片与 `44pt` 内缩分割线设计；自动置顶最多 2 条命中的本地搜索历史（前缀匹配优先，展示时钟图标）并与远端联想词（放大镜图标）合并去重，最多展示 8 条。\n  - 支持关键词高亮：优先解析接口 `<em class=\"suggest_high_light\">` 标记并兜底不区分大小写子串匹配，以强调色半粗体突出匹配词。\n  - 实现双热区交互：点击整行直接收起键盘并搜索，点击右侧 `44×46pt` 的 `↖` 按钮将词条填入搜索框、保持聚焦并拉取下一级联想；卡片底部附带「搜索「当前关键词」」兜底入口。\n- **最近搜索历史**：支持本地保存最近 10 条搜索记录，在发现页展示并支持一键点击搜索、单条删除与一键清空；同步修复搜索状态快照未包含搜索历史的问题。\n- **直播间搜索**：搜索页新增支持直播间检索与结果展示。\n\n---\n\n### 二、直播广场与直播间全面升级\n\n- **直播广场改版**：\n  - 新增已关注主播头像条与「关注直播间」列表展示，重构分页加载链路提升稳定性。\n  - 将直播分区分类筛选整合进原生导航工具栏，保持列表视觉清爽。\n- **聊天优先的直播间布局**：\n  - 采用以聊天弹幕为主导的竖屏直播间布局，精简设置项与界面层级。\n  - 接入原生工具栏与全屏主播信息胶囊菜单；直播间播放设置弹窗与竖屏交互全面向视频详情页 1:1 对齐，竖屏全屏下采用适配竖屏弹窗、精简线路胶囊文案并优化底部工具栏样式。\n- **直播后台播放、画中画与「听直播」**：\n  - 直播间支持后台持续播放、系统画中画（PiP）以及应用内迷你播放器接管切换，菜单提供后台播放开关、竖屏 PiP 与迷你播放器快捷入口。\n  - 新增直播「听视频 / 听直播」纯音频播放模式，兼顾后台收听场景。\n- **直播播放与弹幕稳定性修复**：\n  - 修复直播 PiP 视频表面重复附着风暴、切出即刻被迷你播放器劫持及恢复卡顿问题，完善直播启播回退与卡顿恢复策略。\n  - 将直播弹幕全面统一到同步层渲染器（`DanmakuSynchronizedLayerView`），移除旧 Metal 弹幕后端与相关诊断残留，提升跨端时间轴同步稳定性。\n\n---\n\n### 三、播放器与视频详情页（Apple HIG & Liquid Glass）\n\n- **Liquid Glass 播放控件重设计**：\n  - 依照 iOS 26/27 Liquid Glass 与 Apple HIG 重设计全屏/竖屏自适应播放控件与全屏顶部状态栏胶囊。\n  - 全屏控制层布局与视频实际宽高比解耦；依据文本内容动态撑开清晰度与线路胶囊宽度，并针对顶部文字可读性、横屏位置偏移与进度条粗细进行细节打磨。\n- **播放与弹幕设置面板重构**：\n  - 统一全站设置齿轮图标，按 Apple HIG 重构视频详情与直播间的播放设置菜单及弹幕设置表单（Form），完善听视频模式回退逻辑。\n- **视频详情页功能与修复**：\n  - 相关推荐列表自动过滤已观看视频，加固详情页路由复用；新增「隐藏相关推荐统计数据」与「自定义详情默认内容标签页」设置项。\n  - 优化分集与详情弹窗交互，采用分层滚动优先（scroll-first）停靠高度与自适应高度策略；修复 iPhone Duo 分栏模式下内联清晰度/字幕弹窗导致播放页意外弹出的问题；修复「稍后再看」状态同步及首页推荐卡片发布时间展示。\n\n---\n\n### 四、动态、首页、我的页与全端布局规范\n\n- **自适应边距与排版统一**：\n  - 抽取统一自适应居中容器 `adaptiveCenteredFeedContainer`，将 iPhone 常规页面左右边距统一为 `16pt`，对齐首页、动态、直播、搜索（含骨架屏与空状态）、UP 主空间及 iPhone Duo 封面页间距。\n  - 动态流卡片字号排版与 UP 主徽章样式对齐首页卡片，动态详情页恢复顶部柔和滚动边缘效果。\n- **细节与基础体验修复**：\n  - **评论区**：修复新增评论追加后 gRPC 评论分页允许复用会话游标的问题。\n  - **看图器**：修复分页全屏图片缩放时底部安全区裁剪显示异常。\n  - **「我的」与动态页**：动态页头精简为纯头像展示；历史记录页面新增本地搜索能力；关于页面支持展示版本号与构建号。\n\n---\n\n### 五、发布产物与校验信息\n\n- **Git 提交**：`c82c7768`（`main` 分支）\n- **应用版本**：`2.0.1`（Build `334`）\n- **未签名 IPA**：`bili-release-unsigned.ipa`（Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **SHA-256 校验值**：\n  ```text\n  583b3275eaf9754ba0421cdef6ebc36eb93608c4d781c340ff1399a1e780d1ae  bili-release-unsigned.ipa\n  ```",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.0.1/bili-release-unsigned.ipa",
+          "size": 27768231,
+          "minOSVersion": "26.1"
         }
       ]
     },
@@ -537,6 +638,31 @@
           "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
           "size": 8940737,
           "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "CoolapkDesktop",
+      "bundleIdentifier": "com.coolapk.desktop",
+      "developerName": "coolapk-desktop",
+      "subtitle": "非官方酷安第三方客户端",
+      "localizedDescription": "基于 Tauri 2、Vue 3 和 Rust 的非官方酷安第三方客户端，支持浏览动态、搜索、收藏、私信等功能。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/comment.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/doscovery.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/home.webp"
+      ],
+      "tintColor": "#24C8DB",
+      "category": "social",
+      "versions": [
+        {
+          "version": "1.50.0",
+          "date": "2026-12-03T08:08:29Z",
+          "localizedDescription": "## v1.50.0 更新日志\r\n\r\n范围：`v1.49.0 → v1.50.0`\r\n\r\n### 新增\r\n\r\n#### 发帖与创作\r\n- 支持发布提问，并在输入时实时查找相似问题。\r\n- 支持发起投票及查看投票选项详情。\r\n- 支持发布二手商品并管理在售交易（改价、状态管理及按配置查看回收参考价）。\r\n- 支持创建并提交正式话题。\r\n\r\n#### 动态与评论\r\n- 动态详情新增「相关阅读」，并缓存已获取的推荐内容。\r\n- 支持查看动态修改历史版本详情。\r\n- 支持管理单条动态的可见范围与评论权限。\r\n- 支持回复转发、单独查看评论会话页及举报单条评论。\r\n\r\n#### 私信与通知\r\n- 私信支持云端置顶会话、批量管理会话及删除单条消息。\r\n- 私信收件箱支持按联系人、未读和草稿筛选。\r\n- 私信支持会话内及跨会话搜索定位消息，并汇总会话内的图片与链接。\r\n- 私信支持分享动态、回复和应用卡片。\r\n- 通知支持查看收到的回复并直达楼中楼，支持单条通知管理。\r\n- Android 端支持在系统通知栏直接快捷回复私信和评论。\r\n\r\n#### 社区探索与个人内容\r\n- 新增点评广场，并支持搜索点评对象。\r\n- 支持查看话题、应用、问题和数码产品的关注者列表。\r\n- 支持邀请酷友推荐好物榜单及调整好物清单商品顺序。\r\n- 应用详情支持加入应用集、调整应用集顺序及对比两个历史版本。\r\n- 新增我的动态筛选、我的评论筛选（含我的应用评论）及编辑我的商品店铺。\r\n- 收藏单支持置顶条目及跨收藏单批量复制、移动动态。\r\n- 支持云端浏览历史与最近访问记录管理。\r\n\r\n#### 账号、个性化与部署\r\n- 支持在客户端内查询资格并修改用户名。\r\n- 支持从酷安背景图库选择个人主页背景。\r\n- 支持管理手机与邮箱绑定，并同步酷安账号隐私设置。\r\n- 支持配置首页节点屏蔽与云端屏蔽关键词。\r\n- 支持按时间段定时切换夜间模式。\r\n- 表情面板支持浏览官方在线表情包。\r\n- Docker 镜像新增 ARM64 架构支持。\r\n\r\n### 优化\r\n\r\n- 桌面端侧边栏与顶栏统一采用线性矢量图标。\r\n- 桌面端侧边栏保持纯白极简风格，并将折叠开关移入底部，不再遮挡右侧栏目。\r\n- 顶栏搜索框改为轻量无边框胶囊样式，并优化窄窗下的占位显示。\r\n- 评论操作收拢至桌面端右键与移动端长按菜单，并补齐楼中楼回复入口。\r\n- 桌面端评论发布时间移至用户名同行显示。\r\n- 优化话题广场「创建话题」按钮在桌面端与移动端的布局表现。\r\n- 发布器话题标签支持整体增删与输入 `#` 就地联想，图片入口兼容视频。\r\n- 多图宫格改为仅在超过 9 张折叠时显示总数角标。\r\n- 优化大图关闭缩回时的边缘裁切与落位动画。\r\n- 过滤仅限官方原生广告 SDK 的神券栏目，并补充不支持页面提示。\r\n- 清理多处搜索框重复显示的清除按钮。\r\n\r\n### 修复\r\n\r\n- 修复正文内联表情加载失败与表情面板内置表情缩略图破图的问题。\r\n- 修复 Android 查看 HDR 图片时叠加独立原生弹窗的问题。",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0/coolapk-v1.50.0-ios-arm64-unsigned.ipa",
+          "size": 9337118,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -1334,6 +1460,35 @@
       ]
     },
     {
+      "name": "i短剧",
+      "bundleIdentifier": "com.local.STV",
+      "developerName": "my-name-is-alan",
+      "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
+      "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/01-home.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/02-channels.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/04-detail.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/05-player.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/07-danmaku.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/08-plugins.webp"
+      ],
+      "tintColor": "#F05060",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.12",
+          "buildVersion": "13",
+          "date": "2026-12-03T13:24:50Z",
+          "localizedDescription": "### i短剧 v1.0.12\n\n本版本合入 **Android TV 正式端（含 Android 5.0 兼容）**、**全端 WebDAV 配置三方合并引擎**，并集中修复多个影响播放、同步与桌面端交互的核心问题。\n\n#### Android TV 正式端与低版本兼容（#64 / #58）\n- 新增独立 Android TV 遥控器端界面（首页、片源、搜索、播放器与 WebDAV 同步），支持焦点导航与 TV 端交互。\n- Android 最低系统支持下探至 Android 5.0（API 21），补齐画中画与宽色域等高版本 API 降级保护。\n\n#### WebDAV 配置三方合并（三端 + 电视端，#69）\n- 引入跨端统一规格与共享测试集，基于本地哈希基线 `sync-base.json`（不含密码）对设置项、采集站、订阅、插件、TG 频道、首页文件夹、TVBox 与书源执行三方合并，彻底解决旧云端覆盖本机最新配置及已删除条目复活问题。\n- 接入 HTTP `ETag` / `If-Match` / `If-None-Match: *` 乐观并发与 412 自动重试机制，并在三端统一补齐恢复后过渡基线（`interimBase`）、混合大小写 TG 频道删除与排序、插件清空设置/域名同步、Android `music.preferLXSource` 合并及桌面端移动端前缀保留。\n\n#### 关键修复与体验增强\n- **红果同步与历史播放（#66）**：修复桌面端红果账号同步携带封面 URL 时的 Rust `RwLock` 自锁死锁；三端观看进度合并保护本机已解析剧名与封面不被空值/纯数字 ID 覆盖；修复红果插件更新后播放历史仍命中旧内置源或旧缓存导致空包报错的问题。\n- **桌面端 CMS 与搜索修复（#65）**：苹果 CMS 资源站自动处理一级父分类空列表（新增「全部/最新」及子分类回退）、透出站点关闭搜索的明确提示，并修复 Windows 搜索弹窗无法输入字符的问题。\n- **插件日志清理（#67）**：iOS、Android、Desktop 三端均支持查看并一键清空 JS 插件运行日志。\n- **竖屏视频方向锁定（#68）**：iOS 与 Android 手机端播放竖屏视频时锁定竖屏，防止重力感应误转横屏（手动全屏与平板设备不受影响）。\n- **音乐登录与 macOS 托盘**：iOS / Android 音乐插件恢复手机号、扫码、桌面端网页与手动 Cookie 登录入口；修复 macOS 桌面端开启「关闭按钮最小化到托盘」后点击红叉直接退出的问题，并支持点击 Dock 图标还原窗口。\n\n---\n- **iOS**：包内版本 1.0.12 build 13（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：109b649c604803199314072a5216dc16ae64b155\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/47110498921",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.12-release/STV-1.0.12b13-unsigned.ipa",
+          "size": 60250677,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "JoyComic",
       "bundleIdentifier": "com.example.joycomic",
       "developerName": "xiaoqi419",
@@ -1485,6 +1640,32 @@
           "downloadURL": "https://github.com/LightNovelShelf/Flutter/releases/download/v1.13.3/app-ios-unsigned.ipa",
           "size": 11911212,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "LiLite",
+      "bundleIdentifier": "com.liuliuya.PiliNative",
+      "developerName": "liuliuya2333",
+      "subtitle": "轻盈顺滑的第三方哔哩哔哩客户端",
+      "localizedDescription": "使用 SwiftUI / UIKit 从头编写的原生第三方哔哩哔哩客户端，支持 mpv / AVPlayer 双内核、弹幕、画中画与离线缓存，适配 iOS 26 Liquid Glass。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiLite/images/home.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiLite/images/play.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiLite/images/profile.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiLite/images/stream.webp"
+      ],
+      "tintColor": "#14C8F5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.60",
+          "date": "2026-12-04T01:13:54Z",
+          "localizedDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论再也打不开的问题。\n- 评论区刚弹出就收起时，不再从屏幕顶部滑下来。\n- 展开和收起评论区时，作者、标题和右侧按钮跟着评论区渐隐和恢复，不再先缩小再弹回；弹幕随评论区逐步上移，不再一下跳一行。\n- 收起评论区时把手不再多停留一瞬，展开后评论内容更早出现。\n\n### iPhone Duo\n\n- 合上再展开后不再留下空白侧栏，外屏上不再多出一张空白表单。\n- 内屏点评论时，视频随右侧评论栏一起让位。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
+          "size": 35311561,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -2324,6 +2505,33 @@
           "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
           "size": 4749498,
           "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "RepoPocket",
+      "bundleIdentifier": "com.wm0104.RepoPocket",
+      "developerName": "wm0104",
+      "subtitle": "在 iPhone、iPad 上浏览 GitHub 与管理 Git 项目",
+      "localizedDescription": "借助 Codex 辅助开发的 iOS 简易 GitHub 工具：浏览仓库与代码、编辑提交、管理发行版与 Actions，并支持本地 Git 操作。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/RepoPocket/images/app-home.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/RepoPocket/images/app-repository.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/RepoPocket/images/app-release-detail.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/RepoPocket/images/git-workspace.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/RepoPocket/images/git-staging.webp"
+      ],
+      "tintColor": "#1080F0",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "1.2.9",
+          "date": "2026-12-01T22:00:32Z",
+          "localizedDescription": "新增相册照片上传\n\n支持仓库上传、本地项目导入和 Issue／PR 评论插图。",
+          "downloadURL": "https://github.com/wm0104/RepoPocket/releases/download/v1.2.9/RepoPocket.ipa",
+          "size": 13588573,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -3231,6 +3439,31 @@
           "minOSVersion": "15.1"
         }
       ]
+    },
+    {
+      "name": "红果独立版",
+      "bundleIdentifier": "com.ooiua.hongguo.ios",
+      "developerName": "OOIUa",
+      "subtitle": "在 iPhone 上发现好剧，随时接着看",
+      "localizedDescription": "基于 SwiftUI 与 AVFoundation 构建的原生 iOS 短剧客户端。请求签名、媒体解密、缓存与播放均在本机完成，无需部署服务器或配置 API key。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Hongguo/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Hongguo/images/home.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Hongguo/images/theater.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Hongguo/images/my.webp"
+      ],
+      "tintColor": "#E8463F",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.37",
+          "date": "2026-12-03T11:37:47Z",
+          "localizedDescription": "### 新增\n- 横屏播放时，默认在左侧上下滑动调亮度、右侧调音量，左右滑动调进度。可在播放设置中将任一侧改为上下滑动切集，或关闭对应手势。\n- 横屏播放时轻点画面，顶部可查看系统时间和电量。\n- 弹幕支持官方表情包，文字和表情可在同一条弹幕中显示。\n\n### 优化\n- 统一本机和云端收藏入口，登录后可在同一处查看和管理收藏。\n- 调整沉浸暗场首页布局、底栏名称和预览进度显示。\n- 减少切换标签和滚动片单时的重复计算，复用已绘制的弹幕文字，降低播放时的绘制开销。\n\n### 修复\n- 修复剧集详情加载失败、选集列表为空导致无法开始播放的问题。\n- 修复搜索翻页失败时已获取的结果丢失的问题。",
+          "downloadURL": "https://github.com/OOIUa/hongguo-ios/releases/download/v0.1.37/Hongguo-iOS-0.1.37-unsigned.ipa",
+          "size": 2704780,
+          "minOSVersion": "17.0"
+        }
+      ]
     }
   ],
   "news": [
@@ -3244,6 +3477,17 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/TwinDesk/images/news.webp",
       "notify": true,
       "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.3.3"
+    },
+    {
+      "appID": "com.liuliuya.PiliNative",
+      "title": "LiLite 1.0.60 · 04 Dec 2026",
+      "identifier": "LiLite-release-v1.0.60",
+      "caption": "LiLite 1.0.60 is available.",
+      "date": "2026-12-04T01:13:54Z",
+      "tintColor": "#14C8F5",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiLite/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.60"
     },
     {
       "appID": "com.llayerlinux.LSX4RuntimeProbe",
@@ -3290,6 +3534,28 @@
       "url": "https://github.com/AsrielXuwu/swift-c001apk/releases/tag/v2.2.7"
     },
     {
+      "appID": "com.local.STV",
+      "title": "i短剧 1.0.12 · 03 Dec 2026",
+      "identifier": "i短剧-release-v1.0.12-release",
+      "caption": "i短剧 1.0.12 is available.",
+      "date": "2026-12-03T13:24:50Z",
+      "tintColor": "#F05060",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.12-release"
+    },
+    {
+      "appID": "com.ooiua.hongguo.ios",
+      "title": "红果独立版 0.1.37 · 03 Dec 2026",
+      "identifier": "红果独立版-release-v0.1.37",
+      "caption": "红果独立版 0.1.37 is available.",
+      "date": "2026-12-03T11:37:47Z",
+      "tintColor": "#E8463F",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Hongguo/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/OOIUa/hongguo-ios/releases/tag/v0.1.37"
+    },
+    {
       "appID": "io.nekohasekai.swipt",
       "title": "Swipt 0.1.0 · 03 Dec 2026",
       "identifier": "Swipt-release-nightly",
@@ -3301,6 +3567,17 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     {
+      "appID": "com.rayc.cilicili",
+      "title": "cilicili 2.0.1 · 03 Dec 2026",
+      "identifier": "cilicili-release-v2.0.1",
+      "caption": "cilicili 2.0.1 is available.",
+      "date": "2026-12-03T09:38:46Z",
+      "tintColor": "#F06090",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/cilicili/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Rone89/cilicili/releases/tag/v2.0.1"
+    },
+    {
       "appID": "com.thm.orcaios",
       "title": "Orca 0.1.7 · 03 Dec 2026",
       "identifier": "Orca-release-v0.1.7",
@@ -3310,6 +3587,28 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Orca/images/news.webp",
       "notify": true,
       "url": "https://github.com/huami1314/orca-ios/releases/tag/v0.1.7"
+    },
+    {
+      "appID": "com.coolapk.desktop",
+      "title": "CoolapkDesktop 1.50.0 · 03 Dec 2026",
+      "identifier": "CoolapkDesktop-release-v1.50.0",
+      "caption": "CoolapkDesktop 1.50.0 is available.",
+      "date": "2026-12-03T08:08:29Z",
+      "tintColor": "#24C8DB",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CoolapkDesktop/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/coolapk-desktop/coolapk-desktop/releases/tag/v1.50.0"
+    },
+    {
+      "appID": "com.kaichuan.bilifast",
+      "title": "BiliFast 1.5.0 · 03 Dec 2026",
+      "identifier": "BiliFast-release-v1.5.0-4",
+      "caption": "BiliFast 1.5.0 is available.",
+      "date": "2026-12-03T07:11:18Z",
+      "tintColor": "#FB7299",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BiliFast/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/KaiC5504/BiliFast/releases/tag/v1.5.0-4"
     },
     {
       "appID": "com.github.cyrilpeng.veneranext",
@@ -3400,6 +3699,17 @@
       "url": "https://github.com/LinkPass888/Kazumi-Swift/releases/tag/v3.1.4"
     },
     {
+      "appID": "dev.huichen.atlas",
+      "title": "Account Atlas 2.7 · 02 Dec 2026",
+      "identifier": "Account Atlas-release-v2.7",
+      "caption": "Account Atlas 2.7 is available.",
+      "date": "2026-12-02T10:43:44Z",
+      "tintColor": "#0A84FF",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AccountAtlas/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Ckxkx/account-atlas/releases/tag/v2.7"
+    },
+    {
       "appID": "com.armsx2.ios",
       "title": "ARMSX2 nightly-20261202 · 02 Dec 2026",
       "identifier": "ARMSX2-release-nightly-20261202",
@@ -3420,6 +3730,17 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/RyukSign/images/news.webp",
       "notify": true,
       "url": "https://github.com/faroukbmiled/RyukSign/releases/tag/v4.3.0"
+    },
+    {
+      "appID": "com.wm0104.RepoPocket",
+      "title": "RepoPocket 1.2.9 · 01 Dec 2026",
+      "identifier": "RepoPocket-release-v1.2.9",
+      "caption": "RepoPocket 1.2.9 is available.",
+      "date": "2026-12-01T22:00:32Z",
+      "tintColor": "#1080F0",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/RepoPocket/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/wm0104/RepoPocket/releases/tag/v1.2.9"
     },
     {
       "appID": "com.zephyr.breeze",
@@ -3893,6 +4214,17 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WQGuard/images/news.png",
       "notify": true,
       "url": "https://github.com/Kianuni/WQGuard/releases/tag/v1.3.6"
+    },
+    {
+      "appID": "com.kianuni.Camlo",
+      "title": "Camlo 1.3.4 · 20 Nov 2026",
+      "identifier": "Camlo-release-v1.3.4",
+      "caption": "Camlo 1.3.4 is available.",
+      "date": "2026-11-20T07:44:48Z",
+      "tintColor": "#6B4EFF",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Camlo/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Kianuni/Camlo/releases/tag/v1.3.4"
     },
     {
       "appID": "org.animeko.animeko",
