@@ -22,6 +22,9 @@
 
 ## Available Apps
 
+### <a href="https://github.com/Ckxkx/account-atlas"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/AccountAtlas/icon.webp" alt="Account Atlas icon" width="24" align="top"> Account Atlas</a>
+记录邮箱和手机号绑定的各类账号 — 支持卡包视图、关系图与可选的端到端加密同步，数据仅存本地。
+
 ### <a href="https://github.com/Aidoku/Aidoku"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Aidoku/icon.png" alt="Aidoku icon" width="24" align="top"> Aidoku</a>
 A free and open source manga reading application for iOS and iPadOS.
 
@@ -70,6 +73,9 @@ A native ARM64 PlayStation 2 emulator for iOS and iPadOS, forked from PCSX2.
 ### <a href="https://github.com/XIaodou0416/Beans-Music"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Beans-Music/icon.png" alt="Beans Music icon" width="24" align="top"> Beans Music</a>
 开源 SwiftUI 多源音乐播放器，聚合网易云、QQ 音乐与酷狗。
 
+### <a href="https://github.com/KaiC5504/BiliFast"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/BiliFast/icon.webp" alt="BiliFast icon" width="24" align="top"> BiliFast</a>
+还是熟悉的味道，就是快了亿点点 — 从零写的第三方 B 站客户端，内置 BTR 引擎同时从多个 CDN 节点拉取视频。
+
 ### <a href="https://github.com/lcmovie/BiliSponsorBlock-ios"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/BiliSponsorBlock/icon.webp" alt="BiliSponsorBlock icon" width="24" align="top"> BiliSponsorBlock</a>
 官方哔哩哔哩 iOS App 的 SponsorBlock 空降助手插件——自动跳过赞助、自我推广、片头片尾等片段，支持分类独立设置与进度条彩色标记。
 
@@ -79,17 +85,26 @@ A native ARM64 PlayStation 2 emulator for iOS and iPadOS, forked from PCSX2.
 ### <a href="https://github.com/breeze-project-org/Breeze"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Breeze/icon.png" alt="Breeze icon" width="24" align="top"> Breeze</a>
 使用 Flutter 构建的开源漫画阅读器，通过插件接入多个漫画源。
 
+### <a href="https://github.com/Kianuni/Camlo"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Camlo/icon.webp" alt="Camlo icon" width="24" align="top"> Camlo</a>
+开幕 · 零门槛「滑动解锁变身 + 动态锁屏」壁纸工坊 — 内置官方云端壁纸，免电脑、免越狱一键直写 iOS 26 / 27 锁屏。
+
 ### <a href="https://github.com/LinkPass888/CarCanvas"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/CarCanvas/icon.png" alt="CarCanvas icon" width="24" align="top"> CarCanvas</a>
 用自己的照片替换 CarPlay 壁纸，支持原始缓存备份与恢复。
 
 ### <a href="https://github.com/moffatman/chan"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Chance/icon.webp" alt="Chance icon" width="24" align="top"> Chance</a>
 适用于 iOS 与 Android 的匿名版浏览器——基于 Flutter 的客户端，支持多栏布局、媒体画廊、收藏串帖、过滤器与归档支持。
 
+### <a href="https://github.com/Rone89/cilicili"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/cilicili/icon.webp" alt="cilicili icon" width="24" align="top"> cilicili</a>
+使用 SwiftUI 开发的哔哩哔哩第三方客户端 — 专注更轻量的浏览、动态、视频播放和弹幕体验。
+
 ### <a href="https://github.com/mengangs/Cloudn"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Cloudn/icon.png" alt="Cloudn icon" width="24" align="top"> Cloudn</a>
 开源网盘与短视频解析下载器，粘贴链接即可本地解析并高速下载。
 
 ### <a href="https://github.com/Wow-CaiCai/Coda"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Coda/icon.png" alt="Coda icon" width="24" align="top"> Coda</a>
 原生 SwiftUI 多平台音乐客户端，同一界面搜索、收藏、播放网易云、QQ、酷狗、汽水与波点。
+
+### <a href="https://github.com/coolapk-desktop/coolapk-desktop"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/CoolapkDesktop/icon.webp" alt="CoolapkDesktop icon" width="24" align="top"> CoolapkDesktop</a>
+非官方酷安第三方客户端 — 基于 Tauri 2、Vue 3 和 Rust，支持浏览动态、搜索、收藏与私信。
 
 ### <a href="https://github.com/boierito/Crumb"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Crumb/icon.png" alt="Crumb icon" width="24" align="top"> Crumb</a>
 开源 App Store 下载器，用自己的 Apple ID 搜索、选择版本并导出 IPA，无需越狱。
@@ -193,6 +208,9 @@ Torrent client for iOS.
 ### <a href="https://github.com/alexsvitlov/iTransmission"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/iTransmission/icon.png" alt="iTransmission icon" width="24" align="top"> iTransmission</a>
 把 Transmission BT 客户端带到 iPhone 与 iPad：磁力链、种子文件与队列。
 
+### <a href="https://github.com/my-name-is-alan/iDuanJu"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/iDuanJu/icon.webp" alt="i短剧 icon" width="24" align="top"> i短剧</a>
+免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 — 通过插件、TVBox 配置、本地小说与 Telegram 频道自行导入内容。
+
 ### <a href="https://github.com/xiaoqi419/JoyComic"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/JoyComic/icon.png" alt="JoyComic icon" width="24" align="top"> JoyComic</a>
 哔咔 & 禁漫双源 iOS 漫画阅读器。
 
@@ -213,6 +231,9 @@ Kodi 媒体中心的社区 iOS IPA 自动构建，GPL 开源，包未签名。
 
 ### <a href="https://github.com/LightNovelShelf/Flutter"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/LightNovelShelf/icon.png" alt="LightNovelShelf icon" width="24" align="top"> LightNovelShelf</a>
 轻书架官方 Flutter 客户端，支持书架、在线阅读、翻页动画与自动更新。
+
+### <a href="https://github.com/liuliuya2333/LiLite"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/LiLite/icon.webp" alt="LiLite icon" width="24" align="top"> LiLite</a>
+轻盈顺滑的第三方哔哩哔哩客户端 — SwiftUI / UIKit 原生编写，支持 mpv / AVPlayer 双内核、弹幕与离线缓存。
 
 ### <a href="https://github.com/mxhm11cr/LinuxRunner"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/LinuxRunner/icon.png" alt="LinuxRunner icon" width="24" align="top"> LinuxRunner</a>
 在 iOS 上运行 ARM64 Linux 应用和桌面环境，无需越狱、虚拟机或 JIT。
@@ -321,6 +342,9 @@ A PlayStation 3 emulator for iPhone and iPad, built on RPCS3.
 
 ### <a href="https://github.com/Reukix/Reloc"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Reloc/icon.png" alt="Reloc icon" width="24" align="top"> Reloc</a>
 开源 iOS 定位模拟工具，通过本地回环以 iAP2 / NMEA 向系统注入 GPS 坐标。
+
+### <a href="https://github.com/wm0104/RepoPocket"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/RepoPocket/icon.webp" alt="RepoPocket icon" width="24" align="top"> RepoPocket</a>
+在 iPhone、iPad 上浏览 GitHub 与管理 Git 项目 — 支持阅读代码与 README、编辑提交、下载文件，并管理发行版与 Actions。
 
 ### <a href="https://github.com/TarbleFR/RewindBox"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/RewindBox/icon.png" alt="RewindBox icon" width="24" align="top"> RewindBox</a>
 独立维护的 NeoStation iOS 分支，内嵌 Libretro、MeloNX、Dolphin、ARMSX2 与 RPCS3。
@@ -438,6 +462,9 @@ YouTube mod for iOS packed with customizable tweaks — no ads, background playb
 
 ### <a href="https://github.com/huamurui/zhihu-minus-minus"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/ZhihuMinusMinus/icon.png" alt="ZhihuMinusMinus icon" width="24" align="top"> ZhihuMinusMinus</a>
 轻量、纯净的第三方知乎客户端，基于 React Native (Expo) 构建，无广告，支持多账号切换、游客模式与深色模式。
+
+### <a href="https://github.com/OOIUa/hongguo-ios"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Hongguo/icon.webp" alt="红果独立版 icon" width="24" align="top"> 红果独立版</a>
+在 iPhone 上发现好剧，随时接着看 — 基于 SwiftUI 与 AVFoundation 构建的原生 iOS 短剧客户端，请求签名、媒体解密与播放均在本机完成。
 
 ## Project Layout
 

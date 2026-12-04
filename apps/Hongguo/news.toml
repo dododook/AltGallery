@@ -1,0 +1,5 @@
+# Promo image settings for templates/render_news.py --out apps/Hongguo
+# Run: uv run templates/render_news.py --out apps/Hongguo
+# All keys optional; omit [colors] to derive from config.toml tint colors.
+name = "红果独立版"
+tagline = "在 iPhone 上发现好剧\n随时接着看"
