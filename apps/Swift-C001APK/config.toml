@@ -1,0 +1,45 @@
+# altgen config for the Swift C001APK AltStore source.
+# Fields taken from AsrielXuwu/swift-c001apk apps.json.
+# IPA from GitHub Releases: Swift-C001APK-vX.Y.Z-unsigned.ipa
+# (each release also ships a duplicate Swift-C001APK-unsigned.ipa).
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "AsrielXuwu/swift-c001apk"
+
+[source]
+name = "Swift C001APK"
+subtitle = "Swift C001APK AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for Swift C001APK"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.png"
+website = "https://github.com/AsrielXuwu/swift-c001apk"
+tint_color = "#0FC060"
+
+[app]
+name = "Swift C001APK"
+bundle_identifier = "app.asxw.s001.ios"
+developer_name = "AsrielXuwu"
+subtitle = "原生 iOS SwiftUI 酷安客户端"
+description = "原生 SwiftUI 第三方酷安客户端，支持 Liquid Glass 界面、实况/HDR 图片、私信、收藏夹同步与关键词过滤。IPA 未签名，装之前要签。需要 iOS 26+。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Swift-C001APK/icon.png"
+screenshots = [
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Swift-C001APK/images/home.png",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Swift-C001APK/images/detail.png",
+  "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Swift-C001APK/images/profile.png",
+]
+tint_color = "#0FC060"
+min_os_version = "26.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Prefer the versioned IPA so each release matches one asset, not the
+# duplicate Swift-C001APK-unsigned.ipa.
+asset_pattern = "^Swift-C001APK-v.*-unsigned\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Swift-C001APK/images/news.png"
+
+[output]
+path = "apps.json"

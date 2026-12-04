@@ -373,6 +373,9 @@ Torrent streaming client for iOS, iPadOS, tvOS and Mac (Catalyst), written in Sw
 ### <a href="https://github.com/StikDebug/StikDebug"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/StikDebug/icon.png" alt="StikDebug icon" width="24" align="top"> StikDebug</a>
 基于 idevice 的本机 JIT 开启器与开发者工具箱，需要 iOS 17.4+。
 
+### <a href="https://github.com/AsrielXuwu/swift-c001apk"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Swift-C001APK/icon.png" alt="Swift C001APK icon" width="24" align="top"> Swift C001APK</a>
+原生 SwiftUI 第三方酷安客户端，支持液态玻璃界面与收藏夹同步。
+
 ### <a href="https://github.com/swipt-automation/swipt"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Swipt/icon.png" alt="Swipt icon" width="24" align="top"> Swipt</a>
 iOS 自动化平台：JavaScript swiplets、TypeScript SDK 与 MCP API。
 
