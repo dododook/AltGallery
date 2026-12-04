@@ -20,11 +20,11 @@
       "tintColor": "#70C0F0",
       "versions": [
         {
-          "version": "0.2.11",
-          "date": "2026-12-01T12:44:07Z",
-          "localizedDescription": "## Android performance\n\n- The ARMv7 JIT now runs more guest instructions natively and reuses translated blocks across decode-cache collisions.\n- Accelerates composition of eligible CoreGraphics bitmaps and improves Home and Settings responsiveness on Android.\n\nOn a Pixel 6, the median Notes keyboard delay fell from 2.531 s to 1.242 s, and final-keystroke-to-visible-text delay fell from 429 ms to 191 ms. Each version was measured five times against the same workload. These are reductions of 50.9% and 55.5%, respectively.\n\nThe Android candidate was also tested with Settings, Photos albums, Calculator, BuzzBee, Calendar, Clock, Messages, and Videos.\n\n## Downloads\n\n- Android users can install the signed arm64 APK as an update to 0.2.10.\n- iOS users can sideload the unsigned arm64 IPA. The IPA updates the version and build number and preserves the 0.2.10 iOS executable and bundled assets.\n- SHA-256 checksums for both downloads are included.",
-          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.2.11/PortQuarry-0.2.11-iOS-arm64-unsigned.ipa",
-          "size": 3817931,
+          "version": "0.3.2",
+          "date": "2026-12-03T18:34:15Z",
+          "localizedDescription": "## Game icon fix\n\nRestores missing iOS 6 Home Screen icons for games that use indexed PNGs, including Fruit Ninja: Puss in Boots and Jetpack Joyride. Imported apps and saves carry over when updating PortQuarry in place.\n\n## Downloads\n\n- iPhone and iPad. Sign and sideload the arm64 IPA. Requires iOS or iPadOS 17 or later.\n- Android. Install the signed arm64 APK over your existing PortQuarry installation.\n\nBring your own lawfully obtained game files. Third-party games and iOS firmware are supplied separately by users.",
+          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.3.2/PortQuarry-0.3.2-iOS-arm64-unsigned.ipa",
+          "size": 3850497,
           "minOSVersion": "17.0"
         }
       ]
@@ -33,14 +33,14 @@
   "news": [
     {
       "appID": "dev.portquarry.ios",
-      "title": "PortQuarry 0.2.11 · 01 Dec 2026",
-      "identifier": "PortQuarry-release-v0.2.11",
-      "caption": "PortQuarry 0.2.11 is available.",
-      "date": "2026-12-01T12:44:07Z",
+      "title": "PortQuarry 0.3.2 · 03 Dec 2026",
+      "identifier": "PortQuarry-release-v0.3.2",
+      "caption": "PortQuarry 0.3.2 is available.",
+      "date": "2026-12-03T18:34:15Z",
       "tintColor": "#70C0F0",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/news.png",
       "notify": true,
-      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.2.11"
+      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.3.2"
     }
   ]
 }
