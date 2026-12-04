@@ -1,0 +1,38 @@
+# altgen config for the iap2loc AltStore source.
+# IPA from GitHub Releases: iap2loc-ios.ipa (skip the bundled sibling).
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "D1ngtalk/iap2loc"
+
+[source]
+name = "iap2loc"
+subtitle = "iap2loc AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for iap2loc"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iap2loc/icon.png"
+website = "https://github.com/D1ngtalk/iap2loc"
+tint_color = "#33D1F5"
+
+[app]
+name = "iap2loc"
+bundle_identifier = "io.github.d1ngtalk.iap2loc"
+developer_name = "D1ngtalk"
+subtitle = "Cross-platform iOS location changer over iAP2"
+description = "iap2loc 通过 iAP2 向 iOS 下发 NMEA 定位。iOS 版在本机进程内注册虚拟配件，不需要蓝牙配对或电脑。IPA 未签名，装之前要签；Live Activity 扩展 io.github.d1ngtalk.iap2loc.activity 需要一并签名。MFi 身份在 App 内导入，仓库不打包。需要 iOS 16+。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iap2loc/icon.png"
+screenshots = []
+tint_color = "#33D1F5"
+min_os_version = "16.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Releases also ship iap2loc-ios-bundled.ipa; match the plain iOS IPA.
+asset_pattern = "^iap2loc-ios\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iap2loc/images/news.png"
+
+[output]
+path = "apps.json"

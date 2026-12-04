@@ -1,0 +1,8 @@
+# render_news.py config: python templates/render_news.py --out apps/iap2loc
+
+name = "iap2loc"
+tagline = "通过 iAP2 下发 iOS 定位"
+
+[colors]
+tint = "#33D1F5"
+tint_alt = "#33D1F5"

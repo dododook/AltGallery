@@ -181,6 +181,9 @@ iOS 27 MobileGestalt 编辑器，支持地区代码、设备预设与备份。
 ### <a href="https://github.com/Leviidev/Husk"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Husk/icon.png" alt="Husk icon" width="24" align="top"> Husk</a>
 在 iOS 上运行 Android 应用：导入 APK 即可全屏打开，需要 JIT 与调试器。
 
+### <a href="https://github.com/D1ngtalk/iap2loc"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/iap2loc/icon.png" alt="iap2loc icon" width="24" align="top"> iap2loc</a>
+跨平台 iOS 虚拟定位客户端，iPhone 本机通过 iAP2 下发定位，无需电脑。
+
 ### <a href="https://github.com/Absenti/iBuilder"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/iBuilder/icon.webp" alt="iBuilder icon" width="24" align="top"> iBuilder</a>
 在 iPhone 上把 Switch 游戏构建成原生 iOS 应用——用你自己的游戏转储在手机上完成打包。需要 A14 或更新芯片、iOS 26。
 
