@@ -3108,6 +3108,25 @@
       ]
     },
     {
+      "name": "Swipterm",
+      "bundleIdentifier": "io.nekohasekai.swipterm",
+      "developerName": "nekohasekai",
+      "subtitle": "Linux environment and Ghostty terminal for iOS",
+      "localizedDescription": "A Linux environment and Ghostty-based terminal for iOS. It boots unmodified ARM64 Linux kernels with a custom ARM64 emulator and a native Ghostty terminal. Sideloaded builds can turn on optional JIT through Swipt.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Swipterm/icon.png",
+      "tintColor": "#384048",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-04T06:38:56Z",
+          "localizedDescription": "* Add native kernel support\n* Add container port forwarding panel\n* Restyle sidebar and toolbar to match terminal theme\n* Show color swatches in theme picker\n* Fixes and improvements",
+          "downloadURL": "https://gh-proxy.com/https://github.com/swipt-automation/Swipterm/releases/download/v0.1.1/Swipterm.ipa",
+          "size": 27280850,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "TDrive",
       "bundleIdentifier": "com.jeetraj.tdrive",
       "developerName": "ndgthuan",
@@ -3951,6 +3970,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iap2loc/images/news.png",
       "notify": true,
       "url": "https://github.com/D1ngtalk/iap2loc/releases/tag/v0.2.3"
+    },
+    {
+      "appID": "io.nekohasekai.swipterm",
+      "title": "Swipterm 0.1.1 · 04 Dec 2026",
+      "identifier": "Swipterm-release-v0.1.1",
+      "caption": "Swipterm 0.1.1 is available.",
+      "date": "2026-12-04T06:38:56Z",
+      "tintColor": "#384048",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Swipterm/images/news.png",
+      "notify": true,
+      "url": "https://github.com/swipt-automation/Swipterm/releases/tag/v0.1.1"
     },
     {
       "appID": "com.thm.orcaios",
