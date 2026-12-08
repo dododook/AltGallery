@@ -1,0 +1,38 @@
+# altgen config for the WCLab AltStore source.
+# IPA from GitHub Releases: WCLab_X.Y.Z.ipa (skip the TrollStore .tipa).
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "huami1314/WCLab"
+
+[source]
+name = "WCLab"
+subtitle = "WCLab AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for WCLab"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WCLab/icon.png"
+website = "https://github.com/huami1314/WCLab"
+tint_color = "#07C160"
+
+[app]
+name = "WCLab"
+bundle_identifier = "com.huami.wclab"
+developer_name = "huami1314"
+subtitle = "在 iPhone 上开关微信灰度实验"
+description = "微信实验室：在 iPhone 上直接开关微信灰度实验，不注入、不重签、不越狱。改的是微信本地实验缓存。侧载 IPA 面向 iOS 26 / 27，签名需要可用的 App Group。巨魔请用仓库里的 .tipa。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WCLab/icon.png"
+screenshots = []
+tint_color = "#07C160"
+min_os_version = "26.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Releases also ship WCLab_X.Y.Z.tipa for TrollStore; match the sideload IPA.
+asset_pattern = "^WCLab_.*\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WCLab/images/news.png"
+
+[output]
+path = "apps.json"

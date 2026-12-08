@@ -439,6 +439,9 @@ GPL-3.0 开源原生 Stremio 客户端，基于 stremio-core 与 libmpv。
 ### <a href="https://github.com/lo-cafe/winston"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Winston/icon.png" alt="Winston icon" width="24" align="top"> Winston</a>
 免费开源的原生 iOS Reddit 客户端。
 
+### <a href="https://github.com/huami1314/WCLab"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/WCLab/icon.png" alt="WCLab icon" width="24" align="top"> WCLab</a>
+微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱。
+
 ### <a href="https://github.com/kolbicz/WQFiles"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/WQFiles/icon.png" alt="WQ Files icon" width="24" align="top"> WQ Files</a>
 iOS 26/27 文件管理器（worse_query），可浏览其他 App 容器、编辑 plist / hex / SQLite，无需越狱。
 

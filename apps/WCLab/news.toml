@@ -1,0 +1,8 @@
+# render_news.py config: python templates/render_news.py --out apps/WCLab
+
+name = "WCLab"
+tagline = "在 iPhone 上开关微信灰度实验"
+
+[colors]
+tint = "#07C160"
+tint_alt = "#07C160"
