@@ -37,6 +37,9 @@ A free and open source manga reading application for iOS and iPadOS.
 ### <a href="https://github.com/dododook/my-ipas/releases/tag/AltStoreClassic-2.3b3"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/AltStore-Classic/icon.png" alt="AltStore Classic icon" width="24" align="top"> AltStore Classic</a>
 Riley Testut 的官方侧载商店，2.3 起支持远程 AltServer。
 
+### <a href="https://github.com/imxieyi/Kernarium"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Andarium/icon.webp" alt="Andarium icon" width="24" align="top"> Andarium</a>
+Android on iPhone and iPad — runs a full Android system natively on iOS, powered by the Kernarium runtime.
+
 ### <a href="https://github.com/AniBakaBaka/AniBaka"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/AniBaka/icon.png" alt="AniBaka icon" width="24" align="top"> AniBaka</a>
 跨平台番剧聚合与弹幕客户端，多番剧源、多弹幕、高清无广告，支持动漫实时超分辨率。
 
@@ -178,6 +181,9 @@ iOS 27 MobileGestalt 编辑器，支持地区代码、设备预设与备份。
 ### <a href="https://github.com/pookjw/HermesEnabler"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/HermesEnabler/icon.png" alt="HermesEnabler icon" width="24" align="top"> HermesEnabler</a>
 给任意 Apple Watch 开启 Hermès / Ultra 表盘，以及显示、传感器与 Siri 调整。需要 watchOS 27.0–27.3 beta 1。
 
+### <a href="https://github.com/zxsos/HGhubX"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/HGhubX/icon.webp" alt="HGhubX icon" width="24" align="top"> HGhubX</a>
+按需接入第三方插件与站点订阅的纯壳视频客户端——基于 Tauri 2，支持局域网推源与跨端扫码同步。
+
 ### <a href="https://github.com/Leviidev/Husk"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Husk/icon.png" alt="Husk icon" width="24" align="top"> Husk</a>
 在 iOS 上运行 Android 应用：导入 APK 即可全屏打开，需要 JIT 与调试器。
 
@@ -243,6 +249,9 @@ Kodi 媒体中心的社区 iOS IPA 自动构建，GPL 开源，包未签名。
 
 ### <a href="https://github.com/LiveContainer/LiveContainer"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/LiveContainer+SideStore/icon.png" alt="LiveContainer+SideStore icon" width="24" align="top"> LiveContainer+SideStore</a>
 An app launcher that runs iOS apps without actually installing them, with a built-in SideStore for refreshing your apps.
+
+### <a href="https://github.com/ChrisMack32/Locus"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Locus/icon.webp" alt="Locus icon" width="24" align="top"> Locus</a>
+Free and open-source iPhone location teleport — tap the map, search a place, or drive a route to spoof GPS for other apps.
 
 ### <a href="https://github.com/lpfoj/lsx4"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/LSX4/icon.png" alt="LSX4 icon" width="24" align="top"> LSX4</a>
 开源 PS4/PS5 模拟器；当前 iOS 构建支持 PS4 游玩，需要 iOS 26+ 与 JIT。
@@ -315,6 +324,9 @@ Orca（智能体开发环境）的 iPhone 客户端——与智能体对话、�
 
 ### <a href="https://github.com/bggRGjQaUbCoE/PiliPlus"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/PiliPlus/icon.png" alt="PiliPlus icon" width="24" align="top"> PiliPlus</a>
 使用Flutter开发的BiliBili第三方客户端。
+
+### <a href="https://github.com/Duke486/PixAP"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/PixAP/icon.webp" alt="PixAP icon" width="24" align="top"> PixAP</a>
+专为 iPhone 和 iPad 打造的原生 Pixiv 客户端 — 支持插画、漫画、动图与小说浏览。
 
 ### <a href="https://github.com/Eslzzyl/Pixiv-SwiftUI"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Pixiv-SwiftUI/icon.png" alt="Pixiv-SwiftUI icon" width="24" align="top"> Pixiv-SwiftUI</a>
 基于 SwiftUI 的 Pixiv 第三方客户端，支持插画、漫画与小说。
