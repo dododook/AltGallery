@@ -23,11 +23,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.60",
-          "date": "2026-12-04T01:13:54Z",
-          "localizedDescription": "### 竖屏视频\n\n- 修复评论区刚收起就再点评论后，评论再也打不开的问题。\n- 评论区刚弹出就收起时，不再从屏幕顶部滑下来。\n- 展开和收起评论区时，作者、标题和右侧按钮跟着评论区渐隐和恢复，不再先缩小再弹回；弹幕随评论区逐步上移，不再一下跳一行。\n- 收起评论区时把手不再多停留一瞬，展开后评论内容更早出现。\n\n### iPhone Duo\n\n- 合上再展开后不再留下空白侧栏，外屏上不再多出一张空白表单。\n- 内屏点评论时，视频随右侧评论栏一起让位。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.60/LiLite-1.0.60-unsigned.ipa",
-          "size": 35311561,
+          "version": "1.0.68",
+          "date": "2026-12-08T01:49:12Z",
+          "localizedDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
+          "size": 37140992,
           "minOSVersion": "17.0"
         }
       ]
@@ -36,14 +36,14 @@
   "news": [
     {
       "appID": "com.liuliuya.PiliNative",
-      "title": "LiLite 1.0.60 · 04 Dec 2026",
-      "identifier": "LiLite-release-v1.0.60",
-      "caption": "LiLite 1.0.60 is available.",
-      "date": "2026-12-04T01:13:54Z",
+      "title": "LiLite 1.0.68 · 08 Dec 2026",
+      "identifier": "LiLite-release-v1.0.68",
+      "caption": "LiLite 1.0.68 is available.",
+      "date": "2026-12-08T01:49:12Z",
       "tintColor": "#14C8F5",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiLite/images/news.webp",
       "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.60"
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.68"
     }
   ]
 }

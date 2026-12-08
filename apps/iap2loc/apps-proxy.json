@@ -18,7 +18,7 @@
         {
           "version": "0.2.3",
           "date": "2026-12-04T07:24:54Z",
-          "localizedDescription": "## v0.2.3\r\n**现已支持 iOS 独立应用，无需其他设备即可使用**\r\n\r\nbundled版内置密钥，其他版本需要自行提取 `identity.pk8` + `certificate.p7b` 放入 `./identity` 文件夹",
+          "localizedDescription": "## v0.2.3\r\n**现已支持 iOS 独立应用，无需其他设备即可使用**\r\n\r\nbundled版内置密钥，其他版本需要自行提取 `identity.pk8` + `certificate.p7b` 放入 `./identity` 文件夹\r\n\r\nThe bundled version has built-in MFi keys, while other versions require users to manually extract `identity.pk8` and `certificate.p7b` and place them in the `./identity` folder",
           "downloadURL": "https://gh-proxy.com/https://github.com/D1ngtalk/iap2loc/releases/download/v0.2.3/iap2loc-ios.ipa",
           "size": 4107638,
           "minOSVersion": "16.0"

@@ -21,11 +21,11 @@
       "tintColor": "#EE3B45",
       "versions": [
         {
-          "version": "1.1.6",
-          "date": "2026-12-02T17:16:31Z",
-          "localizedDescription": "# GuoDuo 1.1.6 · 半折叠触控板 + 双指手势\n\n## 半折叠（iPhone Duo / 折叠屏桌面模式）\n- **下半屏改成触控板**：双指上下滑切集，双指左滑进剧集详情，双指右滑返回；单指左右滑快进快退，左半边上下调亮度、右半边调音量。\n- 常用按钮常驻在触控板上，不用再点「更多」。播放时按钮几秒后自动淡出，暂停时回来。\n\n## 手势\n- **双指右滑 = 返回上一层**：推荐页回首页，从别处进的播放页回原处，详情页里回视频。\n- **沉浸式默认打开**，只留一个开关按钮；沉浸式下也显示弹幕。\n- 每次打开 App 第一次看视频时，会弹一张手势提示卡，几秒后自动消失。\n\n## 修复\n- 白天模式下「更多」面板不再是浅字浅底，看得清了。\n- 静音保活只在连着蓝牙耳机时启用，用扬声器 / 有线耳机时不再多耗电。",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
-          "size": 8225246,
+          "version": "1.1.8",
+          "date": "2026-12-05T20:24:48Z",
+          "localizedDescription": "# 果多 1.1.8 · 正式更名果多 · 图标跟随深色模式 · 手势提示只提醒一次\n\n## 更名\n- GuoDuo 现在叫「果多」：桌面名称、设置、关于页和各类提示里的名字都已更新，电视版同步叫「果多 TV」。\n- 包名和更新地址不变，直接覆盖安装即可，登录状态、观看记录和设置都保留。\n\n## 图标\n- 桌面图标新增深色版本：手机切到深色外观时自动换成深色底、橙绿渐变的图标，浅色外观时保持原来的样子。\n\n## 播放\n- 双指手势提示改为只要你用双指触发过一次（左滑进详情、右滑返回、双指双击铺满），以后就不再提醒；没用过的话仍会在每次启动后第一次看视频时提醒。这个记录保存在你的手机上，更新版本不会清掉。\n- 整集弹幕拿到 0 条时，会换一批设备身份自动重试一次。\n\n## 详情与类别\n- 详情页选季改为页内原地切换，不再一层层压栈，返回更直接。\n- 切换真人剧 / 漫剧 / AI 剧时，保留你已选的题材。",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
+          "size": 10461903,
           "minOSVersion": "18.4"
         }
       ]
@@ -34,14 +34,14 @@
   "news": [
     {
       "appID": "me.rrmm.hongguo",
-      "title": "GuoDuo 1.1.6 · 02 Dec 2026",
-      "identifier": "GuoDuo-release-v1.1.6",
-      "caption": "GuoDuo 1.1.6 is available.",
-      "date": "2026-12-02T17:16:31Z",
+      "title": "GuoDuo 1.1.8 · 05 Dec 2026",
+      "identifier": "GuoDuo-release-v1.1.8",
+      "caption": "GuoDuo 1.1.8 is available.",
+      "date": "2026-12-05T20:24:48Z",
       "tintColor": "#EE3B45",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/GuoDuo/images/news.png",
       "notify": true,
-      "url": "https://github.com/81199000/GuoDuo/releases/tag/v1.1.6"
+      "url": "https://github.com/81199000/GuoDuo/releases/tag/v1.1.8"
     }
   ]
 }

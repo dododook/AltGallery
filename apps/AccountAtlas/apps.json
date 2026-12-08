@@ -20,11 +20,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.7",
-          "date": "2026-12-02T10:43:44Z",
-          "localizedDescription": "## 更新内容\n\n- 可更换 App 图标：新增「星轨」图标（iOS / Android）\n- 密码（iOS / 安卓，仅本机）：网站与 App 的详情页加「密码」——可以存一个密码，只放在这台设备的系统钥匙串里，查看和复制都要先验证面容 / 指纹或锁屏密码，复制 30 秒后自动清除；不同步、不备份、不导出。同时去掉 dev 上还没发布的「密码存在哪」（选择密码管理器 + 一键打开）\n- iOS：卡包 AppGrid 拆出的 grid 加 @ViewBuilder，修复「不透明返回类型没有 return 语句」导致 iOS 编译失败\n- 卡包：选中卡片下面的网站与 App 最多显示两行——超过 8 个时显示 7 个加一个「+N 全部」，8 个以内全部显示、不加「+N」（原来最多三行：11 个加「+N 全部」）\n- 卡包：滑到最后一张虚线「添加邮箱 / 添加手机号 / 添加微信或 QQ」卡片时，下面不再突然换成「全部网站与 App」和全部 App，改成一行灰色小字「添加后，它注册过的网站会出现在这里」，淡入淡出切换；「最近添加」不变\n- 关系图：右边的 App 也能点一下聚焦——第一次点 App 只聚焦它（放大一点、只亮它的连线和它连着的邮箱 / 手机号 / 微信或 QQ 卡片，其他都变暗），再点一次才打开详情，和左边卡片一样；点卡片会把聚焦换到卡片，点空白处取消；网页缓存 atlas-v33\n- 密码存在哪（iOS / 安卓）：网站与 App 可以记下密码存在哪个密码管理器——「密码」App / iCloud 钥匙串、Google 密码管理器、Bitwarden、1Password、KeePass（iOS：KeePassium / Strongbox；安卓：KeePassDX）、浏览器、其他（自定义名称），默认未设置；编辑页加「密码存在哪」选择行，详情页显示它并可一键「打开」\n\n## 下载\n\n- **Atlas.apk**：安卓（Android 8.0+），直接安装；覆盖安装，数据保留。\n- **Atlas.ipa**：iPhone（iOS 17+），未签名，用 SideStore / 爱思助手 / Sideloadly / 全能签自签后安装。\n- 网页版：https://huichen.dev/account-atlas/\n\n完整改动：https://github.com/Ckxkx/account-atlas/compare/v2.6...v2.7",
-          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.7/Atlas.ipa",
-          "size": 4780507,
+          "version": "2.9",
+          "date": "2026-12-07T08:20:35Z",
+          "localizedDescription": "## 更新内容\n\n- 2.9 更新说明\n- 启动画面改为 Telegram 式（iOS / 安卓）：只有居中的 Logo，系统启动屏与 App 内启动画面同尺寸同位置无缝衔接；去掉星轨 / 星图连线和星点\n- iOS 关系图：点选 / 只看它的移动改为按值动画（挂在整张图上），卡片、App、组名不再一帧跳到位；CI 截图改为手动勾选才跑\n- iOS: Sync.FILE 默认参数改为字面量（去掉 Swift 6 isolation 警告）\n- 同步：关闭后记住连接（令牌/应用密码+同步密码存本机钥匙串），设置页一键重新连接、长按/左滑忘记；网站密码随加密同步端到端加密同步（独立文件 atlas.pw.enc.json，网页版不碰），修改/删除也同步，旧密码可一键加入；iOS + Android，PwSyncTest\n- iOS 关系图：卡片和 App 的外观拆成 Equatable 小视图，点选时只改位置 / 透明度 / 缩放，不再每次重建 ~60 个卡面——之前主线程卡住让卡片直接跳到终点、只有连线在滑；宽度在滚动视图外量一次\n- iOS 关系图：宽度改在滚动视图外量一次，地图内容不再包在 GeometryReader 里——选中卡片 / App 时高度变化不再让整张图每帧重算，动画更稳\n- 安卓：从关系图切回卡包时顶部闪一下——关系图离开时更快淡出（120 ms，先快后慢），不再与进来的页面在顶部长时间叠在一起；其他切换不变\n- 关系图：单击右边 App 时，它排到右列最上方，连着的身份卡一起浮到左列最上方（同一组时上面显示组名），并自动滚到顶部；沿用单击卡片的同一套弹簧动画与连线过渡，减弱动态效果时直接跳；MapModel.left(List)/cardsOf + 单测；iOS + Android\n- 关系图：单击卡片时它也浮到左列最上方（上面显示它的分组名，其余卡片按原顺序变暗排在下面、各组标题跟着下移），并自动滚到顶部，卡片、连着的 App 和「详情」一屏看全、连线变短；再点 / 点空白恢复原顺序；减弱动态效果时直接跳；MapModel.left + 单测；iOS + Android\n- 关系图：单击卡片时连着的 App 一起排到右列最上方（其余变暗排在下面），顶部加「详情」按钮（单击选中 / 只看它都能直接打开卡片详情，只看它时在「✕ 关闭」左边）；iOS + Android\n- 关系图：单击卡片时连着的 App 排到它旁边（重排动画，连线跟着缩短），双击进入「只看它」聚焦（再双击 / 点空白 / 关闭返回）；三端同步；sw atlas-v42\n\n## 下载\n\n- **Atlas.apk**：安卓（Android 8.0+），直接安装；覆盖安装，数据保留。\n- **Atlas.ipa**：iPhone（iOS 17+），未签名，用 SideStore / 爱思助手 / Sideloadly / 全能签自签后安装。\n- 网页版：https://huichen.dev/account-atlas/\n\n完整改动：https://github.com/Ckxkx/account-atlas/compare/v2.8...v2.9",
+          "downloadURL": "https://github.com/Ckxkx/account-atlas/releases/download/v2.9/Atlas.ipa",
+          "size": 4960117,
           "minOSVersion": "17.0"
         }
       ]
@@ -33,14 +33,14 @@
   "news": [
     {
       "appID": "dev.huichen.atlas",
-      "title": "Account Atlas 2.7 · 02 Dec 2026",
-      "identifier": "Account Atlas-release-v2.7",
-      "caption": "Account Atlas 2.7 is available.",
-      "date": "2026-12-02T10:43:44Z",
+      "title": "Account Atlas 2.9 · 07 Dec 2026",
+      "identifier": "Account Atlas-release-v2.9",
+      "caption": "Account Atlas 2.9 is available.",
+      "date": "2026-12-07T08:20:35Z",
       "tintColor": "#0A84FF",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AccountAtlas/images/news.webp",
       "notify": true,
-      "url": "https://github.com/Ckxkx/account-atlas/releases/tag/v2.7"
+      "url": "https://github.com/Ckxkx/account-atlas/releases/tag/v2.9"
     }
   ]
 }

@@ -16,11 +16,11 @@
       "tintColor": "#FB3728",
       "versions": [
         {
-          "version": "0.23.3",
-          "date": "2026-11-29T13:40:49Z",
-          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.23.1...0.23.3\r\n\r\nThis is a minor release that fixes issues found in 0.23.1. For the complete list of changes, see the [0.23.1 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.23.1).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where time labels would flicker in the native full screen video player while scrubbing.\r\n- Fixed an issue where certain video formats, such as AV1, VP8, VP9, 4:4:4, 12-bit, and WebM with transparency, would appear blank in the native full screen video player.\r\n- Fixed a crash on launch on iPadOS 26 and later.\r\n- Fixed a crash when closing tabs on some older iOS versions.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
-          "size": 115468532,
+          "version": "0.24.3",
+          "date": "2026-12-06T23:57:57Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.2...0.24.3\r\n\r\nThis is a minor release that fixes issues found in 0.24.2. For the complete list of changes, see the [0.24.2 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.24.2).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where background and Picture-in-Picture playback would stop when leaving the app or locking the screen on iOS 15 - 18.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
+          "size": 115436079,
           "minOSVersion": "13.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.minh-ton.Reynard",
-      "title": "Reynard Browser 0.23.3 · 29 Nov 2026",
-      "identifier": "Reynard Browser-release-0.23.3",
-      "caption": "Reynard Browser 0.23.3 is available.",
-      "date": "2026-11-29T13:40:49Z",
+      "title": "Reynard Browser 0.24.3 · 06 Dec 2026",
+      "identifier": "Reynard Browser-release-0.24.3",
+      "caption": "Reynard Browser 0.24.3 is available.",
+      "date": "2026-12-06T23:57:57Z",
       "tintColor": "#FB3728",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Reynard-Browser/images/news.png",
       "notify": true,
-      "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.23.3"
+      "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.24.3"
     }
   ]
 }

@@ -20,11 +20,11 @@
       "tintColor": "#70C0F0",
       "versions": [
         {
-          "version": "0.3.3",
-          "date": "2026-12-04T08:18:34Z",
-          "localizedDescription": "## Game audio\n\nReduces repeated breaks in background music from games that stream audio with OpenAL. PortQuarry now gives the game's audio thread time to refill a low playback queue.\n\nVerified with Fruit Ninja: Puss in Boots 1.0.4 on an iPhone 17 Pro, including the main menu and gameplay.\n\n## Downloads\n\n- **iPhone and iPad:** Sign and sideload the arm64 IPA. Requires iOS or iPadOS 17 or later.\n- **Android:** Install the signed arm64 APK over your existing PortQuarry installation. It uses the same signing certificate as 0.3.2.\n\nThe public packages include BuzzBee. Apple firmware and third-party games are supplied separately.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.3.3/PortQuarry-0.3.3-iOS-arm64-unsigned.ipa",
-          "size": 3853359,
+          "version": "0.5.9",
+          "date": "2026-12-06T20:39:54Z",
+          "localizedDescription": "PortQuarry 0.5.9 reduces the interpreter overhead for launches without JIT. It now chooses the execution path once per run, so interpreted instructions no longer track JIT block boundaries.\n\nOn iPhone 11, Dungeon Hunter 3 1.4.0 reached the first arena’s “Touch screen to continue” prompt in about 107 seconds with JIT off, compared with about 111 seconds on 0.5.8 in a same-save comparison. On Pixel 6, the same game reached that prompt in about 47 seconds with JIT active.\n\nThe iOS IPA is unsigned. The Android APK uses the existing release signing key. SHA-256 checksums are attached.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.9/PortQuarry-0.5.9-iOS-arm64-unsigned.ipa",
+          "size": 3922541,
           "minOSVersion": "17.0"
         }
       ]
@@ -33,14 +33,14 @@
   "news": [
     {
       "appID": "dev.portquarry.ios",
-      "title": "PortQuarry 0.3.3 · 04 Dec 2026",
-      "identifier": "PortQuarry-release-v0.3.3",
-      "caption": "PortQuarry 0.3.3 is available.",
-      "date": "2026-12-04T08:18:34Z",
+      "title": "PortQuarry 0.5.9 · 06 Dec 2026",
+      "identifier": "PortQuarry-release-v0.5.9",
+      "caption": "PortQuarry 0.5.9 is available.",
+      "date": "2026-12-06T20:39:54Z",
       "tintColor": "#70C0F0",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/news.png",
       "notify": true,
-      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.3.3"
+      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.5.9"
     }
   ]
 }
