@@ -121,6 +121,32 @@
       ]
     },
     {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "imxieyi",
+      "subtitle": "Android on iPhone and iPad",
+      "localizedDescription": "Andarium runs the Android system on iPhone and iPad. It is built on the Kernarium runtime, which runs a real Linux kernel natively and emulates only the code of the apps, with graphics drawn through Metal. It needs iOS 26 or later. With a free Apple ID, Android gets less memory. JIT is optional and experimental.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Andarium/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Andarium/images/1.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Andarium/images/2.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Andarium/images/3.webp"
+      ],
+      "tintColor": "#2EA6A4",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "19",
+          "date": "2026-12-01T15:01:20Z",
+          "localizedDescription": "### What's new\r\n- **Screen area**: Android now fills the whole screen by default. Choose Safe area, Extend to bottom or Whole screen under Screen area on Home.\r\n- **JIT**: JIT now turns on by itself when StikDebug attaches: on iPhone and iPad, tap Turn on JIT in Performance on Home. JIT improves CPU performance by more than 100% while reducing host load by about 5%. 32-bit apps run much slower with JIT, so leave JIT off if you use them. JIT is optional and experimental.\r\n- **Keep media playing**: music and podcasts now keep playing after you leave Andarium, with controls on the Lock Screen and in the Dynamic Island. It is the default choice under Background on Home. Other apps and games still pause.\r\n- **Picture in Picture**: on iPhone and iPad, Android can now keep running in a small window while you use other apps. Choose Picture in Picture under Background on Home.\r\n- **Send feedback**: email the developer from the Info menu on Home, or from Settings while the virtual machine runs, with screenshots and a bug report if you like.\r\n- Fixes and improvements:\r\n  - Android starts and reopens apps about 10% faster than in 1.1 (without JIT)\r\n  - The side keys now fade when idle, and Settings sets how much\r\n  - When Android asks for the location while Location is off, a notice offers to turn it on\r\n  - Home now warns when Andarium was installed without the Increased Memory Limit capability\r\n  - With root on, Home can start Android in safe mode and reinstall the Magisk app\r\n  - A terminal app on the device can now connect to ADB over network\r\n  - Fixed Android failing to start on some devices with iOS 26\r\n  - Fixed some 32-bit apps closing as soon as they open\r\n  - Fixed Android losing the location while the device stays still\r\n\r\nThanks to the contributors of #30 (whole screen on a folding iPhone), #31 (side keys that fade) and #72 (starting on iOS 26).\r\n\r\n### Sideloading\r\nYou can sideload the app with [AltStore](https://altstore.io) or [SideStore](https://sidestore.io). Add this source there to get updates:\r\n\r\n```\r\nhttps://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/source.json\r\n```\r\n\r\nSee the [Sideloading](https://github.com/imxieyi/Kernarium/wiki/Sideloading) page for the steps, the requirements and the memory capabilities.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-…-order3-fix-d1.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-…-r33.tar.gz**: the accepted Android system release.\r\n- **lineage24-…-r33-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261201-los24-r33 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261201-los24-r33-aot`.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+          "size": 1269242800,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
       "name": "AniBaka",
       "bundleIdentifier": "ani.baka",
       "developerName": "AniBakaBaka",
@@ -1225,6 +1251,31 @@
       ]
     },
     {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "subtitle": "按需接入第三方插件与站点订阅的纯壳视频客户端",
+      "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HGhubX/images/home.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HGhubX/images/import.webp"
+      ],
+      "tintColor": "#60CDFF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "3.6.3",
+          "date": "2026-12-07T19:47:17Z",
+          "localizedDescription": "# HGhubX v3.6.3\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），全面细化接口与播放报错编号及排查指引，新增按视频源自适应封面比例、桌面三端「窗口置顶」与全端更新加速镜像回退，并集中修复小米 HyperOS 应用内更新安装冲突、Android 从第三方应用导入 JSON 卡深蓝屏、浏览器模式 Cloudflare 验证窗与视频源空列表误报正常问题（Android TV 同步发布 `tv-v3.6.2`）。\n\n## 新增与优化\n1. **报错类型细化、专业编号与排查建议（#580）**：本地媒体代理新增脱敏结构化错误码响应头透传（不含 URL 或凭据），将接口与播放器原先笼统的 `SEC_POLICY` 与 `MEDIA_NET` 细分为 `SEC_POLICY_HTTPS_DOWNGRADE`/`SEC_POLICY_HTTPS_ONLY`/`SEC_POLICY_PRIVATE_ADDR`/`SEC_POLICY_ALLOWLIST`、`HTTP_401`–`HTTP_504`、`MEDIA_PLAYLIST_HTML`/`MEDIA_PLAYLIST_INVALID`/`MEDIA_UNWRAP_FAILED`/`MEDIA_KEY_ERROR`/`MEDIA_SEG_NET`/`MEDIA_CODEC`/`MEDIA_DECRYPT`/`MEDIA_TIMEOUT` 与 `NET_*` 等专业编号，并在界面直接展示对应的解决方式（同步三语词典）。\n2. **按视频源自适应封面卡片比例（#577）**：列表卡片、骨架屏、横滑货架、排行榜与详情封面不再固定为竖版 `3:4`，按视频源自动识别并持久化横版 `16:9`、竖版 `3:4` 或方图 `1:1` 档位（支持插件可选声明 `manifest.media.coverAspect`），消除横版封面源上下黑边。\n3. **桌面与 Android 应用内更新启用加速镜像回退（#576）**：Windows、macOS、Linux 与 Android 标准版下载更新包时统一接入官方直连与加速镜像候选回退（代理态优先官方直连、直连态优先加速镜像并回退官方直连），版本元数据、SHA-256 校验与桌面端内置公钥验签边界保持不变。\n4. **桌面三端「窗口置顶」按钮与全局快捷键（#573、#539）**：Windows、macOS 与 Linux 桌面端标题栏新增「窗口置顶」按钮与全局快捷键 `Ctrl/⌘+Shift+P`（支持快捷键面板查阅，仅当前会话生效；遇 Linux 原生 Wayland 合成器限制时明确提示而不假高亮）。\n\n## 修复\n1. **小米 HyperOS 等设备应用内更新误报「已安装更高版本」（#575）**：此前应用内更新缓存包固定写入 `hghubx-android-update.apk`，连续跨版本升级易命中系统安装器同 URI 缓存导致误报 -> 改为带版本号与短摘要的唯一文件名并在落盘前清理旧包，拉起系统安装器时补齐 `FLAG_ACTIVITY_NEW_TASK`、文件名 `ClipData` 与显式 URI 读授权。\n2. **Android 从 Telegram 等应用点开 JSON 唤起卡在深蓝屏且无法返回（#579）**：此前外部应用通过 `startActivityForResult` 唤起时会在调用方任务栈顶新建无 WebView 的第二个 `MainActivity` -> 新增轻量透明中转页承接外部 JSON 与 `hghubx://import` 深链，暂存后拉起唯一主任务派发导入并立即退出，同时为 `MainActivity` 补齐重复实例转发与兜底退出。\n3. **浏览器模式 Cloudflare 验证窗转圈、通过后复弹与闪现裸 HTML 乱码（#574）**：此前子帧白名单拦截验证沙箱、无感探测脚本被误判为验证页且关闭前曝光目标 HTML -> 放通验证子帧、收紧判定与快路径并发冷却，展示前预注入主题与仅挑战隔离并在离开验证页时 0ms 静默关闭，桌面/Android/iOS/HarmonyOS 统一收敛为紧凑主题验证卡片。\n4. **视频源上游 404 返回空数组时「测试源 / 一键检测」误报正常（#578）**：此前源插件吞错返回 `{ items: [] }` 时健康检查仍报「正常 · 0 条」 -> 非搜索类默认列表探测要求结果非空，空列表标作检测未通过并归入「检测未通过」与「清理未通过」。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的精装 NSIS 安装包与便携包（`x64`），保留既有应用内自动更新与本机数据；macOS 提供定制背景的 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3006003`），可从 `v3.6.x`/`v3.5.x` 直接覆盖升级，保留全部本地数据、视频源、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 独立版同步见 `tv-v3.6.2`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos。\n\n## 验证\n- [PR #580 标准版 CI #47895193639](https://github.com/zxsos/HGhubX/actions/runs/47895193639)（`Frontend build`、`Rust check and test`、`Browser smoke (1/4)`–`(4/4)`、`Playback (core)`、`Playback (extended)`）、[TV CI #47895193623](https://github.com/zxsos/HGhubX/actions/runs/47895193623) 与 [i18n Packs Check #47895193688](https://github.com/zxsos/HGhubX/actions/runs/47895193688) 全量通过。\n- [PR #579 CI #47892868959](https://github.com/zxsos/HGhubX/actions/runs/47892868959)、[PR #578 CI #47890682782](https://github.com/zxsos/HGhubX/actions/runs/47890682782)、[PR #575 Android 构建预演 #47861691337](https://github.com/zxsos/HGhubX/actions/runs/47861691337) 与 [PR #574 七端预览构建 #47878340293](https://github.com/zxsos/HGhubX/actions/runs/47878340293) 全部通过。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.6.3/HGhubX_3.6.3_ios.ipa",
+          "size": 6879812,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Husk",
       "bundleIdentifier": "com.husk.app",
       "developerName": "Leviidev",
@@ -1733,6 +1784,32 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer%2BSideStore.ipa",
           "size": 35403538,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Locus",
+      "bundleIdentifier": "com.chrismack.locus",
+      "developerName": "ChrisMack32",
+      "subtitle": "Free and open-source iPhone location teleport",
+      "localizedDescription": "Free and open-source iPhone location teleport. Tap the map, search a place, or drive a route — Locus injects coordinates through Apple's developer location service, so Maps and other apps see the spoofed GPS. Requires iOS 18+ and a one-time pairing setup.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Locus/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Locus/images/map.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Locus/images/spoofing.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Locus/images/joystick.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Locus/images/route.webp"
+      ],
+      "tintColor": "#59C7B8",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "date": "2026-11-22T04:17:20Z",
+          "localizedDescription": "## Locus 1.0.3\n\n### iPhone Duo\nBuilt with the iOS 27.2 SDK, so the app fills the display instead of sitting in the compatibility window with a black bar beside the status area.\n\n### Fixes\n- **LocalDevVPN status.** The chip could stay on “Connect LocalDevVPN” after the tunnel was already up. Newer LocalDevVPN builds put `10.7.1.1` on the interface and only route `10.7.0.1`, so the old check missed a working tunnel. Teleport was already fine. The status now follows that route.\n\n### Install\nSideload `Locus-1.0.3.ipa` with Feather, SideStore, AltStore, Sideloadly, or LiveContainer.\n\nBundle ID: `com.chrismack.locus`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ChrisMack32/Locus/releases/download/v1.0.3/Locus-1.0.3.ipa",
+          "size": 7152965,
+          "minOSVersion": "18.0"
         }
       ]
     },
@@ -2300,6 +2377,35 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
           "size": 25053075,
           "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "PixAP",
+      "bundleIdentifier": "com.duke486.pixez.ipad",
+      "developerName": "Duke486",
+      "subtitle": "专为 iPhone 和 iPad 打造的原生 Pixiv 客户端",
+      "localizedDescription": "专为 Apple 设备打造的原生 Pixiv 客户端，支持插画、漫画、动图与小说浏览，提供离线与 AI 翻译、隐私过滤与本地统计。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PixAP/images/iphone-01-home.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PixAP/images/iphone-02-detail.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PixAP/images/iphone-03-search.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PixAP/images/iphone-04-ranking.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PixAP/images/iphone-05-profile.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PixAP/images/iphone-06-novel-bilingual.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PixAP/images/iphone-07-stats.webp"
+      ],
+      "tintColor": "#42A5F5",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-12-07T15:57:58Z",
+          "localizedDescription": "> **SideStore / AltStore / Feather / appdb 订阅源**\n> `https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json`\n\n## 更新内容\n\n- 优化小说翻页稳定性与已译章节缓存，改善特辑正文翻译体验。\n- 修复大图手势关闭、评论区键盘适配、iPad 布局间距与统计页切后台锁定问题。\n- 补全登录、历史、下载与设置页多语言文案，统一液态玻璃外观切换与外链图标。\n- 用户可以选择参与完全匿名地将用户总数+1\n\n## 安装\n\n`PixAP-iOS.ipa` 适用于 iPhone 和 iPad，需 iOS / iPadOS 26.0 及以上，签名后安装；可用 `PixAP-iOS.sha256` 校验文件。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Duke486/PixAP/releases/download/v2.3.5/PixAP-iOS.ipa",
+          "size": 14114656,
+          "minOSVersion": "26.0"
         }
       ]
     },
@@ -3506,6 +3612,28 @@
   ],
   "news": [
     {
+      "appID": "com.hghubx.app",
+      "title": "HGhubX 3.6.3 · 07 Dec 2026",
+      "identifier": "HGhubX-release-v3.6.3",
+      "caption": "HGhubX 3.6.3 is available.",
+      "date": "2026-12-07T19:47:17Z",
+      "tintColor": "#60CDFF",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HGhubX/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.6.3"
+    },
+    {
+      "appID": "com.duke486.pixez.ipad",
+      "title": "PixAP 2.3.5 · 07 Dec 2026",
+      "identifier": "PixAP-release-v2.3.5",
+      "caption": "PixAP 2.3.5 is available.",
+      "date": "2026-12-07T15:57:58Z",
+      "tintColor": "#42A5F5",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PixAP/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Duke486/PixAP/releases/tag/v2.3.5"
+    },
+    {
       "appID": "com.huami.wclab",
       "title": "WCLab 1.0.4 · 07 Dec 2026",
       "identifier": "WCLab-release-v1.0.4",
@@ -3834,6 +3962,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WQManager/images/news.webp",
       "notify": true,
       "url": "https://github.com/hseons/WQManager/releases/tag/v0.6.2"
+    },
+    {
+      "appID": "com.imxieyi.andarium",
+      "title": "Andarium 1.2 · 01 Dec 2026",
+      "identifier": "Andarium-release-andarium-1.2",
+      "caption": "Andarium 1.2 is available.",
+      "date": "2026-12-01T15:01:20Z",
+      "tintColor": "#2EA6A4",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Andarium/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.2"
     },
     {
       "appID": "io.nekohasekai.screensharing",
@@ -4208,6 +4347,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Dylix/images/news.webp",
       "notify": true,
       "url": "https://github.com/yangokok886/dylix/releases/tag/v1.1.4"
+    },
+    {
+      "appID": "com.chrismack.locus",
+      "title": "Locus 1.0.3 · 22 Nov 2026",
+      "identifier": "Locus-release-v1.0.3",
+      "caption": "Locus 1.0.3 is available.",
+      "date": "2026-11-22T04:17:20Z",
+      "tintColor": "#59C7B8",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Locus/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/ChrisMack32/Locus/releases/tag/v1.0.3"
     },
     {
       "appID": "com.certlium.crumb",
