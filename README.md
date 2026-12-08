@@ -418,6 +418,9 @@ Torrent streaming client for iOS, iPadOS, tvOS and Mac (Catalyst), written in Sw
 ### <a href="https://github.com/swipt-automation/swipt"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Swipt/icon.png" alt="Swipt icon" width="24" align="top"> Swipt</a>
 iOS 自动化平台：JavaScript swiplets、TypeScript SDK 与 MCP API。
 
+### <a href="https://github.com/swipt-automation/Swipterm"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Swipterm/icon.png" alt="Swipterm icon" width="24" align="top"> Swipterm</a>
+面向 iOS 的 Linux 环境与 Ghostty 终端，可启动未修改的 ARM64 内核。
+
 ### <a href="https://github.com/ndgthuan/tdrive"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/TDrive/icon.webp" alt="TDrive icon" width="24" align="top"> TDrive</a>
 把 Telegram 私人存储变成云盘——浏览、搜索、预览并挂载保存在你自己 Telegram 账号中的文件。
 

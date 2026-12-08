@@ -168,6 +168,10 @@
     "subtitle": "通用 iOS 自动化平台",
     "description": "Swipt 用 JavaScript 脚本片段（swiplets）自动化这台 iPhone 或 iPad。它内置基于 CoreDevice 与辅助功能服务的 TypeScript SDK，并提供兼容 MCP 的 API，便于在电脑上驱动与调试 swiplets。"
   },
+  "io.nekohasekai.swipterm": {
+    "subtitle": "面向 iOS 的 Linux 环境与 Ghostty 终端",
+    "description": "Swipterm 是面向 iOS 的 Linux 环境与 Ghostty 终端。它用自定义 ARM64 模拟器启动未修改的 ARM64 Linux 内核，并提供原生 Ghostty 终端；侧载版本可通过 Swipt 打开可选 JIT。"
+  },
   "com.suwayomi.tachideskSorayomi": {
     "subtitle": "面向 Suwayomi-Server 的原生漫画与条漫阅读器",
     "description": "Tsumiru 是一个从 Suwayomi-Server 实例阅读漫画与韩漫的原生客户端，专为长时间条漫阅读打造。支持离线下载与设备端目录、重构的连续滚动条漫阅读器、无痕模式，以及 13 套内置主题。"
