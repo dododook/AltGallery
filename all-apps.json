@@ -2223,25 +2223,6 @@
       ]
     },
     {
-      "name": "Odysseus",
-      "bundleIdentifier": "com.mirazbakis.Odysseus",
-      "developerName": "yaog6700-bit",
-      "subtitle": "Your sources. Your certificate. Your apps.",
-      "localizedDescription": "Odysseus，基于 Feather 与 FreeSign 的本机签名商店。把各个源的应用收进一个目录，用自己的证书或 Apple ID 签名并安装。",
-      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Odysseus/icon.png",
-      "tintColor": "#FF603F",
-      "versions": [
-        {
-          "version": "1.1.1",
-          "date": "2026-12-04T07:43:03Z",
-          "localizedDescription": "Odysseus，基于 Feather 与 FreeSign 的本机签名商店。把各个源的应用收进一个目录，用自己的证书或 Apple ID 签名并安装。",
-          "downloadURL": "https://github.com/yaog6700-bit/Xxx/releases/download/1.1.1/Xxx.ipa",
-          "size": 21289921,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
       "name": "Opaline",
       "bundleIdentifier": "com.verback.YTLite",
       "developerName": "verback2308",
@@ -3557,6 +3538,25 @@
       ]
     },
     {
+      "name": "Xxx",
+      "bundleIdentifier": "com.mirazbakis.Odysseus",
+      "developerName": "yaog6700-bit",
+      "subtitle": "Your sources. Your certificate. Your apps.",
+      "localizedDescription": "Xxx，基于 Feather 与 FreeSign 的本机签名商店。把各个源的应用收进一个目录，用自己的证书或 Apple ID 签名并安装。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Xxx/icon.png",
+      "tintColor": "#FF603F",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "date": "2026-12-04T07:43:03Z",
+          "localizedDescription": "Xxx，基于 Feather 与 FreeSign 的本机签名商店。把各个源的应用收进一个目录，用自己的证书或 Apple ID 签名并安装。",
+          "downloadURL": "https://github.com/yaog6700-bit/Xxx/releases/download/1.1.1/Xxx.ipa",
+          "size": 21289921,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Yattee",
       "bundleIdentifier": "stream.yattee.app",
       "developerName": "Yattee",
@@ -4180,12 +4180,12 @@
     },
     {
       "appID": "com.mirazbakis.Odysseus",
-      "title": "Odysseus 1.1.1 · 04 Dec 2026",
-      "identifier": "Odysseus-release-1.1.1",
-      "caption": "Odysseus 1.1.1 is available.",
+      "title": "Xxx 1.1.1 · 04 Dec 2026",
+      "identifier": "Xxx-release-1.1.1",
+      "caption": "Xxx 1.1.1 is available.",
       "date": "2026-12-04T07:43:03Z",
       "tintColor": "#FF603F",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Odysseus/images/news.png",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Xxx/images/news.png",
       "notify": true,
       "url": "https://github.com/yaog6700-bit/Xxx/releases/tag/1.1.1"
     },
