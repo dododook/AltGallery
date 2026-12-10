@@ -16,11 +16,11 @@
       "tintColor": "#5587A3",
       "versions": [
         {
-          "version": "1.20.4",
-          "date": "2026-05-16T12:35:08Z",
-          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.",
-          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-          "size": 31124277,
+          "version": "2.0",
+          "date": "2026-12-09T13:58:58Z",
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+          "size": 20422762,
           "minOSVersion": "11.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "org.ppsspp.ppsspp-free",
-      "title": "PPSSPP 1.20.4 · 16 May 2026",
-      "identifier": "PPSSPP-release-v1.20.4",
-      "caption": "PPSSPP 1.20.4 is available.",
-      "date": "2026-05-16T12:35:08Z",
+      "title": "PPSSPP 2.0 · 09 Dec 2026",
+      "identifier": "PPSSPP-release-v2.0",
+      "caption": "PPSSPP 2.0 is available.",
+      "date": "2026-12-09T13:58:58Z",
       "tintColor": "#5587A3",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PPSSPP/images/news.png",
       "notify": true,
-      "url": "https://github.com/hrydgard/ppsspp/releases/tag/v1.20.4"
+      "url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0"
     }
   ]
 }

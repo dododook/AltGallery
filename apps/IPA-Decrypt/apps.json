@@ -20,11 +20,11 @@
       "tintColor": "#5B4BB5",
       "versions": [
         {
-          "version": "1.1.1",
-          "date": "2026-12-02T12:47:36Z",
-          "localizedDescription": "# IPA Decrypt · macOS 1.2.2 / iOS 1.1.1\n\n## macOS 1.2.2 (build 14)\n\n- Fix App Store SMS verification. The previous path requested an SMS challenge through a separate GrandSlam session, then submitted that code to a different pending Store login.\n- Add an App Store SMS option before sign-in. It completes the SMS challenge on a persistent AppleAuth device, establishes the PET-backed Mac Store session on the same device context, and imports that session into the existing download, version-history and licensing engine.\n- Keep trusted-device sign-in unchanged.\n- Redesign Mac account management. Account rows and the sign-in form are separate steps, verification methods use an explicit segmented control, and errors, diagnostics and session settings have dedicated sections.\n\n## macOS 1.2.1 (build 13)\n\n- Fix valid IPAs whose empty ZIP directory entries carry compressed metadata. The previous helper stopped with `zip: write to directory` after the FairPlay model had already matched and page decryption was ready.\n- Rewrite metadata-only directory entries while preserving the existing handling for regular files and empty directory markers.\n- Verified against matching local and TestFlight IMBX packages and an Xfinity package: all completed with `complete=true` and `plaintext_verified=true`.\n- Full Go tests, vet, race tests, the offline source suite, packaged-app signature checks and launch smoke tests pass.\n\n## iOS 1.1.1 (build 11)\n\n- Use the TCI interpreter for the native App Store engine, removing its need for dynamic executable memory and addressing the known permission-switch crash path in #3 and startup failure in #4.\n- Bundle and verify seven pinned native resources; first sign-in no longer extracts them from an Apple restore image on the device.\n- Distinguish missing, corrupt or unreadable resources and individual SAP setup/signing failures.\n\nThe maintainer confirmed successful sign-in in iAppVM. Cold-start resource loading, no-account provisioning, SAP signing, executable-memory denial regression and package checks passed. The original LCSign / TrollStore device configurations, downloads and decryption still require separate acceptance.\n\n## 中文\n\niOS 登录引擎改用无需动态可执行内存的 TCI 解释器，并随包提供、校验原生登录资源。改进首次登录兼容性及资源／SAP 错误诊断。维护者已确认 iAppVM 可以登录；原 issue 中的 LCSign／TrollStore 真机组合及完整下载、解密仍待回测。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-iOS-1.1.1-unsigned.ipa` — iOS 16+; install using a signing or installation method supported by your device.\n- `IPA-Decrypt-macOS-1.2.2-arm64.dmg` — Apple Silicon, macOS 15+. Ad-hoc signed, not notarized.\n- `IPA-Decrypt-source.zip` and `SHA256SUMS` included. Generated runtime resources must be prepared when building from source; see the build guide.\n\nThe iOS asset is byte-for-byte identical to the build 11 compatibility package tested by the maintainer. The Mac package contains the ZIP-directory decryption fix validated against the maintainer's local data.",
-          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.3/IPA-Decrypt-iOS-1.1.1-unsigned.ipa",
-          "size": 100153769,
+          "version": "1.1.3",
+          "date": "2026-12-09T08:59:50Z",
+          "localizedDescription": "# IPA Decrypt · macOS 1.2.4 / iOS 1.1.3\n\nThis release fixes the contradictory “license required” and “license already exists” state shown when retrying a free App Store download.\n\n## macOS 1.2.4 (build 16)\n\n- Treat Apple `5002 / license-exists` during license acquisition as a successful reusable entitlement instead of an error.\n- Continue from a historical license-required failure into download preparation without leaving an error alert on screen.\n- Preserve the existing behavior for genuinely missing licenses and `license-conflict` responses.\n- Add a focused regression for the three license states.\n\n## iOS 1.1.3 (build 13)\n\n- Apply the same `license-exists` handling to the iOS acquisition and retry flow.\n- Continue the original failed download after Apple confirms that the current account already owns the app.\n- Keep Chinese and English feedback aligned with the actual outcome.\n\n## Why\n\nThe original failed record correctly stored the earlier `license required` response. A later acquisition request, however, returned Apple `5002`, indicating that the license existed by then. The app previously surfaced those two states together. The revised flow accepts the newer, authoritative response and continues the retry.\n\n## Validation\n\n- `bash scripts/test.sh`\n- 975 English translations with localization coverage and dynamic template checks\n- macOS Release build and launch smoke test\n- iOS device Release and simulator builds\n- GitHub Source checks passed on commit `5145646`\n\n## 中文\n\n本版本修复免费 App 下载重试时同时出现“没有授权”和“已经拥有许可证”的矛盾状态。Apple 返回 `5002 / license-exists` 时，现在会视为许可证已可复用并继续原下载。真正缺少许可证以及许可证冲突仍按错误处理。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-macOS-1.2.4-arm64.dmg` · Apple Silicon · macOS 15+. Ad-hoc signed and not notarized.\n- `IPA-Decrypt-iOS-1.1.3-unsigned.ipa` · iOS 16+. Sign with a method supported by your device before installation.\n- `IPA-Decrypt-source.zip` · Source preparation archive. Generated runtime resources must be prepared as described in the build guide.\n- `SHA256SUMS` · SHA-256 checksums for all release assets.\n\nThe iOS package remains unsigned. macOS uses an ad-hoc signature and requires the standard Gatekeeper confirmation documented in the installation guide.",
+          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.5/IPA-Decrypt-iOS-1.1.3-unsigned.ipa",
+          "size": 100154929,
           "minOSVersion": "16.0"
         }
       ]
@@ -33,14 +33,14 @@
   "news": [
     {
       "appID": "local.ipalab.app",
-      "title": "IPA Decrypt 1.1.1 · 02 Dec 2026",
-      "identifier": "IPA Decrypt-release-v1.2.3",
-      "caption": "IPA Decrypt 1.1.1 is available.",
-      "date": "2026-12-02T12:47:36Z",
+      "title": "IPA Decrypt 1.1.3 · 09 Dec 2026",
+      "identifier": "IPA Decrypt-release-v1.2.5",
+      "caption": "IPA Decrypt 1.1.3 is available.",
+      "date": "2026-12-09T08:59:50Z",
       "tintColor": "#5B4BB5",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/IPA-Decrypt/images/news.png",
       "notify": true,
-      "url": "https://github.com/Re13orn/IPA-Decrypt/releases/tag/v1.2.3"
+      "url": "https://github.com/Re13orn/IPA-Decrypt/releases/tag/v1.2.5"
     }
   ]
 }

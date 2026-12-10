@@ -21,11 +21,11 @@
       "tintColor": "#EFB15A",
       "versions": [
         {
-          "version": "0.1.8",
-          "date": "2026-11-23T14:31:19Z",
-          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **Every game rebuilds its shaders once** after this update: the shader chain moves to `6c53446391cc` (nxnative 033793f0), and a library is named by its chain. iOS's Metal shader cache also starts empty once, so the first play of each game stutters more.\n\n**New**\n- **Shader chain 6c53446391cc**, nxnative's current one: 37 upstream translator and host changes, including the Switch 2 mesh/task fixes. The Rust build gives the same library bytes as upstream (5,348 Ocarina shaders compared).\n- **More games found compatible**: shader readers for EA (FIFA 18: 0 → 330 shaders), CRI CPK, Diablo III, Unreal IoStore and encrypted paks, Smash Bros. Ultimate, Trinity (stored files), Frostbite (stored data), TT Games DAT, Larian LSPK, Blizzard CASC, Camelot CRA, PDAT, Rockstar RPF6, REDengine, RAGE WAD, NXCX, Telltale, GIANTS SHARC, Virtuos VBF, UbiArt IPK v5, MT Framework ARC v9. OpenGL and Vulkan games get their shaders too (glslang is now in the app; the engine compiles them on the phone).\n- **Build screen: Mode Cool / Fast** in place of Close. Cool (default) keeps the app smooth and the phone cooler; Fast builds at full speed, hotter. A running build follows a change.\n- **Faster builds**: a per-shader stream instead of batches; a rebuild after an update or a DLC reuses the shaders that did not change; a build resumed after iOS ended the app keeps half its threads instead of one. The build log now shows where the time went (translator, SPIRV-Cross, cores busy, translator GC).\n- **Settings**: *Check the shader cache* (on: a game iOS's cache forgot after a reboot or an iOS update is prepared again), *Faster shader preparation* (off: the device's full compiler concurrency when cool or charging), *Optimized translator (experimental)* (off: smaller shaders, may show graphics errors).\n- Shader libraries compiled for size (`optimizationLevel = Size`, the engine and the preparation alike).\n\n**Known limits**\n- Still refused: Oodle-compressed shaders (Octopath Traveler 0, FINAL FANTASY RESONANCE, Yoshi and the Mysterious Book, Mario & Luigi: Brothership, EA SPORTS FC 27, LEGO Star Wars base game, Pokémon Legends: Z-A), XNB LZX, Next Level Games archives; Camelot games need a capture of their file-table NRO.\n- The new readers are checked against nxnative on synthetic games, not on every real game; FIFA 18 is split and translated, not yet played. Nothing in this release has been played on an iPhone before publishing.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, iPhone 12 or later. Assets: the `.ipa`, its `.sha256`, and `.ipa.verify.tar.gz` (the verifier that checked it: 261 checks passed).",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.1.8/GameApp-rust-20261123-142811-rustcf3c2f55.ipa",
-          "size": 42455597,
+          "version": "0.2.1",
+          "date": "2026-12-09T18:20:18Z",
+          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!NOTE]\n> **Same engine as 0.2.0** (framework id unchanged): games already built with 0.2.0 **do not need a rebuild**.\n\n**New**\n- **Fast build from solid `.nsz` + update**: merging a solid-compressed `.nsz` base game with its update no longer decompresses the stream again on each backward read. The decoded part is kept in a temporary file (only when there is enough free space). Mortal Kombat 11 + update: `RomFS.img` (27.8 GB) in about 80 s instead of several hours, byte-for-byte identical to the image built from `.nsp`.\n- **« Controls » screen in the game sheet**, applied at the next launch:\n  - controller: Standard, A/B swapped, A/B + X/Y swapped, or button by button;\n  - touch controls: size (small, medium, large) and left stick position (corner, higher, inward).\n\n**Known limits**\n- Swapping A/B on the **touch buttons** is not possible yet: the remap applies to physical controllers.\n- Nothing in this release has been played on an iPhone from this exact build before publishing.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
+          "size": 70949163,
           "minOSVersion": "26.0"
         }
       ]
@@ -34,14 +34,14 @@
   "news": [
     {
       "appID": "dev.ibuilder.app",
-      "title": "iBuilder 0.1.8 · 23 Nov 2026",
-      "identifier": "iBuilder-release-v0.1.8",
-      "caption": "iBuilder 0.1.8 is available.",
-      "date": "2026-11-23T14:31:19Z",
+      "title": "iBuilder 0.2.1 · 09 Dec 2026",
+      "identifier": "iBuilder-release-v0.2.1",
+      "caption": "iBuilder 0.2.1 is available.",
+      "date": "2026-12-09T18:20:18Z",
       "tintColor": "#EFB15A",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iBuilder/images/news.webp",
       "notify": true,
-      "url": "https://github.com/Absenti/iBuilder/releases/tag/v0.1.8"
+      "url": "https://github.com/Absenti/iBuilder/releases/tag/v0.2.1"
     }
   ]
 }

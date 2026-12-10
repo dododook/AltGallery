@@ -16,11 +16,11 @@
       "tintColor": "#F04080",
       "versions": [
         {
-          "version": "1.0.0",
-          "date": "2026-07-24T08:06:33Z",
-          "localizedDescription": "## 🎉 JoyComic v1.0.0\n\n首个稳定版本发布。聚合哔咔与禁漫双源的 iOS 漫画阅读器，纯 Dart / Flutter 实现。\n\n### 📥 下载\n\n- **joycomic-unsigned.ipa** — 未签名 IPA（17 MB）\n\n### ⚠️ 安装说明\n\n当前 IPA **未签名**，需自签名后方可安装到真机：\n\n1. **TrollStore**（推荐，免签名）：iOS 14.0 - 16.6.1 系统可直接安装\n2. **Sideloadly / AltStore**：使用 Apple ID 自签名，7 天有效期\n3. **自购开发者证书**：使用 `codesign` 或 Xcode 重签\n\n### ✨ 主要功能\n\n- 双源浏览：哔咔 + 禁漫，禁漫普通内容可匿名浏览\n- 内容发现：首页推荐、分类、排行、搜索、以图搜图\n- 五种阅读模式：纵向连续 / 单页左右翻页 / 双页左右翻页\n- 图片处理：禁漫图片解扰、多图床回退、缓存重试\n- 离线阅读：章节下载队列、任务持久化、本地阅读\n- 数据管理：收藏、历史、WebDAV 备份恢复\n- 媒体与诊断：禁漫视频播放、运行日志查看导出\n\n### 🏗️ 技术栈\n\nFlutter 3.32+ / Dart 3.10+，纯 Dart 实现，iOS 工程由 Codemagic CI 自动构建。\n\n### 📄 声明\n\n本项目仅供学习、研究与个人使用。不提供、不存储、不分发任何漫画资源。内容版权归原作者及对应平台所有。使用者应自行判断内容来源的合法性，并承担使用本软件产生的全部责任。\n\n**Full Changelog**: https://github.com/xiaoqi419/JoyComic/commits/v1.0.0",
-          "downloadURL": "https://github.com/xiaoqi419/JoyComic/releases/download/v1.0.0/joycomic-unsigned.ipa",
-          "size": 17055092,
+          "version": "2.0.0",
+          "date": "2026-12-09T07:52:46Z",
+          "localizedDescription": "🌐 **官方网站**：https://joycomic.ojason.top\n\nJoyComic **2.0.0** 现已正式发布！本次版本完成了视觉系统与底层核心架构的全面重构，从双源漫画阅读器正式升级为**多源聚流、漫影一体**的 iOS 客户端。\n\n---\n\n## ✨ 2.0 核心更新亮点\n\n- **Liquid Glass 2.0 视觉重塑**：全新浅色与深色自适应主题、底部悬浮毛玻璃导航栏与统一安全区适配，横竖屏阅读观影体验全面提升。\n- **六大内置漫画源 + 自定义规则扩展**：内置 **哔咔漫画 (PicACG)**、**禁漫天堂 (JM)**、**E-Hentai / ExHentai**、**Hitomi.la**、**绅士漫画**、**nHentai** 六大主流站点，并支持导入自定义 JSON 规则拓展更多站源。\n- **原生高清动漫追番播放器**：基于 `media_kit` 打造硬件解码影视直放体验，支持多线路 HLS、清晰度自由切换、按真实集名匹配切线，全屏切换与换线全程不丢续播进度。\n- **五模式精读 & 单图精选收藏**：支持纵向条漫、单页左右、双页跨屏五种阅读布局；双页模式下按单页原索引精准收藏与查询单图；支持坏图自动清缓存重试与窗口智能预载。\n- **离线防缺页 & 单章 PDF 导出**：下载全程校验图片完整性并支持缺失页一键补全；已下载章节支持一键导出 PDF 分享或本地保存。\n- **WebDAV 云同步 & 网络自愈**：书架收藏、单图精选、阅读历史及追番播放点全部支持跨设备 WebDAV 备份还原（无损兼容旧版数据升级）；内置多节点 DoH 加密解析与多线路智能择优。\n- **隐私守护**：支持 Face ID / Touch ID 与密码锁、自定义桌面伪装图标、统一缓存配额管理及脱敏运行日志导出。\n\n---\n\n## 📲 安装方式\n\n> 当前安装包为**未签名 IPA**（`joycomic-unsigned.ipa`），请按你的设备环境选择任意方式安装：\n\n1. **TrollStore（巨魔商店，推荐）**：直接分享导入 IPA 即可永久安装，无需定期重签。\n2. **自签工具安装**：使用 **AltStore**、**SideStore** 或 **Sideloadly** 导入签名安装。\n3. **老版本升级**：支持直接覆盖安装，原有书架收藏、阅读历史与 WebDAV 云备份均可直接继承使用。\n\n---\n\n## 📦 文件校验\n\n| 文件名 | 大小 | SHA256 校验值 |\n| --- | --- | --- |\n| `joycomic-unsigned.ipa` | 29.13 MB (`30,549,263` 字节) | `7D999323CB3CBF475B3E2AF6E42F3840D75AAD87A3985FC1B8E5D82E0E9BCD58` |",
+          "downloadURL": "https://github.com/xiaoqi419/JoyComic/releases/download/v2.0.0/joycomic-unsigned.ipa",
+          "size": 30549263,
           "minOSVersion": "13.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.example.joycomic",
-      "title": "JoyComic 1.0.0 · 24 Jul 2026",
-      "identifier": "JoyComic-release-v1.0.0",
-      "caption": "JoyComic 1.0.0 is available.",
-      "date": "2026-07-24T08:06:33Z",
+      "title": "JoyComic 2.0.0 · 09 Dec 2026",
+      "identifier": "JoyComic-release-v2.0.0",
+      "caption": "JoyComic 2.0.0 is available.",
+      "date": "2026-12-09T07:52:46Z",
       "tintColor": "#F04080",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/JoyComic/images/news.png",
       "notify": true,
-      "url": "https://github.com/xiaoqi419/JoyComic/releases/tag/v1.0.0"
+      "url": "https://github.com/xiaoqi419/JoyComic/releases/tag/v2.0.0"
     }
   ]
 }
