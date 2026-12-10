@@ -7,6 +7,8 @@
   const STORE_KEY = { lang: "altgallery.lang", mode: "altgallery.mode" };
   const SVG_NS = "http://www.w3.org/2000/svg";
   const RECENT_LIMIT = 12; // apps in the "recently updated" rail
+  // Maintainer apps shown in the Overview "developer works" strip.
+  const WORKS_IDS = ["com.mistj.v2ex", "com.mirazbakis.Odysseus"];
   const RECENT_SPEED = 34; // px per second the rail drifts while idle
   // Auto-scroll's startDelay: how long the drift waits, once the strip has come
   // to rest, before it comes back — after a swipe or a step, and after the rail
@@ -31,6 +33,7 @@
     sheetPushed: false,
     locked: false,
     recentDrawn: false,
+    worksDrawn: false,
     gridDrawn: false
   };
 
@@ -55,6 +58,8 @@
       "stats.updated": "Updated {d}",
       "updates.title": "Recently updated",
       "updates.badge": "New update",
+      "works.title": "Developer works",
+      "works.badge": "My app",
       "rail.prev": "Previous updates",
       "rail.next": "Next updates",
       "search.placeholder": "Search apps, developers or keywords",
@@ -104,6 +109,8 @@
       "stats.updated": "更新于 {d}",
       "updates.title": "最近更新",
       "updates.badge": "最近更新",
+      "works.title": "开发者作品",
+      "works.badge": "我的应用",
       "rail.prev": "上一组更新",
       "rail.next": "下一组更新",
       "search.placeholder": "搜索 App、开发者或关键词",
@@ -447,10 +454,12 @@
   // generated news.png: a pale tint gradient with the two radial glows, the
   // rounded icon with a "NEW UPDATE" badge, and the name + tagline — the same
   // language as tools/render_news.py, but sharp at any size and cheap to load.
-  function recentCard(app, index) {
+  function recentCard(app, index, options) {
+    const badgeKey = (options && options.badgeKey) || "updates.badge";
+    const drawn = options && options.drawnKey ? state[options.drawnKey] : state.recentDrawn;
     const tint = tintStyle(app.tint) || tintStyle(data.tint);
     const tintAlt = safeTint(data.tint) ? "--tint-alt:" + safeTint(data.tint) : "";
-    const style = [tint, tintAlt, state.recentDrawn ? "" : "--i:" + index].filter(Boolean).join(";");
+    const style = [tint, tintAlt, drawn ? "" : "--i:" + index].filter(Boolean).join(";");
     const tagline = appSubtitle(app).trim();
     const meta = [app.version ? t("card.version", { v: app.version }) : "", fmtDate(app.date)].filter(Boolean).join(" · ");
 
@@ -461,7 +470,7 @@
         "span",
         { class: "promo-left" },
         iconTile(app, "promo-icon"),
-        h("span", { class: "promo-badge", text: t("updates.badge") })
+        h("span", { class: "promo-badge", text: t(badgeKey) })
       ),
       h(
         "span",
@@ -478,7 +487,7 @@
       "button",
       {
         type: "button",
-        class: "recent-card" + (state.recentDrawn ? "" : " enter"),
+        class: "recent-card" + (drawn ? "" : " enter"),
         style,
         "data-id": app.bundleID,
         "aria-haspopup": "dialog",
@@ -500,6 +509,19 @@
     $("#updates").hidden = railApps.length === 0;
     layoutRail();
     state.recentDrawn = true;
+  }
+
+  function renderWorks() {
+    if (!data) return;
+    const track = $("#works-track");
+    const apps = WORKS_IDS.map((id) => appById.get(id)).filter(Boolean);
+    $("#works").hidden = apps.length === 0;
+    track.replaceChildren();
+    apps.forEach((app, index) => {
+      track.append(recentCard(app, index, { badgeKey: "works.badge", drawnKey: "worksDrawn" }));
+    });
+    fitPromoNames([...track.children]);
+    state.worksDrawn = true;
   }
 
   // A long app name has to stay on one line: shrink it until it fits the
@@ -1411,6 +1433,7 @@
     if (!data) return;
     applyData();
     renderRecent();
+    renderWorks();
     renderApps();
     if (state.modalId) renderModalBody();
   }
@@ -1556,6 +1579,11 @@
     if (card) openModal(card.dataset.id, card);
   });
 
+  $("#works-track").addEventListener("click", (event) => {
+    const card = event.target.closest(".recent-card");
+    if (card) openModal(card.dataset.id, card);
+  });
+
   // Only a real pointer can hover, and WebKit drops the pointerleave that ends
   // a scroll gesture, so the release is caught wherever it happens: a hover
   // flag left behind would park the rail for good.
@@ -1626,7 +1654,7 @@
   window.addEventListener("resize", () => {
     window.clearTimeout(railResizeTimer);
     railResizeTimer = window.setTimeout(() => {
-      fitPromoNames([...updatesTrack.children]);
+      fitPromoNames([...updatesTrack.children, ...$("#works-track").children]);
       updateRailButtons();
       syncRailAuto();
     }, 180);

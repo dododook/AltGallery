@@ -304,7 +304,7 @@ Free Navidrome client & Subsonic music player with an Apple Music-inspired inter
 ### <a href="https://github.com/NuvioMedia/NuvioMobile"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Nuvio/icon.webp" alt="Nuvio icon" width="24" align="top"> Nuvio</a>
 接入自有片源的开源媒体客户端——自动匹配海报、评分与字幕，进度在手机、桌面与电视之间同步。
 
-### <a href="https://github.com/yaog6700-bit/Odysseus1"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Odysseus/icon.png" alt="Odysseus icon" width="24" align="top"> Odysseus</a>
+### <a href="https://github.com/yaog6700-bit/Xxx"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Odysseus/icon.png" alt="Odysseus icon" width="24" align="top"> Odysseus</a>
 基于 Feather 的本机签名商店，用自己的证书或 Apple ID 签名并安装应用。
 
 ### <a href="https://github.com/verback2308/Opaline"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Opaline/icon.png" alt="Opaline icon" width="24" align="top"> Opaline</a>

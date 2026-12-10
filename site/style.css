@@ -573,6 +573,21 @@
   .recent-card:focus-visible { outline: none; }
   .recent-card:focus-visible .recent-media { box-shadow: 0 0 0 3px var(--accent), var(--shadow-lg); }
 
+  /* Maintainer apps: Röam and Odysseus. Two cards, no carousel. */
+  .works-track {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    padding: 4px 0 8px;
+  }
+  .works .recent-card {
+    flex: 1 1 240px;
+    max-width: 320px;
+    min-width: min(100%, 232px);
+  }
+  .works .recent-card:last-child { margin-right: 0; }
+
   .scroll-cue {
     align-self: center;
     display: inline-flex;
