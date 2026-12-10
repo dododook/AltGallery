@@ -1,0 +1,38 @@
+# altgen config for the Xxx AltStore source.
+# GitHub renamed yaog6700-bit/Odysseus1 -> yaog6700-bit/Xxx.
+# Bundle stays com.mirazbakis.Odysseus.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "yaog6700-bit/Xxx"
+
+[source]
+name = "Xxx"
+subtitle = "Xxx AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for Xxx"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Xxx/icon.png"
+website = "https://github.com/yaog6700-bit/Xxx"
+tint_color = "#FF603F"
+
+[app]
+name = "Xxx"
+bundle_identifier = "com.mirazbakis.Odysseus"
+developer_name = "yaog6700-bit"
+subtitle = "Your sources. Your certificate. Your apps."
+description = "Xxx，基于 Feather 与 FreeSign 的本机签名商店。把各个源的应用收进一个目录，用自己的证书或 Apple ID 签名并安装。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Xxx/icon.png"
+tint_color = "#FF603F"
+min_os_version = "17.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Releases shipped Odysseus.ipa through 1.0.1, then Xxx.ipa after the rename.
+asset_pattern = "^(Odysseus|Xxx)\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Xxx/images/news.png"
+
+[output]
+path = "apps.json"
