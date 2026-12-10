@@ -350,11 +350,11 @@
       "tintColor": "#3CAEFF",
       "versions": [
         {
-          "version": "nightly-20261208",
-          "date": "2026-12-08T09:04:14Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- GS/HW: a draw's depth lookup no longer deletes the draw's colour target\n- GS/HW: skip the depth range check when the depth target is not found yet\n- EE interpreter: make ExitExecution a request the CPU thread takes\n- GS/Vulkan: keep frame generation off when its failure cannot be saved\n- GS/Vulkan: let the user retry frame generation, and stop forcing FIFO when it cannot run\n- GS/Vulkan: turn frame generation off on a GPU that it makes fail\n- Android: library achievements show their Missable, Progression and Win badges\n- Android: with Bonus Sets on, the library shows a game's bonus sets\n- Android: a Bonus Sets switch in the RetroAchievements settings\n- Android: a game's bonus sets get their own tab, and counts are its own set's\n- Android: offer our Turnip pack on the Adreno 825, 845 and 850\n- Android: disc covers never take another game's save icon\n- Android: the EyeToy sees through the device's camera\n- Android: export and import every game's settings, checked against the build\n- PS2 Mode: keep draws without a depth test off the near clip plane\n- MTVU: reserve ring space for many items at once\n- VIF: give VIF1 its own decode loop with the transfer position in locals\n- GIF: GIF_STAT reads P2Q and P3Q clear\n- VIF1: FQC reads 0 while the VIF keeps up with a transfer from memory\n- tests: a sink for the GIF unit's completed GS packets\n- iOS: make the EE Core switch turn the EE recompiler off\n- iOS: size the default touch pad for the screen it is on\n- iOS: keep the keyboard out of the game screen's safe area\n- iOS: draw pad buttons where they take touches\n- iOS: pad editor opens in landscape with the right area and tabs\n- GS: trust our Turnip's in-pass read ordering on Adreno 6xx by generation\n- Android: regenerate the PGO profile on the source with the VIF accuracy changes, MTVU ring batching and EE call/return pairs\n- RetroAchievements: options and game list scroll apart\n- RetroAchievements: library progress and every game's whole set\n- EE rec: keep call/return pairs on the host stack instead of a ring\n- tests: guest call and return shapes for the EE recompiler\n- SPR: a scratchpad transfer does not hold the EE for VU0's program\n- VU0: a finish never moves the EE clock back\n- VU0: a start gives the recompiled program the STATUS it was set to\n- eerunner: frame hashes cover VU0's registers, flags and clock\n- VIF: the W lane of V2 and V3 follows the stream's 64-bit units\n- VIF: filling writes hold the first two components of the next element\n- VIF: carry the words after an unpack's data to the VU1 thread\n- VIF: mode 3 sets the row of a write-protected lane\n- VIF: V4-5 in modes 2 and 3 sets the row to the unpacked value\n- VIF: STROW and STCOL data lands two words at a time; NUM reads 1 while it waits\n- VIF: FBRST.RST clears STAT.MRK on VIF0\n- MTVU: keep the EE's ring fields off the line of the VU thread's read position\n- MTVU: the EE reads VU1 program ends only when it can act on them\n- Tests: what the EE sees when a VU1 program ends under MTVU\n- MTVU: publish both ring positions in batches, not per item\n- Tests: every item queued for the VU1 thread runs once, in order\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261205...fbecbf74de3d52caf1224b9bc3bbda25ae6d45a7",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261208/ARMSX2-nightly-20261208-fbecbf74de-iOS-arm64.ipa",
-          "size": 41423407,
+          "version": "nightly-20261210",
+          "date": "2026-12-10T04:46:08Z",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Android: overlays from the quick menu, set per game\n- Android: a held L2/R2 stays held while a stick moves\n- GS: the burst memo's filter is keyed by a quick key, not the signature\n- GS: one packet compare per burst memo lookup, block hashes read once\n- GS: the copy road's box holds the last row and column of a line\n- GS: the burst memo files a burst under a hash of its whole first draw\n- GS/Vulkan: draws that read the target as input attachments join the driver's run\n- Android: regenerate the PGO profile on master after the placement merge\n- Placement: a kept IOP thread off goes back on only where the IOP's work puts the EE over the frame\n- Android: regenerate the PGO profile on the thread placement tip\n- Placement: a kept IOP thread off goes back on when the EE's serial path is over the frame\n- Placement: the window record carries the EE's waits on the other threads\n- microVU: Shutdown closes the VU thread that Reserve opened\n- MTVU: Wait for path-1 room on what the GS thread has read, not on its lock\n- Android: regenerate the PGO profile on the thread placement tip\n- Placement: the IOP thread off is left on after two sessions without a verdict\n- Placement: at full speed, try the IOP thread the game database started off\n- Placement: sessions with only void looks do not freeze a switch\n- Placement: a first win the scene moved under keeps a switch only beside a second win\n- Placement: a structural look that beats both its baselines counts, even when they disagree\n- Android tests: a game's settings screen saves its thread choices as its own\n- Placement: Auto does not run the GS split where its frame threads outnumber the fast processors\n- Android: regenerate the PGO profile on the thread placement tip\n- Placement: a structural look that plainly loses ends early and is its own verdict\n- Placement: the window record says how many controller windows were late\n- Placement: a sleep is ruled off for late frames only when spinning would have had fewer\n- Placement: blame a sleep for a late frame only for oversleep past its own usual\n- Settings: one description of Auto that holds on every platform\n- Placement: a database entry that turns a thread on is where Auto starts\n- Spin time: the thread clock only for a spin that yields or is held off\n- Placement: resetting a running game's record cannot race its writes\n- Placement: the record's writes leave the CPU thread\n- Settings: a memory settings section can be set whole before it exists\n- Placement: a loss remembered with a prime is removed from the record too\n- Tests: the caught-spin tests hold under load\n- Android: the gsrunner and eerunner link the LTO core with emulated TLS below API 29\n- Placement: a database entry that turns a thread on yields to the global choice\n- Settings: delete thread pinning, Affinity Control Mode and gsrunner's -affinity\n- Placement: the record of each game is a file of its own\n- GameDB: the IOP thread entries come back, and iopThread: 1 turns the thread on\n- Settings: a game's own on/off thread switches become its On or Off\n- Settings pages: the GS split sits with the live settings; no gaps in Qt's grid\n- Translations: the VU1, IOP and GS split thread choices' strings\n- Android: a thread choice outside Auto, On and Off is Auto, as in the core\n- GameDB: the VU1 and IOP thread entries are not offered as switchable fixes\n- Placement: a game database entry beats the global thread choice\n- Placement: remove unused code and correct two comments\n- IOP thread: a PS1 mode switch no longer resets the EE recompiler\n- Spin time is the waiting thread's own processor time where the wait yields\n- Placement: the CPU thread's reads and the limits take no lock the sampler holds\n- Placement: setting and forcing a wait policy cannot lose each other's write\n- VMManager: the limiter's timer slack goes back when the VM shuts down\n- GS: the ring-full wait for the back thread follows the GS back group\n- Placement: a thread that registers between VMs gets the whole cpuset\n- Placement: a follower of the prime's owner runs on the rest of its class\n- Placement: a switch's undecided line is read without the locale\n- Placement: a plan kept while a thread is forced does not store the forced thread\n- Placement: a second look is not run at full speed\n- Placement: the prime arbiter leaves a disturbance's window and a pair's looks alone\n- Tests: the lockstep tests' settings guard restores the SIF deferral setting\n- iOS: the VU1 thread and GS multi-threading are Auto, On or Off\n- VMManager: the VU1 thread's Auto default counts every core on Apple too\n- Android: regenerate the PGO profile on the thread placement tip\n- Placement: count each wait group's spins that caught their work, and its sleeps\n- Threading: a kernel semaphore wait that a signal interrupts waits again\n- Placement: delete the planner's ranking of whole plans by demand\n- Placement tests: a semaphore wait's lateness is checked against its release\n- Placement: judge a late frame with the oversleep and longest frame of its own window\n- Placement: rule a sleep off on its recent late frames, not its lifetime rate\n- Placement: a look that measured no processor time is cancelled, not a miss\n- Placement: a group whose look missed is not looked at again that boot\n- Placement: state the sleep verdict's reasons in measured figures\n- Placement: a limiter sleep entered past its deadline overslept nothing\n- Placement: no sleeping wait is decided on one 3-second look\n- Placement: judge a sleeping wait by how late its own wake-ups were\n- Placement: keep a structural switch on one winning look and one that did not lose\n- Android: regenerate the PGO profile on the thread placement source\n- Placement: a late frame counts against a sleep only within what the wait really slept\n- Placement: replay the Android device chains of the sleep verdicts; store the counts every 10 s\n- Placement: the boot line names the sleep verdicts the record holds\n- Placement: a sleep verdict needs counts from both sides that can bear being final\n- Placement: only a late frame an oversleep could make counts for or against a sleep\n- Placement: a sleep whose late frames were the game's stays for the game\n- Placement: a sleep the late-frame count rules off stays off for the game\n- Placement: a dropped sleep's late-frame counts carry over to the next boot\n- Auto-tune: test that Spider-Man 3's night scene is not offered No Readbacks\n- Auto-tune: the download mode is offered only where the GS thread waits on readbacks\n- GS: count the GS thread's waits on the GPU on OpenGL and Metal\n- Auto-tune: the GPU-wait line is 0.2 waits per vsync\n- Placement: after each pair of looks, auto-tune gets one lever trial\n- Auto-tune: a slow game whose GS thread waits for the GPU every frame is GPU-bound\n- Auto-tune: a placement switch is settled as long as placement settles it\n- Placement: the shortfall door counts slow windows over a span\n- Placement: a pooled verdict needs two counted looks\n- Placement: a free change's longest-frame allowance follows the baseline's spread\n- Turning the EE cycle-rate governor on or off keeps the recompiled code\n- Turning the IOP thread on or off keeps the recompiled code\n- Placement: hold auto-tune back only while a look runs or is due\n- Placement: a switch with no verdict is remembered and decided from its pooled looks\n- Placement: a sleep dropped before there is a spinning rate is judged once there is one\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261208...0a9a34bac53742fb165e7ac195b405614cdca51a",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261210/ARMSX2-nightly-20261210-0a9a34bac5-iOS-arm64.ipa",
+          "size": 41576863,
           "minOSVersion": "17.0"
         }
       ]
@@ -1568,12 +1568,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.19",
-          "buildVersion": "20",
-          "date": "2026-12-09T04:03:51Z",
-          "localizedDescription": "### i短剧 v1.0.19\n\n本版本新增全端应用更新检测与自动检测开关，重点修复 PC 桌面端播放流代理偶发打开失败问题，并加固跨端同步与 Windows 便携包分发完整性。\n\n#### 全端新增：应用更新检测与自动检测开关\n- **iOS / iPadOS**：在「我的 → 版本与更新」新增应用更新检测、**自动检测更新**开关及可选 GitHub 更新加速镜像；支持发现新版本弹窗查看更新说明、下载 `.ipa` 安装包、前往发布页或忽略当前版本。\n- **Android（手机 / 平板 / 电视）**：在「我的」与电视端「片源与更新」新增**自动检测更新**开关（关闭后启动零请求，仍可随时手动检查），并补齐 Android TV 启动自动检测与更新弹窗。\n- **PC 桌面端（macOS / Windows）**：在「设置与同步 → 软件更新」新增更新检测、**启动时自动检测更新**开关与更新加速镜像配置，自动匹配 macOS `.dmg` / Windows `.zip` 安装包并支持一键打开下载。\n\n#### PC 桌面端播放与分发修复\n- **本地流代理稳定性修复**：将流令牌表与图片令牌表彻底隔离并改用有序 LRU，消除浏览封面/预载分集时随机淘汰当前播放流令牌导致的 `Failed to open http://127.0.0.1:<port>/stream/....mp4` 报错；新增 CENC MP4 并发下载去重、异步线程解密、上游瞬断/502-504 自动重试、失败原因回传与自动刷新线路重试。\n- **回环代理兜底**：Windows 与 macOS 启动期自动为 `no_proxy` / `NO_PROXY` 补齐 `127.0.0.1,localhost,::1`，防止系统代理劫持本地流媒体服务。\n- **跨端同步与便携包加固**：对齐桌面端 MacCMS 站点 Key 与跨端音乐收藏去重；跟踪 `Cargo.lock` 启用 `--locked` 可复现构建，并在 Windows 便携 ZIP 打包时内置 MSVC 运行时并校验关键 DLL 完整性。\n\n---\n- **iOS**：包内版本 1.0.19 build 20（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载 `.dmg` 后将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：4676e728cabc231981da8603572152fed8634b86\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48222347726",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.19-release/STV-1.0.19b20-unsigned.ipa",
-          "size": 60729074,
+          "version": "1.0.20",
+          "buildVersion": "21",
+          "date": "2026-12-10T07:38:32Z",
+          "localizedDescription": "### i短剧 v1.0.20\n\n本版本新增 PC 桌面端网络代理设置与 Intel（x86_64）Mac 安装包，修复桌面与 iOS 播放体验问题，并为插件短剧补齐「播完连刷下一季」。\n\n#### PC 桌面端：网络与代理\n- 设置页新增「网络与代理」：跟随系统代理 / 手动 HTTP·SOCKS5 / 强制直连三种模式，内置 Clash、Clash Verge、v2rayN 常用端口预设与连通性测试。\n- 插件、MacCMS、音乐、小说、WebDAV、应用内更新与本地流媒体代理统一走代理策略；手动 SOCKS5 使用 `socks5h` 远程 DNS，避免本地 DNS 污染。\n- 本机回环与局域网地址始终直连，NAS（Navidrome / Emby / Jellyfin / 飞牛 fnOS）与本地播放代理不会被上游代理劫持。\n- 修复代理软件未开全局 / TUN 时 PC 端挂不上 VPN 的问题（#111）。\n\n#### PC 桌面端：Intel Mac 与更新器\n- 发版同时产出 Apple Silicon（arm64）与 Intel（x86_64）macOS DMG；构建脚本用 `lipo` 校验 dylib 与 `.framework` 原生二进制，避免混入单架构库（PR #107）。\n- 应用内更新按当前 CPU 架构选择 DMG：Intel 用户不会误下 arm64 包；只有对端架构安装包的 Release 视为不兼容并跳过。\n- Intel 发版任务补齐 `cargo test` 与 `flutter analyze/test` 校验。\n\n#### PC 桌面端播放体验修复\n- 控制栏自动隐藏时同步隐藏鼠标指针；「16:9 影院 / 9:16 竖屏」选择会持久化，重新打开不再重置为竖屏（#105）。\n- 筛选找片列表在打开详情后用有效封面回填，修复红果筛选页海报空白（#105）。\n- 9:16 小窗关闭时记住位置与尺寸，下次按上次状态恢复（#106）。\n- 修复退出应用后系统托盘图标残留到下次悬停才消失（#112）。\n\n#### iOS 播放与听书\n- 长按倍速时自动切集：倍速浮层立即复位并恢复锁定 / 正常速率，页面回收时取消进行中的长按识别（#104）。\n- 插件小说听书接入全端音频仲裁，切后台 / 切页面不再被音乐抢占而停止；听书面板改为全屏呈现（#108）。\n- 书源听书与插件听书接入锁屏 / 控制中心：显示书名、章节、封面与进度，支持播放暂停、上一章 / 下一章与拖动进度；插件 `audioPlay` 的 `format` 映射为 MIME 提示，修复无扩展名 m4a/AAC 卡在 0:00（#109）。\n- AVPlayer 视频按 VOD 设置 12 秒前向缓冲与 `automaticallyWaitsToMinimizeStalling`，直播保持低延迟；听书音频同步启用缓冲（#110）。\n- 更多设置新增「切集集数提示」显示 / 隐藏开关；长按倍速期间保持弹幕可见（#113）。\n\n#### 全端：插件短剧连刷下一季\n- 播完最后一集后，插件短剧同样触发「播完连刷推荐」倒计时；插件未返回 `seasons` 时用同一插件按剧名搜索并按季号挑选下一季，找不到则推荐同插件其它短剧，不再跳转到红果榜单（#102）。\n- Android 端放开 `type=shortdrama` 插件片源的连刷能力；iOS 端补齐同片源多季发现。\n\n#### Android\n- 黄果新 AI CDN 封面（`pic.gwvoos.com` 等）在旧插件未声明 `coverTransform` 时兜底走解密代理，修复短剧海报破图。\n\n---\n- **iOS**：包内版本 1.0.20 build 21（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：419f92effab03ca1274058a5388a2f76a1b52f46\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48489988962",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa",
+          "size": 60749124,
           "minOSVersion": "16.0"
         }
       ]
@@ -2232,11 +2232,11 @@
       "tintColor": "#FF603F",
       "versions": [
         {
-          "version": "1.0.1",
-          "date": "2026-11-17T06:47:23Z",
+          "version": "1.1.1",
+          "date": "2026-12-04T07:43:03Z",
           "localizedDescription": "Odysseus，基于 Feather 与 FreeSign 的本机签名商店。把各个源的应用收进一个目录，用自己的证书或 Apple ID 签名并安装。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/yaog6700-bit/Xxx/releases/download/1.0.1/Odysseus.ipa",
-          "size": 24582592,
+          "downloadURL": "https://gh-proxy.com/https://github.com/yaog6700-bit/Xxx/releases/download/1.1.1/Xxx.ipa",
+          "size": 21289921,
           "minOSVersion": "17.0"
         }
       ]
@@ -2491,11 +2491,11 @@
       "tintColor": "#70C0F0",
       "versions": [
         {
-          "version": "0.5.20",
-          "date": "2026-12-09T23:58:27Z",
-          "localizedDescription": "PortQuarry 0.5.20 is a patch release.\n\n- Minecraft PE 0.3.3 worlds now draw: terrain, trees and the sky (#23). Before, only the sky color and the held block appeared, because a GL call the game uses to cull chunks wasn't translated.\n- Six more OpenGL ES 1.1 calls are now supported, which other older 3D games may also use: `glGetFloatv`, `glDepthRangef`, `glPolygonOffset`, `glLineWidth`, `glNormal3f` and `glFogx`.\n\nDetails are in [PR #35](https://github.com/atomsprout/portquarry/pull/35).\n\nThe iOS IPA is unsigned. The Android APK uses the existing release signing key. SHA-256 checksums are attached.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.20/PortQuarry-0.5.20-iOS-arm64-unsigned.ipa",
-          "size": 4030980,
+          "version": "0.5.26",
+          "date": "2026-12-10T07:02:06Z",
+          "localizedDescription": "## Spotlight search\n\n- **The search page finds apps ([#41](https://github.com/atomsprout/portquarry/issues/41)):** type part of an app's name, and the app is listed with its icon. Tap it to open the app. Before, the search page found nothing, because SpringBoard's search daemon, `searchd`, wasn't running. PortQuarry now answers SpringBoard's search requests itself. As on iOS, the text matches the start of the app's name or of any word in it.\n- **Not yet:** only app names are searched. Contacts, mail, notes, music and other content aren't searched.\n\nWe checked this on the Mac with a new test, `make search-smoke`. It types \"no\" on the original search page, checks that Notes is listed with its icon, and opens Notes from the result.\n\nThe iOS IPA is unsigned. The Android APK uses the existing release signing key. SHA-256 checksums are attached.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.5.26/PortQuarry-0.5.26-iOS-arm64-unsigned.ipa",
+          "size": 3033075,
           "minOSVersion": "17.0"
         }
       ]
@@ -2813,11 +2813,11 @@
       "tintColor": "#C96FAD",
       "versions": [
         {
-          "version": "4.3.0",
-          "date": "2026-12-02T03:07:32Z",
-          "localizedDescription": "## What's new in 4.3.0\r\n\r\n### New\r\n\r\n- Added signing presets that save every signing setting, including bundle ID, icon and tweaks\r\n- Added Undo when deleting apps, sources and tweaks\r\n- Added Library sorting by name, date or size\r\n- Added Settings search that finds any option and jumps right to it\r\n- Added retry for failed downloads and a Recent downloads list\r\n- Added certificate expiry reminders\r\n- Added in-app translation for descriptions and release notes in other languages\r\n- Added Re-sign, Install and Get Info when swiping right on a Library app\r\n- Added a Reset button to the Name, Identifier and Version editors\r\n- Added an Add Certificate shortcut when signing without a certificate\r\n- Added a confirmation before deleting a certificate\r\n- Added a Library Identifiers toggle in Signing Options\r\n\r\n### Improvements\r\n\r\n- Improved the Settings layout with clear sections and a new App Updates screen\r\n- Improved translations across alerts, notifications and Live Activities\r\n- Improved accessibility labels for icon buttons\r\n\r\n### Fixes\r\n\r\n- Fixed the library and certificates being wiped when the device is low on storage\r\n- Fixed changing the app icon on iPad\r\n- Fixed reordering or deleting certificates changing which certificate signs\r\n- Fixed unrelated apps showing up in the identifier picker\r\n- Fixed downloads getting stuck when saving the file fails\r\n\r\n\r\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.2.0...v4.3.0\r\n\r\n<sub>Built 2026-12-02 from [`720868e`](https://github.com/faroukbmiled/RyukSign/commit/720868eef407634ac0e101dcdafd53ec1c34c882)</sub>",
-          "downloadURL": "https://gh-proxy.com/https://github.com/faroukbmiled/RyukSign/releases/download/v4.3.0/RyukSign.ipa",
-          "size": 22479916,
+          "version": "4.4.0",
+          "date": "2026-12-10T08:58:18Z",
+          "localizedDescription": "## What's new in 4.4.0\r\n\r\n### New\r\n- Added auto-connect for LocalDevVPN, so idevice installs turn it on and wait for it instead of failing\r\n- Added a custom User-Agent in Settings › Sources, plus per-source overrides, based on the idea from @miuirussia in [#40](https://github.com/faroukbmiled/RyukSign/pull/40)\r\n- Added Merge Entitlements in Signing Options\r\n- Added Notifications settings to pick which toasts show, their style, position and duration, plus a toast History\r\n- Added RyukSign Source to the recommended sources\r\n- Added a split Settings layout on iPad and the unfolded iPhone Duo\r\n- Added Premium RyukSign Sources to Settings with your premium end date and a reminder before it ends\r\n\r\n### Improvements\r\n- Improved signing on wide screens with app details and options side by side\r\n- Improved toasts to follow your accent color and swipe away more smoothly\r\n- Improved Settings by grouping source and app update options in one place\r\n- Improved premium keys: buy, find and manage them on the new RyukSign website\r\n\r\n### Fixes\r\n\r\n- Fixed downloads remembering the wrong source when the same app is in several sources\r\n- Fixed adding a source by URL sometimes not saving\r\n- Fixed item counts reading \"1 items\"\r\n- Fixed the \"Learn more\" link and some settings descriptions getting cut off\r\n\r\n\r\n**Full changelog:** https://github.com/faroukbmiled/RyukSign/compare/v4.3.0...v4.4.0\r\n\r\n<sub>Built 2026-12-10 from [`fcf25e3`](https://github.com/faroukbmiled/RyukSign/commit/fcf25e37b2166bcc5e0d0d64071c9ad83d5c0871)</sub>",
+          "downloadURL": "https://gh-proxy.com/https://github.com/faroukbmiled/RyukSign/releases/download/v4.4.0/RyukSign.ipa",
+          "size": 22580668,
           "minOSVersion": "16.0"
         }
       ]
@@ -3070,11 +3070,11 @@
       "tintColor": "#3B86F7",
       "versions": [
         {
-          "version": "3.2.2",
-          "date": "2026-11-08T22:05:57Z",
-          "localizedDescription": "- Fix Utsuro, Henge, and \"MeloCafe\"\n\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.1...3.2.2",
-          "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-          "size": 16924687,
+          "version": "3.3.0",
+          "date": "2026-12-10T01:26:49Z",
+          "localizedDescription": "- Migrate off LocalDevVPN\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
+          "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262,
           "minOSVersion": "17.4"
         }
       ]
@@ -3639,17 +3639,83 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.2.0",
-          "date": "2026-12-06T07:13:33Z",
-          "localizedDescription": "### 新增\n- 适配 iOS 16.0，保留沉浸首页与上下滑动切集体验。\n- 新增分集评论面板，支持查看当前分集评论、分页加载与登录后发表评论。\n- 新增定时关闭功能，支持播完本集关闭、常用预设、自定义时长或关闭时刻及计时结束播完当前集。\n- 新增后台播放（息屏听剧）功能，退后台自动解绑视频层保持音频续播并支持锁屏控制。\n- 新增竖屏沉浸模式与「竖屏默认隐藏状态栏」开关，支持双指放大进入、双指捏合退出且切集保持。\n- 新增弹幕屏蔽词功能，支持最多 200 条关键词、批量添加与实时过滤。\n- 新增国际及港澳台手机号区号登录，内置常用区号并支持自定义区号。\n- 新增「新剧上新」日历模块，支持查看官方近 7/14 天上新及账号预约待上线排期倒计时。\n- 新增本地搜索历史记录（保留最近 15 条），支持一键快搜、单条删除与清空。\n\n### 优化\n- 优化竖屏播放页与「更多」面板布局，采用官方风格界面与控制中心式面板。\n- 优化倍速播放人声清晰度，所有播放项启用频谱级时间拉伸算法。\n- 优化预约列表分页同步与预计上线时间补全，按上线时间先后排序。\n\n### 修复\n- 修复画中画（PiP）手动开启超时及与后台播放共存时的冲突问题。\n- 修复收藏列表批量拉取元数据失败导致显示占位剧名与无封面的问题，并增加自动补拉与下拉/手动刷新。\n- 修复收藏写入核对慢、遇风控或拒绝码长期卡在待核对状态及缺少提示的问题。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.0/Hongguo-iOS-0.2.0-unsigned.ipa",
-          "size": 3299604,
+          "version": "0.2.1",
+          "date": "2026-12-10T05:01:44Z",
+          "localizedDescription": "### 新增\n- 新增横屏「左 / 中 / 右」三分区手势设置与可视化分区示意图（默认左亮度、中切集、右音量），并支持横屏跟手上下拖拽切集。\n- 新增竖屏横向滑动调节播放进度手势，避让屏幕边缘系统手势区并兼容切集操作。\n- 新增应用内「参与 Beta 版本更新」开关与 gh.monlor 国内加速线路，支持检查预发布测试版与四线路自动切换。\n- 新增「新剧上新」日历「今日上新」筛选与公开「官方预约榜」，支持分页查看及直接预约待上线新剧。\n- 新增搜索页「热门搜剧榜」横滑海报条与更多热搜剧名推荐。\n\n### 优化\n- 优化整体视觉与交互风格，重绘 4 枚圆角矢量底部导航图标，统一发现、搜索、热门榜单（短剧榜与演员榜新增 Top 3 领奖台）及新剧日历的影院编辑风格界面。\n- 优化弹幕设置面板为「样式 / 屏蔽词」双页签布局，新增 5 格可视化屏占比选择、步进滑块与文字效果实时预览。\n- 优化冷启动速度与「猜你喜欢」推荐体验，新增匿名播放/推荐设备身份本地持久化、首页未看推荐缓存秒开、首集直接起播（后台并行补全详情）、延迟启动更新检查，以及推荐会话跨启动续接与曝光过滤上报。\n- 优化播放器自动画质选流策略（最高分辨率优先、同档优先 H.264，并按设备 HEVC 硬解能力智能调度）、右侧栏展示真实收藏数与本集评论数，以及「我的」页继续观看卡片直接续播。\n- 优化短信登录的设备身份加密持久化与单接口校验流程。\n\n### 修复\n- 修复竖屏上滑切集偶尔回弹的问题（#22）。\n- 修复横屏锁定后旋转设备会解除触控锁的问题（#24）。\n- 修复长按临时倍速切换时弹幕清屏的问题（#25）。\n- 修复评论面板展开时点击画面误触播放/暂停，以及退出播放器后详情页选中集数未同步、后台/画中画首帧触发与后台播完误跳下一季的问题。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/OOIUa/hongguo-ios/releases/download/v0.2.1/Hongguo-iOS-0.2.1-unsigned.ipa",
+          "size": 3727769,
           "minOSVersion": "17.0"
         }
       ]
     }
   ],
   "news": [
+    {
+      "appID": "ryuk2.anoxclan.com",
+      "title": "RyukSign 4.4.0 · 10 Dec 2026",
+      "identifier": "RyukSign-release-v4.4.0",
+      "caption": "RyukSign 4.4.0 is available.",
+      "date": "2026-12-10T08:58:18Z",
+      "tintColor": "#C96FAD",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/RyukSign/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/faroukbmiled/RyukSign/releases/tag/v4.4.0"
+    },
+    {
+      "appID": "com.local.STV",
+      "title": "i短剧 1.0.20 · 10 Dec 2026",
+      "identifier": "i短剧-release-v1.0.20-release",
+      "caption": "i短剧 1.0.20 is available.",
+      "date": "2026-12-10T07:38:32Z",
+      "tintColor": "#F05060",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.20-release"
+    },
+    {
+      "appID": "dev.portquarry.ios",
+      "title": "PortQuarry 0.5.26 · 10 Dec 2026",
+      "identifier": "PortQuarry-release-v0.5.26",
+      "caption": "PortQuarry 0.5.26 is available.",
+      "date": "2026-12-10T07:02:06Z",
+      "tintColor": "#70C0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/news.png",
+      "notify": true,
+      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.5.26"
+    },
+    {
+      "appID": "com.ooiua.hongguo.ios",
+      "title": "红果独立版 0.2.1 · 10 Dec 2026",
+      "identifier": "红果独立版-release-v0.2.1",
+      "caption": "红果独立版 0.2.1 is available.",
+      "date": "2026-12-10T05:01:44Z",
+      "tintColor": "#E8463F",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Hongguo/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/OOIUa/hongguo-ios/releases/tag/v0.2.1"
+    },
+    {
+      "appID": "com.armsx2.ios",
+      "title": "ARMSX2 nightly-20261210 · 10 Dec 2026",
+      "identifier": "ARMSX2-release-nightly-20261210",
+      "caption": "ARMSX2 nightly-20261210 is available.",
+      "date": "2026-12-10T04:46:08Z",
+      "tintColor": "#3CAEFF",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261210"
+    },
+    {
+      "appID": "com.stik.stikdebug",
+      "title": "StikDebug 3.3.0 · 10 Dec 2026",
+      "identifier": "StikDebug-release-3.3.0",
+      "caption": "StikDebug 3.3.0 is available.",
+      "date": "2026-12-10T01:26:49Z",
+      "tintColor": "#3B86F7",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/StikDebug/images/news.png",
+      "notify": true,
+      "url": "https://github.com/StikDebug/StikDebug/releases/tag/3.3.0"
+    },
     {
       "appID": "com.llayerlinux.LSX4RuntimeProbe",
       "title": "LSX4 128.9955 · 10 Dec 2026",
@@ -3660,17 +3726,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LSX4/images/news.png",
       "notify": true,
       "url": "https://github.com/lpfoj/lsx4/releases/tag/ios-jit-128.9955"
-    },
-    {
-      "appID": "dev.portquarry.ios",
-      "title": "PortQuarry 0.5.20 · 09 Dec 2026",
-      "identifier": "PortQuarry-release-v0.5.20",
-      "caption": "PortQuarry 0.5.20 is available.",
-      "date": "2026-12-09T23:58:27Z",
-      "tintColor": "#70C0F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/news.png",
-      "notify": true,
-      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.5.20"
     },
     {
       "appID": "io.nekohasekai.swipt",
@@ -3794,17 +3849,6 @@
       "url": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/tag/v1.7.0"
     },
     {
-      "appID": "com.local.STV",
-      "title": "i短剧 1.0.19 · 09 Dec 2026",
-      "identifier": "i短剧-release-v1.0.19-release",
-      "caption": "i短剧 1.0.19 is available.",
-      "date": "2026-12-09T04:03:51Z",
-      "tintColor": "#F05060",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.19-release"
-    },
-    {
       "appID": "com.coolapk.desktop",
       "title": "CoolapkDesktop 1.51.1 · 09 Dec 2026",
       "identifier": "CoolapkDesktop-release-v1.51.1",
@@ -3880,17 +3924,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Kazumi-Swift/images/news.png",
       "notify": true,
       "url": "https://github.com/LinkPass888/Kazumi-Swift/releases/tag/v3.1.9"
-    },
-    {
-      "appID": "com.armsx2.ios",
-      "title": "ARMSX2 nightly-20261208 · 08 Dec 2026",
-      "identifier": "ARMSX2-release-nightly-20261208",
-      "caption": "ARMSX2 nightly-20261208 is available.",
-      "date": "2026-12-08T09:04:14Z",
-      "tintColor": "#3CAEFF",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
-      "notify": true,
-      "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261208"
     },
     {
       "appID": "me.rrmm.douduo",
@@ -4069,17 +4102,6 @@
       "url": "https://github.com/AsrielXuwu/swift-c001apk/releases/tag/v2.3.1"
     },
     {
-      "appID": "com.ooiua.hongguo.ios",
-      "title": "红果独立版 0.2.0 · 06 Dec 2026",
-      "identifier": "红果独立版-release-v0.2.0",
-      "caption": "红果独立版 0.2.0 is available.",
-      "date": "2026-12-06T07:13:33Z",
-      "tintColor": "#E8463F",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Hongguo/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/OOIUa/hongguo-ios/releases/tag/v0.2.0"
-    },
-    {
       "appID": "com.zephyr.breeze",
       "title": "Breeze 3.1.3 · 06 Dec 2026",
       "identifier": "Breeze-release-v3.1.3",
@@ -4157,6 +4179,17 @@
       "url": "https://github.com/singleton-altman/MoviePilotLite/releases/tag/release-v1.3.3-2026-12-04"
     },
     {
+      "appID": "com.mirazbakis.Odysseus",
+      "title": "Odysseus 1.1.1 · 04 Dec 2026",
+      "identifier": "Odysseus-release-1.1.1",
+      "caption": "Odysseus 1.1.1 is available.",
+      "date": "2026-12-04T07:43:03Z",
+      "tintColor": "#FF603F",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Odysseus/images/news.png",
+      "notify": true,
+      "url": "https://github.com/yaog6700-bit/Xxx/releases/tag/1.1.1"
+    },
+    {
       "appID": "io.github.d1ngtalk.iap2loc",
       "title": "iap2loc 0.2.3 · 04 Dec 2026",
       "identifier": "iap2loc-release-v0.2.3",
@@ -4199,17 +4232,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AniCh/images/news.png",
       "notify": true,
       "url": "https://github.com/Sle2p/AniCh/releases/tag/1.5.29"
-    },
-    {
-      "appID": "ryuk2.anoxclan.com",
-      "title": "RyukSign 4.3.0 · 02 Dec 2026",
-      "identifier": "RyukSign-release-v4.3.0",
-      "caption": "RyukSign 4.3.0 is available.",
-      "date": "2026-12-02T03:07:32Z",
-      "tintColor": "#C96FAD",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/RyukSign/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/faroukbmiled/RyukSign/releases/tag/v4.3.0"
     },
     {
       "appID": "com.wm0104.RepoPocket",
@@ -4630,17 +4652,6 @@
       "url": "https://github.com/moliango/doer/releases/tag/v1.8.8.1"
     },
     {
-      "appID": "com.mirazbakis.Odysseus",
-      "title": "Odysseus 1.0.1 · 17 Nov 2026",
-      "identifier": "Odysseus-release-1.0.1",
-      "caption": "Odysseus 1.0.1 is available.",
-      "date": "2026-11-17T06:47:23Z",
-      "tintColor": "#FF603F",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Odysseus/images/news.png",
-      "notify": true,
-      "url": "https://github.com/yaog6700-bit/Odysseus1/releases/tag/1.0.1"
-    },
-    {
       "appID": "com.stremiox.app.native",
       "title": "VortX 0.5.7 · 17 Nov 2026",
       "identifier": "VortX-release-v0.5.7",
@@ -4782,17 +4793,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/MD3Music-iOS/images/news.webp",
       "notify": true,
       "url": "https://github.com/EPXiaohua/MD3Music-iOS/releases/tag/v6.2.0+53"
-    },
-    {
-      "appID": "com.stik.stikdebug",
-      "title": "StikDebug 3.2.2 · 08 Nov 2026",
-      "identifier": "StikDebug-release-3.2.2",
-      "caption": "StikDebug 3.2.2 is available.",
-      "date": "2026-11-08T22:05:57Z",
-      "tintColor": "#3B86F7",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/StikDebug/images/news.png",
-      "notify": true,
-      "url": "https://github.com/StikDebug/StikDebug/releases/tag/3.2.2"
     },
     {
       "appID": "com.kuschqin.madeira.steamui",

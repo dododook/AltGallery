@@ -20,11 +20,11 @@
       "tintColor": "#70C0F0",
       "versions": [
         {
-          "version": "0.5.20",
-          "date": "2026-12-09T23:58:27Z",
-          "localizedDescription": "PortQuarry 0.5.20 is a patch release.\n\n- Minecraft PE 0.3.3 worlds now draw: terrain, trees and the sky (#23). Before, only the sky color and the held block appeared, because a GL call the game uses to cull chunks wasn't translated.\n- Six more OpenGL ES 1.1 calls are now supported, which other older 3D games may also use: `glGetFloatv`, `glDepthRangef`, `glPolygonOffset`, `glLineWidth`, `glNormal3f` and `glFogx`.\n\nDetails are in [PR #35](https://github.com/atomsprout/portquarry/pull/35).\n\nThe iOS IPA is unsigned. The Android APK uses the existing release signing key. SHA-256 checksums are attached.",
-          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.5.20/PortQuarry-0.5.20-iOS-arm64-unsigned.ipa",
-          "size": 4030980,
+          "version": "0.5.26",
+          "date": "2026-12-10T07:02:06Z",
+          "localizedDescription": "## Spotlight search\n\n- **The search page finds apps ([#41](https://github.com/atomsprout/portquarry/issues/41)):** type part of an app's name, and the app is listed with its icon. Tap it to open the app. Before, the search page found nothing, because SpringBoard's search daemon, `searchd`, wasn't running. PortQuarry now answers SpringBoard's search requests itself. As on iOS, the text matches the start of the app's name or of any word in it.\n- **Not yet:** only app names are searched. Contacts, mail, notes, music and other content aren't searched.\n\nWe checked this on the Mac with a new test, `make search-smoke`. It types \"no\" on the original search page, checks that Notes is listed with its icon, and opens Notes from the result.\n\nThe iOS IPA is unsigned. The Android APK uses the existing release signing key. SHA-256 checksums are attached.",
+          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.5.26/PortQuarry-0.5.26-iOS-arm64-unsigned.ipa",
+          "size": 3033075,
           "minOSVersion": "17.0"
         }
       ]
@@ -33,14 +33,14 @@
   "news": [
     {
       "appID": "dev.portquarry.ios",
-      "title": "PortQuarry 0.5.20 · 09 Dec 2026",
-      "identifier": "PortQuarry-release-v0.5.20",
-      "caption": "PortQuarry 0.5.20 is available.",
-      "date": "2026-12-09T23:58:27Z",
+      "title": "PortQuarry 0.5.26 · 10 Dec 2026",
+      "identifier": "PortQuarry-release-v0.5.26",
+      "caption": "PortQuarry 0.5.26 is available.",
+      "date": "2026-12-10T07:02:06Z",
       "tintColor": "#70C0F0",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/news.png",
       "notify": true,
-      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.5.20"
+      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.5.26"
     }
   ]
 }
