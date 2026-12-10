@@ -79,6 +79,9 @@ A native ARM64 PlayStation 2 emulator for iOS and iPadOS, forked from PCSX2.
 ### <a href="https://github.com/KaiC5504/BiliFast"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/BiliFast/icon.webp" alt="BiliFast icon" width="24" align="top"> BiliFast</a>
 还是熟悉的味道，就是快了亿点点 — 从零写的第三方 B 站客户端，内置 BTR 引擎同时从多个 CDN 节点拉取视频。
 
+### <a href="https://github.com/CKopoer/BiliSail"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/BiliSail/icon.png" alt="BiliSail icon" width="24" align="top"> BiliSail</a>
+专注观看体验的跨平台 B 站第三方客户端，支持视频、影视、直播与课程播放。
+
 ### <a href="https://github.com/lcmovie/BiliSponsorBlock-ios"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/BiliSponsorBlock/icon.webp" alt="BiliSponsorBlock icon" width="24" align="top"> BiliSponsorBlock</a>
 官方哔哩哔哩 iOS App 的 SponsorBlock 空降助手插件——自动跳过赞助、自我推广、片头片尾等片段，支持分类独立设置与进度条彩色标记。
 

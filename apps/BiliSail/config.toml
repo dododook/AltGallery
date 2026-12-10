@@ -1,0 +1,39 @@
+# altgen config for the BiliSail AltStore source.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "CKopoer/BiliSail"
+
+[source]
+name = "BiliSail"
+subtitle = "BiliSail AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for BiliSail"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BiliSail/icon.png"
+website = "https://github.com/CKopoer/BiliSail"
+tint_color = "#FB7299"
+
+[app]
+name = "BiliSail"
+bundle_identifier = "dev.bilisail.bilisail"
+category = "entertainment"
+developer_name = "CKopoer"
+subtitle = "专注观看体验的跨平台 B 站第三方客户端"
+description = "BiliSail（哔帆）是基于 Flutter 的跨平台哔哩哔哩第三方客户端，支持视频、影视、直播与课程播放，以及弹幕、云端观看历史、下载队列和离线播放。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BiliSail/icon.png"
+screenshots = []
+tint_color = "#FB7299"
+min_os_version = "15.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# asset_pattern is a regex (not glob): match the unsigned iOS ipa, not apk/dmg/sha256.
+asset_pattern = "BiliSail-.*-ios-arm64-unsigned\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+# shared promo image rendered by templates/render_news.py
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BiliSail/images/news.png"
+
+[output]
+path = "apps.json"
