@@ -1,0 +1,40 @@
+# altgen config for the Sub-Store AltStore source.
+# IPA is hosted on dododook/my-ipas.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "dododook/my-ipas"
+
+[source]
+name = "Sub-Store"
+subtitle = "Sub-Store AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for Sub-Store"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Sub-Store/icon.png"
+website = "https://github.com/sub-store-org/Sub-Store"
+tint_color = "#5EEAD4"
+
+[app]
+name = "Sub-Store"
+bundle_identifier = "com.substore.app"
+developer_name = "sub-store-org"
+subtitle = "代理订阅转换与管理"
+description = "Sub-Store 的 iOS 客户端。把 Surge、Loon、Quantumult X、Shadowrocket、Stash、Egern 等订阅收进一处，做格式转换与节点处理。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Sub-Store/icon.png"
+screenshots = []
+tint_color = "#3EC8D0"
+min_os_version = "16.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Only the Sub-Store IPA in dododook/my-ipas; other apps in that repo are ignored.
+asset_pattern = "Sub-Store_.*\\.ipa$"
+version_pattern = "Sub-Store_([0-9.]+)\\.ipa$"
+version_source = "filename"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Sub-Store/images/news.png"
+
+[output]
+path = "apps.json"

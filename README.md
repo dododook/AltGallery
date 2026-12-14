@@ -412,6 +412,9 @@ Torrent streaming client for iOS, iPadOS, tvOS and Mac (Catalyst), written in Sw
 ### <a href="https://github.com/StikDebug/StikDebug"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/StikDebug/icon.png" alt="StikDebug icon" width="24" align="top"> StikDebug</a>
 基于 idevice 的本机 JIT 开启器与开发者工具箱，需要 iOS 17.4+。
 
+### <a href="https://github.com/sub-store-org/Sub-Store"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Sub-Store/icon.png" alt="Sub-Store icon" width="24" align="top"> Sub-Store</a>
+代理订阅转换与管理客户端，把 Surge、Loon、Quantumult X、Shadowrocket 等订阅收进一处。
+
 ### <a href="https://github.com/AsrielXuwu/swift-c001apk"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Swift-C001APK/icon.png" alt="Swift C001APK icon" width="24" align="top"> Swift C001APK</a>
 原生 SwiftUI 第三方酷安客户端，支持液态玻璃界面与收藏夹同步。
 
