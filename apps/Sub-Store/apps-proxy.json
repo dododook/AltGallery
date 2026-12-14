@@ -1,0 +1,42 @@
+{
+  "name": "Sub-Store",
+  "subtitle": "Sub-Store AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for Sub-Store",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Sub-Store/icon.png",
+  "website": "https://github.com/sub-store-org/Sub-Store",
+  "tintColor": "#5EEAD4",
+  "apps": [
+    {
+      "name": "Sub-Store",
+      "bundleIdentifier": "com.substore.app",
+      "developerName": "sub-store-org",
+      "subtitle": "代理订阅转换与管理",
+      "localizedDescription": "Sub-Store 的 iOS 客户端。把 Surge、Loon、Quantumult X、Shadowrocket、Stash、Egern 等订阅收进一处，做格式转换与节点处理。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Sub-Store/icon.png",
+      "tintColor": "#3EC8D0",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-14T00:56:12Z",
+          "localizedDescription": "Sub-Store 1.0 iOS IPA (Capacitor wrapper of the Sub-Store web UI).",
+          "downloadURL": "https://gh-proxy.com/https://github.com/dododook/my-ipas/releases/download/Sub-Store-1.0/Sub-Store_1.0.ipa",
+          "size": 4699083,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.substore.app",
+      "title": "Sub-Store 1.0 · 14 Dec 2026",
+      "identifier": "Sub-Store-release-Sub-Store-1.0",
+      "caption": "Sub-Store 1.0 is available.",
+      "date": "2026-12-14T00:56:12Z",
+      "tintColor": "#3EC8D0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Sub-Store/images/news.png",
+      "notify": true,
+      "url": "https://github.com/dododook/my-ipas/releases/tag/Sub-Store-1.0"
+    }
+  ]
+}

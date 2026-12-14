@@ -20,11 +20,11 @@
       "tintColor": "#70C0F0",
       "versions": [
         {
-          "version": "0.5.26",
-          "date": "2026-12-10T07:02:06Z",
-          "localizedDescription": "## Spotlight search\n\n- **The search page finds apps ([#41](https://github.com/atomsprout/portquarry/issues/41)):** type part of an app's name, and the app is listed with its icon. Tap it to open the app. Before, the search page found nothing, because SpringBoard's search daemon, `searchd`, wasn't running. PortQuarry now answers SpringBoard's search requests itself. As on iOS, the text matches the start of the app's name or of any word in it.\n- **Not yet:** only app names are searched. Contacts, mail, notes, music and other content aren't searched.\n\nWe checked this on the Mac with a new test, `make search-smoke`. It types \"no\" on the original search page, checks that Notes is listed with its icon, and opens Notes from the result.\n\nThe iOS IPA is unsigned. The Android APK uses the existing release signing key. SHA-256 checksums are attached.",
-          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.5.26/PortQuarry-0.5.26-iOS-arm64-unsigned.ipa",
-          "size": 3033075,
+          "version": "0.6.8",
+          "date": "2026-12-13T17:37:48Z",
+          "localizedDescription": "Fixes two Settings bugs reported in the Telegram group. Thanks to Moves.!\n\n- **Settings > General > About opens.** It used to freeze: it waited forever for a network-interface readiness key that iOS publishes once its interfaces are named. PortQuarry now provides it from the start.\n- **Setting the date and time by hand.** Changing them in Settings > General > Date & Time crashed Settings. iOS 6 now keeps its own clock: an offset from the real time, saved with its data and followed by the status bar, apps and timers, so a game that needs another date (for example 2013) can have it. Your phone's or computer's own clock is never changed. Turn **Set Automatically** back on to return to the real time.\n\nChecked: `make test`; the new `make settings-smoke` (About opens; changing the year and hour moves the guest clock and status bar; Set Automatically clears it); `make network-status-smoke` and `make region-smoke`; on an iPhone 11 (iOS 26) About opened and the year could be changed without a crash.\n\nNo Apple firmware is included. SHA-256 sums are in `PortQuarry-0.6.8-SHA256SUMS.txt`.",
+          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.6.8/PortQuarry-0.6.8-iOS-arm64-unsigned.ipa",
+          "size": 3404349,
           "minOSVersion": "17.0"
         }
       ]
@@ -33,14 +33,14 @@
   "news": [
     {
       "appID": "dev.portquarry.ios",
-      "title": "PortQuarry 0.5.26 · 10 Dec 2026",
-      "identifier": "PortQuarry-release-v0.5.26",
-      "caption": "PortQuarry 0.5.26 is available.",
-      "date": "2026-12-10T07:02:06Z",
+      "title": "PortQuarry 0.6.8 · 13 Dec 2026",
+      "identifier": "PortQuarry-release-v0.6.8",
+      "caption": "PortQuarry 0.6.8 is available.",
+      "date": "2026-12-13T17:37:48Z",
       "tintColor": "#70C0F0",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/news.png",
       "notify": true,
-      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.5.26"
+      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.6.8"
     }
   ]
 }

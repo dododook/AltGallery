@@ -22,11 +22,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.7.2",
-          "date": "2026-12-09T17:21:06Z",
-          "localizedDescription": "# HGhubX v3.7.2\n\n本版面向标准版（Windows、macOS、Linux、Android、iOS 与 HarmonyOS），新增分类总览的运行时插件分类支持，大幅回落正式版安装包体积，并修复鸿蒙端直链 MP4 播几秒自动跳集以及标准版首页播放地址放久失效、点「重试」无效与随机深页死链问题（Android TV 独立版同步发布 `tv-v3.7.2`）。\n\n## 新增与优化\n1. **分类总览支持运行时插件分类（#628）**：视频源插件现可实现可选方法 `categories()` 返回运行时分类列表；启用 `capabilities.catalog.categories` 时，标准版「分类」页会在频道区块前展示「全部分类」胶囊，点选后直接进入对应频道列表，未实现该方法的既有视频源行为完全不变。\n2. **正式版安装包体积显著回落（#631）**：恢复 `src-tauri/Cargo.toml` 发布配置 `[profile.release]` 为 `opt-level = \"z\"`，撤回 `tokio`、`reqwest`、`hyper`、`h2`、`rustls`、`serde` 等 15 个非纯计算依赖的 `opt-level = 3` 覆写，仅保留 8 个纯 CPU 计算热点 crate（`rquickjs-sys`、`dom_query`、`html5ever`、`serde_json`、`flate2`、`miniz_oxide`、`aes`、`ring`）维持 `opt-level = 3`，消除 `v3.7.0` 以来全端安装包 30%–39% 的体积膨胀。\n\n## 修复\n1. **HarmonyOS 播放直链 MP4 源几秒后无报错直接跳下一集（#630）**：此前鸿蒙 ArkWeb（Chromium）通过 `hg://localhost/seg` 自定义协议请求直链 MP4 时会忽略 `206` 与 `Content-Range`，将媒体总长锁死为首个 512 KiB 分块并在播完几秒后正常触发 `ended` 切集 -> 为鸿蒙原生 `<video>` 启用与 iOS 相同的进程内随机端口 + 256-bit capability 令牌回环 HTTP 通道（支持直链流式透传与 CENC 边拉边解），并在鸿蒙构建期对齐 `media-src` CSP（不放宽其他平台）。\n2. **标准版首页播放地址放久失效、点「重试」无效及频繁抽到深页失效条目（#629）**：此前常驻首页的播放直链缓存无有效期，且「重试」仅原地重载旧 URL，同时随机抽页池过大（120 页）高频落入深页下架区 -> 为标准版 Feed 播放链接增加 3 分钟有效期，切回首页/回前台或过期报错时暂存播放进度并自动刷新 `api.play()`，点「重试」强制清空旧缓存重取签名直链与解密绑定，并将首页默认随机页池收敛至 20 页（置顶标签 15 页）优先在前 8 页分层洗牌。\n\n## 安装与兼容提示\n- Windows 提供支持原地免卸载升级的 NSIS 安装包与便携包（`x64`），保留应用内自动更新与本机数据；macOS 提供 Universal DMG；Linux 提供 `amd64.deb` 与 `x86_64.rpm`。\n- Android 提供按 ABI 分包的签名 APK（`versionCode=3007002`），可从 `v3.7.x`/`v3.6.x` 直接覆盖升级，保留全部本地数据、视频源、账号会话与观看记录。\n- iOS（`.ipa`）与 HarmonyOS（`.hap`）为未签名包，需自行签名安装；Android TV 独立版同步见 `tv-v3.7.2`。\n\n## 致谢\n- 感谢代码贡献者 @zxsos、@makisekurisu-jp。\n\n## 验证\n- PR #631（11/11 CI 全绿）：[标准版 CI #48344957442](https://github.com/zxsos/HGhubX/actions/runs/48344957442)、[TV CI #48344957435](https://github.com/zxsos/HGhubX/actions/runs/48344957435)、[i18n Packs Check #48344957390](https://github.com/zxsos/HGhubX/actions/runs/48344957390)。\n- PR #628 / #629 / #630 合入主线后 CI 全绿：[标准版 CI #48342354479](https://github.com/zxsos/HGhubX/actions/runs/48342354479)、[TV CI #48342354457](https://github.com/zxsos/HGhubX/actions/runs/48342354457)、[Publish i18n Packs #48342355053](https://github.com/zxsos/HGhubX/actions/runs/48342355053)。\n- 发布前本地版本与门禁核验：`node scripts/check-version-sync.mjs --target all`、`node scripts/check-doc-links.mjs`、`node scripts/check-shell-purity.mjs`、`node scripts/check-i18n.mjs`、`node scripts/check-size-budgets.mjs` 全部退出 `0`。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.7.2/HGhubX_3.7.2_ios.ipa",
-          "size": 7395577,
+          "version": "3.8.2",
+          "date": "2026-12-11T17:11:25Z",
+          "localizedDescription": "# HGhubX v3.8.2\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），提升长剧集视频源单次抓取节点上限，并修复诊断日志已用空间统计偏高问题。\n\n## 新增与优化\n1. **长剧集视频源单次查询上限提升至 5000（#685）**：提升视频源运行时单次页面节点匹配数量上限，数百至上千集的短剧或长剧视频源可直接完整加载全集目录，不再被截断在 200 集。\n\n## 修复\n1. **诊断日志已用空间统计超限（#686）**：日志容量统计不再重复计入临时私有导出副本，设置页已用空间与设定上限保持一致；启动、调整上限与清空日志时自动清理历史滞留导出，仅保留最新一份。\n\n## 安装与兼容提示\n- Windows 安装包支持覆盖升级，也可使用便携包；macOS 使用 Universal DMG；Linux 按发行版选择 amd64 DEB 或 x86_64 RPM。\n- Android 请按处理器架构选择签名 APK（`versionCode=3008002`），以相同签名覆盖安装可保留应用数据；iOS IPA 与 HarmonyOS HAP 如有提供，均需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.8.1`，不与标准版混装。\n\n## 验证\n- 主干最新代码已通过[标准版 CI #48824229958](https://github.com/zxsos/HGhubX/actions/runs/48824229958)与[TV CI #48824230145](https://github.com/zxsos/HGhubX/actions/runs/48824230145)。\n- 发布前已完成本地版本字段同步、文档链接、壳净度、i18n、体积预算与 Apple 工作流核验。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+          "size": 8061957,
           "minOSVersion": "15.0"
         }
       ]
@@ -35,14 +35,14 @@
   "news": [
     {
       "appID": "com.hghubx.app",
-      "title": "HGhubX 3.7.2 · 09 Dec 2026",
-      "identifier": "HGhubX-release-v3.7.2",
-      "caption": "HGhubX 3.7.2 is available.",
-      "date": "2026-12-09T17:21:06Z",
+      "title": "HGhubX 3.8.2 · 11 Dec 2026",
+      "identifier": "HGhubX-release-v3.8.2",
+      "caption": "HGhubX 3.8.2 is available.",
+      "date": "2026-12-11T17:11:25Z",
       "tintColor": "#60CDFF",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HGhubX/images/news.webp",
       "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.7.2"
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.8.2"
     }
   ]
 }

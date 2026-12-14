@@ -16,11 +16,11 @@
       "tintColor": "#FB3728",
       "versions": [
         {
-          "version": "0.24.3",
-          "date": "2026-12-06T23:57:57Z",
-          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.2...0.24.3\r\n\r\nThis is a minor release that fixes issues found in 0.24.2. For the complete list of changes, see the [0.24.2 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.24.2).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where background and Picture-in-Picture playback would stop when leaving the app or locking the screen on iOS 15 - 18.",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
-          "size": 115436079,
+          "version": "0.25.0",
+          "date": "2026-12-13T09:56:25Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.3...0.25.0\r\n\r\n### New Features\r\n- You can now receive notifications from websites in active tabs.\r\n- You can now drag files from other apps, such as Files, and drop them onto webpages to upload them.\r\n\r\n### Bug Fixes & Improvements\r\n- Fixed an issue where the app would freeze when switching to another app on iOS 15 - 17.\r\n- Fixed an issue where tabs would occasionally disappear after closing the app on iPhone.\r\n- Fixed an issue where third-party keyboards would switch back to the system keyboard in text fields on iOS 13 and 14 (by @turboegg1145).\r\n- Fixed an issue where the browser would report incorrect or mismatched `navigator` values in desktop mode or from web workers.\r\n- Fixed an issue where the native fullscreen video player would appear when a website triggered fullscreen on a hidden `<video>` element.\r\n- Fixed an issue where the audio indicator in the address bar would not show tabs playing audio in the other browsing mode.\r\n- Clearing cookies and website data for a website now clears data for the whole site, including its subdomains.\r\n- Slightly improved the speed of JIT memory preparation on TXM-capable devices.\r\n- Reduced battery usage in the background when JIT is enabled on TXM-capable devices.\r\n\r\n### Engine\r\nUpdated Gecko to [162.0](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_RELEASE) (released Dec 8, 2026).",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard.ipa",
+          "size": 111142431,
           "minOSVersion": "13.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.minh-ton.Reynard",
-      "title": "Reynard Browser 0.24.3 · 06 Dec 2026",
-      "identifier": "Reynard Browser-release-0.24.3",
-      "caption": "Reynard Browser 0.24.3 is available.",
-      "date": "2026-12-06T23:57:57Z",
+      "title": "Reynard Browser 0.25.0 · 13 Dec 2026",
+      "identifier": "Reynard Browser-release-0.25.0",
+      "caption": "Reynard Browser 0.25.0 is available.",
+      "date": "2026-12-13T09:56:25Z",
       "tintColor": "#FB3728",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Reynard-Browser/images/news.png",
       "notify": true,
-      "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.24.3"
+      "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0"
     }
   ]
 }

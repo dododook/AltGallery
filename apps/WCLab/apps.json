@@ -16,11 +16,11 @@
       "tintColor": "#07C160",
       "versions": [
         {
-          "version": "1.0.4",
-          "date": "2026-12-07T12:02:59Z",
-          "localizedDescription": "- 新增：聊天彩蛋，修改已有彩蛋和新建彩蛋的关键词、有效期、掉落图片（支持动图）、数量和动画样式，可一键还原官方配置\n- 优化：换启动图时可以从相册或「文件」选图\n- 修复：iOS 26 上导出格式等选择框指向页面顶部，没有指向点的按钮",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
-          "size": 993354,
+          "version": "2.0.3",
+          "date": "2026-12-12T08:55:43Z",
+          "localizedDescription": "- 修复：微信容器检测顺序回到 2.0——先 LaunchServices / SpringBoardServices / LS 数据库，三条都找不到才去申请容器树逃逸兜底；27.0.1 上 0.23 秒完成，不再卡「检测中」\n- 修复：逃逸探测加了硬预算（2.5 秒）与失败后退避，任何情况下都不会把环境检测挂住",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+          "size": 1138249,
           "minOSVersion": "26.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.huami.wclab",
-      "title": "WCLab 1.0.4 · 07 Dec 2026",
-      "identifier": "WCLab-release-v1.0.4",
-      "caption": "WCLab 1.0.4 is available.",
-      "date": "2026-12-07T12:02:59Z",
+      "title": "WCLab 2.0.3 · 12 Dec 2026",
+      "identifier": "WCLab-release-v2.0.3",
+      "caption": "WCLab 2.0.3 is available.",
+      "date": "2026-12-12T08:55:43Z",
       "tintColor": "#07C160",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WCLab/images/news.png",
       "notify": true,
-      "url": "https://github.com/huami1314/WCLab/releases/tag/v1.0.4"
+      "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.3"
     }
   ]
 }

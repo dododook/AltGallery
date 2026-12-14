@@ -25,12 +25,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.20",
-          "buildVersion": "21",
-          "date": "2026-12-10T07:38:32Z",
-          "localizedDescription": "### i短剧 v1.0.20\n\n本版本新增 PC 桌面端网络代理设置与 Intel（x86_64）Mac 安装包，修复桌面与 iOS 播放体验问题，并为插件短剧补齐「播完连刷下一季」。\n\n#### PC 桌面端：网络与代理\n- 设置页新增「网络与代理」：跟随系统代理 / 手动 HTTP·SOCKS5 / 强制直连三种模式，内置 Clash、Clash Verge、v2rayN 常用端口预设与连通性测试。\n- 插件、MacCMS、音乐、小说、WebDAV、应用内更新与本地流媒体代理统一走代理策略；手动 SOCKS5 使用 `socks5h` 远程 DNS，避免本地 DNS 污染。\n- 本机回环与局域网地址始终直连，NAS（Navidrome / Emby / Jellyfin / 飞牛 fnOS）与本地播放代理不会被上游代理劫持。\n- 修复代理软件未开全局 / TUN 时 PC 端挂不上 VPN 的问题（#111）。\n\n#### PC 桌面端：Intel Mac 与更新器\n- 发版同时产出 Apple Silicon（arm64）与 Intel（x86_64）macOS DMG；构建脚本用 `lipo` 校验 dylib 与 `.framework` 原生二进制，避免混入单架构库（PR #107）。\n- 应用内更新按当前 CPU 架构选择 DMG：Intel 用户不会误下 arm64 包；只有对端架构安装包的 Release 视为不兼容并跳过。\n- Intel 发版任务补齐 `cargo test` 与 `flutter analyze/test` 校验。\n\n#### PC 桌面端播放体验修复\n- 控制栏自动隐藏时同步隐藏鼠标指针；「16:9 影院 / 9:16 竖屏」选择会持久化，重新打开不再重置为竖屏（#105）。\n- 筛选找片列表在打开详情后用有效封面回填，修复红果筛选页海报空白（#105）。\n- 9:16 小窗关闭时记住位置与尺寸，下次按上次状态恢复（#106）。\n- 修复退出应用后系统托盘图标残留到下次悬停才消失（#112）。\n\n#### iOS 播放与听书\n- 长按倍速时自动切集：倍速浮层立即复位并恢复锁定 / 正常速率，页面回收时取消进行中的长按识别（#104）。\n- 插件小说听书接入全端音频仲裁，切后台 / 切页面不再被音乐抢占而停止；听书面板改为全屏呈现（#108）。\n- 书源听书与插件听书接入锁屏 / 控制中心：显示书名、章节、封面与进度，支持播放暂停、上一章 / 下一章与拖动进度；插件 `audioPlay` 的 `format` 映射为 MIME 提示，修复无扩展名 m4a/AAC 卡在 0:00（#109）。\n- AVPlayer 视频按 VOD 设置 12 秒前向缓冲与 `automaticallyWaitsToMinimizeStalling`，直播保持低延迟；听书音频同步启用缓冲（#110）。\n- 更多设置新增「切集集数提示」显示 / 隐藏开关；长按倍速期间保持弹幕可见（#113）。\n\n#### 全端：插件短剧连刷下一季\n- 播完最后一集后，插件短剧同样触发「播完连刷推荐」倒计时；插件未返回 `seasons` 时用同一插件按剧名搜索并按季号挑选下一季，找不到则推荐同插件其它短剧，不再跳转到红果榜单（#102）。\n- Android 端放开 `type=shortdrama` 插件片源的连刷能力；iOS 端补齐同片源多季发现。\n\n#### Android\n- 黄果新 AI CDN 封面（`pic.gwvoos.com` 等）在旧插件未声明 `coverTransform` 时兜底走解密代理，修复短剧海报破图。\n\n---\n- **iOS**：包内版本 1.0.20 build 21（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（APK / IPA / DMG / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：419f92effab03ca1274058a5388a2f76a1b52f46\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/48489988962",
-          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.20-release/STV-1.0.20b21-unsigned.ipa",
-          "size": 60749124,
+          "version": "1.0.28",
+          "buildVersion": "29",
+          "date": "2026-12-13T15:56:56Z",
+          "localizedDescription": "### 更新内容\n\n- **iPhone Duo 折叠屏原生 SDK 升级（iOS）**：\n  - iOS 发布构建环境由 `macos-15`（Xcode 26.3 / iOS 26.2 SDK）升级至 `xcode-27`（iOS 27.1+ SDK），并在发布校验中强制检查 `DTSDKName`，解决此前 Release IPA 在 iPhone Duo 内屏展开时以兼容黑边模式运行的问题，全面解锁原生 edge-to-edge 全屏展开布局。\n- **播放器内核锁定、4K 预判与故障切换升级（iOS，#135）**：\n  - 严格锁定模式：选择「系统播放器」或「MPVKit」后不再被 `.ffmpeg` / `.dash`、倍速 `> 2.0×` 或故障切换偷偷跨核；锁定系统播放器遇不支持的 4K 画质时自动向 1080P / 720P 降级并明确提示。\n  - 自动模式 4K 预选与会话记忆：对 VP9 / DV Profile 7 / 无硬解 AV1 / DTS / TrueHD 等编码直走 MPVKit，并记住同源同画质解码失败记录，避免后续切集反复由 AVPlayer 加载失败再切 MPVKit。\n  - 修复「有声无画」首帧检测盲区：容器头有分辨率但画面未实际出帧时快速触发 `droppedVideoTrack`，并将 401/403/404 等网络错误与解码兼容性错误分流处理。\n- **音乐模块 Coda × iDuanJu 全量重构（Android）**：\n  - 同步全新四 Tab 架构（推荐 · 探索 · 典藏 · 音乐库）、悬浮液态玻璃导航与 API 34 局部 Backdrop 防环崩溃修复、3D 典藏 Cover Flow、14 宫格情绪电台、全屏流光播放页与真实系统音量条同步、迷你播放条上滑展开 / 左滑关闭及详情页视觉升级。\n- **TVBox 导入流程简化与排错提示优化（Android）**：\n  - 一键导入：支持剪贴板订阅 / 配置自动识别直导、统一来源选择弹窗与本地文件多选（一次同时选中配置 JSON 与配套 `.jar` 自动配对）。\n  - 本地 `./xxx.jar` 自动配对：配置缺少本地库时在导入后、配置页、TVBox 主页及报错提示处直接提供「去导入本地文件」入口，自动按配置引用的文件名配对并重新加载。\n  - 报错人话化：`NoClassDefFoundError` / `NoSuchMethodError` 等不兼容报错补充「这份配置的 spider 与当前 App 版本不配套，建议更换配置源」提示。\n- **稳定性修复（Android）**：\n  - 修复长按底部导航栏左右拖动并放手切至「小说」Tab 时因 Dalvik 寄存器越界触发的 `VerifyError` 闪退。\n\n---\n- **iOS**：包内版本 1.0.28 build 29（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.28-android（versionCode 128）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f1030b0052efcdf529b718223c27e4ec3080a06f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49126455886",
+          "downloadURL": "https://gh-proxy.com/https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
+          "size": 61604786,
           "minOSVersion": "16.0"
         }
       ]
@@ -39,14 +39,14 @@
   "news": [
     {
       "appID": "com.local.STV",
-      "title": "i短剧 1.0.20 · 10 Dec 2026",
-      "identifier": "i短剧-release-v1.0.20-release",
-      "caption": "i短剧 1.0.20 is available.",
-      "date": "2026-12-10T07:38:32Z",
+      "title": "i短剧 1.0.28 · 13 Dec 2026",
+      "identifier": "i短剧-release-v1.0.28-release",
+      "caption": "i短剧 1.0.28 is available.",
+      "date": "2026-12-13T15:56:56Z",
       "tintColor": "#F05060",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/news.webp",
       "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.20-release"
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.28-release"
     }
   ]
 }
