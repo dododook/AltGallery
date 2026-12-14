@@ -97,6 +97,9 @@ A native ARM64 PlayStation 2 emulator for iOS and iPadOS, forked from PCSX2.
 ### <a href="https://github.com/LinkPass888/CarCanvas"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/CarCanvas/icon.png" alt="CarCanvas icon" width="24" align="top"> CarCanvas</a>
 用自己的照片替换 CarPlay 壁纸，支持原始缓存备份与恢复。
 
+### <a href="https://github.com/xmz28/CarWithin"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/CarWithin/icon.webp" alt="CarWithin icon" width="24" align="top"> CarWithin</a>
+在 iPhone 上运行并操作 CarPlay — 可将画面投送到局域网内的浏览器、无线 CarLife 或兼容仪表，并支持触控回传。
+
 ### <a href="https://github.com/moffatman/chan"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Chance/icon.webp" alt="Chance icon" width="24" align="top"> Chance</a>
 适用于 iOS 与 Android 的匿名版浏览器——基于 Flutter 的客户端，支持多栏布局、媒体画廊、收藏串帖、过滤器与归档支持。
 
@@ -133,6 +136,9 @@ Dolphin for iOS, reborn — a GameCube and Wii emulator for iPhone and iPad.
 ### <a href="https://github.com/81199000/DouDuo"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/DouDuo/icon.png" alt="DouDuo icon" width="24" align="top"> DouDuo</a>
 开源第三方抖音客户端，原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。
 
+### <a href="https://github.com/kuroyukihime0/DSMgr"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/DSMgr/icon.webp" alt="DSMgr icon" width="24" align="top"> DSMgr</a>
+面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4 — 管理文件、相册、容器、下载、存储与虚拟机。
+
 ### <a href="https://github.com/MaftyManicEMU/DukeX"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/DukeX/icon.png" alt="DukeX icon" width="24" align="top"> DukeX</a>
 Original Xbox emulation for iOS, built from xemu with a native Swift interface.
 
@@ -144,6 +150,9 @@ iPhone / iPad 上的 AI 插件开发工作台——内嵌 Clang / LLD 与 Logos 
 
 ### <a href="https://github.com/EhPanda-Team/EhPanda"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/EhPanda/icon.png" alt="EhPanda icon" width="24" align="top"> EhPanda</a>
 An unofficial E-Hentai App for iOS built with SwiftUI & TCA.
+
+### <a href="https://github.com/yabdelsa2862-lab/EmuPC"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/EmuPC/icon.webp" alt="EmuPC icon" width="24" align="top"> EmuPC</a>
+Play the Windows games you own — DirectX 9–12 through Metal; JIT required.
 
 ### <a href="https://github.com/Kianuni/Erosion-CN"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Erosion-CN/icon.png" alt="Erosion-CN icon" width="24" align="top"> Erosion-CN</a>
 iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱，基于 worse_query，内置写入安全加固与原厂状态恢复。
@@ -217,6 +226,9 @@ iOS 27 MobileGestalt 编辑器，支持地区代码、设备预设与备份。
 ### <a href="https://github.com/intraducine/iridium"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Iridium/icon.png" alt="Iridium icon" width="24" align="top"> Iridium</a>
 实验性 iPhone / iPad Windows 游戏运行时，支持触控、键鼠与手柄，需要 JIT 和自备游戏文件。
 
+### <a href="https://github.com/copymuse/iReloc"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/iReloc/icon.webp" alt="iReloc icon" width="24" align="top"> iReloc</a>
+面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具 — 无需实体外设或电脑，在设备本机完成 GPS 定位模拟。
+
 ### <a href="https://github.com/ish-app/ish"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/iSH/icon.png" alt="iSH icon" width="24" align="top"> iSH</a>
 在 iPhone / iPad 上本地运行 Linux shell 的开源 usermode x86 模拟器。
 
@@ -282,6 +294,9 @@ All-in-one retro game emulator for iOS, with a clean interface and broad platfor
 
 ### <a href="https://github.com/youshen2/MeloX"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/MeloX/icon.png" alt="MeloX icon" width="24" align="top"> MeloX</a>
 原生 SwiftUI 第三方网易云音乐客户端，参考 Apple Music 界面。
+
+### <a href="https://github.com/abooodix0/SysMetricMeasurement"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/MetricMeasurement/icon.webp" alt="MetricMeasurement icon" width="24" align="top"> MetricMeasurement</a>
+CocoaTop-inspired iOS process monitor — live CPU and RAM readings with process snapshots from performance traces.
 
 ### <a href="https://github.com/ResistanceTo/MiniWatts"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/MiniWatts/icon.png" alt="MiniWatts icon" width="24" align="top"> MiniWatts</a>
 基于私有 API 的 iPhone 电池与充电监测，显示充电器功率、电芯功率、发热与各温度传感器。
@@ -492,6 +507,9 @@ AGPL-3.0 开源隐私向视频客户端，通过 Invidious / Piped 观看 YouTub
 
 ### <a href="https://github.com/mrdrvt99/YouProEXTRA"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/YouProEXTRA/icon.png" alt="YouProEXTRA icon" width="24" align="top"> YouProEXTRA</a>
 YouTube mod for iOS packed with customizable tweaks — no ads, background playback, downloads, and more.
+
+### <a href="https://github.com/mcxen/ZFeed"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/ZFeed/icon.webp" alt="ZFeed icon" width="24" align="top"> ZFeed</a>
+轻量、纯净的多源 RSS 阅读器 — 支持本地 RSS、Feedly 与 Inoreader。
 
 ### <a href="https://github.com/huamurui/zhihu-minus-minus"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/ZhihuMinusMinus/icon.png" alt="ZhihuMinusMinus icon" width="24" align="top"> ZhihuMinusMinus</a>
 轻量、纯净的第三方知乎客户端，基于 React Native (Expo) 构建，无广告，支持多账号切换、游客模式与深色模式。
