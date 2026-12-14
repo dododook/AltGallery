@@ -1,0 +1,51 @@
+{
+  "name": "DSMgr",
+  "subtitle": "DSMgr AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for DSMgr",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
+  "website": "https://github.com/kuroyukihime0/DSMgr",
+  "tintColor": "#1264D1",
+  "apps": [
+    {
+      "name": "DSMgr",
+      "bundleIdentifier": "com.iky.dsmgr",
+      "developerName": "kuroyukihime0",
+      "subtitle": "面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4",
+      "localizedDescription": "DSMgr 是一款基于 Kotlin Multiplatform 与 Compose Multiplatform 构建的 Synology NAS 管理客户端，支持 Android、iOS、macOS、Windows 和 Linux，并针对 DSM 7.3 / 7.4 适配。它集中管理文件、Synology Photos、Docker 容器、下载任务、存储、套件与虚拟机，并内置 AI 运维助手。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/01_auth_light.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/02_dashboard_light.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/05_files.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/07_docker.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/09_opshub.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/14_storage.webp"
+      ],
+      "tintColor": "#1264D1",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.4",
+          "date": "2026-12-14T08:48:45Z",
+          "localizedDescription": "### 安装包瘦身与构建优化\n- **Android 正式版启用 R8 Full Mode 裁剪与资源压缩**：开启 `isMinifyEnabled = true`、`isShrinkResources = true` 并接入 `proguard-android-optimize.txt` 与精简应用侧规则 `composeApp/proguard-rules.pro`（复用各依赖库 Consumer Rules、保留可还原行号堆栈），Android Release APK 体积大幅缩减至约 **2.6 MB**，同时提升运行时性能。\n- **iOS 正式版启用符号剥离与死代码裁剪**：在 `iosApp/project.yml` Release 配置中显式开启 `DEAD_CODE_STRIPPING`、`DEPLOYMENT_POSTPROCESSING` 与 `STRIP_INSTALLED_PRODUCT`，进一步精简未签名 IPA 二进制体积。",
+          "downloadURL": "https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.4/DSMgr-1.7.4.ipa",
+          "size": 16075006,
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.iky.dsmgr",
+      "title": "DSMgr 1.7.4 · 14 Dec 2026",
+      "identifier": "DSMgr-release-v1.7.4",
+      "caption": "DSMgr 1.7.4 is available.",
+      "date": "2026-12-14T08:48:45Z",
+      "tintColor": "#1264D1",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/kuroyukihime0/DSMgr/releases/tag/v1.7.4"
+    }
+  ]
+}

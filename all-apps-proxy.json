@@ -594,6 +594,30 @@
       ]
     },
     {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "subtitle": "在 iPhone 上运行并操作 CarPlay",
+      "localizedDescription": "CarWithin 可在 iPhone 本机运行和操作 CarPlay，也可将画面投送到局域网内的车机、平板、电脑或其他手机。浏览器接收端支持触控回传。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CarWithin/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CarWithin/images/main.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CarWithin/images/settings.webp"
+      ],
+      "tintColor": "#03E4BD",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.3",
+          "date": "2026-12-14T02:38:20Z",
+          "localizedDescription": "# CarWithin iOS 1.1.3\n\n- 新增 7 个仪表实验档，覆盖春风 450MT、450NK、675NK、800NK Advanced，五羊本田 NWF150 智能扶手版、高金 STORR500 铁甲蛹和无极 DS625X（2026 款）。\n- 改善九号首帧等待和解码中断后的画面恢复，优化极核仪表发现和内存管理，减少浏览器投屏时的视频复制。\n- 调整钱江赛 600RS、升仕 368G、春风 500SR 和豪爵 UFR150 VVL 的保活或拉帧应答。修正贝纳利 552X（2025 款）画幅。\n- iOS 16 本机 CarPlay 启动超时会提示卡在哪一步。视频通道连通后若只收到配置，会继续请求关键帧。\n\n### 仪表连接与画幅\n\n- 春风四款新档适用于提供 Wi-Fi 热点的 MotoPlay 仪表。停车后打开仪表互联页，让 iPhone 加入仪表 Wi-Fi，退出原厂 App 投屏，再启动 CarPlay。800NK Advanced 默认预留顶部显示区。触控和车把按键仍待验证。\n- NWF150 智能扶手版使用 600×726 竖屏，高金 STORR500 使用 480×624 竖屏。2026 款 DS625X 增加仪表对时应答。新档均需按年款、仪表和固件实车复测。\n- 2025 款贝纳利 552X 的 CarPlay 画布、采集应答和编码尺寸统一为 800×368。其他年款沿用原设置。\n- 钱江赛 600RS 改进保活与断线诊断。升仕 368G、春风 500SR 增加双通道保活，豪爵 UFR150 VVL 逐次回应拉帧请求。\n\n### 投屏恢复与诊断\n\n- 九号解码器中断后，短暂保留一张可用关键帧，帮助静止地图恢复更新。极核可通过 Bonjour 发现仪表，保存确认过的地址，并在系统发出内存警告时释放可重建的画布缓存。\n- iOS 16 区分控制连接、验证、视频流请求和首帧等待。若系统尚未请求视频流，补发关键帧无法解决该阶段的黑屏，仍需原机排查。\n\n### 安装\n\n构建 27，最低支持 iOS / iPadOS 16.0。下载 `CarWithin-1.1.3-unsigned.ipa` 后自行签名安装。覆盖升级请沿用原 Bundle ID 和兼容的签名配置，以保留预设和车辆记录。\n\n## English\n\n- Added seven experimental dashboard presets for the CFMOTO 450MT, 450NK, 675NK and 800NK Advanced, Wuyang Honda NWF150 smart armrest edition, GK STORR500 and 2026 Voge DS625X.\n- Improved Ninebot video startup and decoder recovery, ZEEHO discovery and memory handling, and reduced video buffer copies during browser streaming.\n- Updated keepalives or frame replies for the QJMotor 600RS, Zontes 368G, CFMOTO 500SR and Haojue UFR150 VVL. Corrected the 2025 Benelli 552X display area.\n- Local CarPlay on iOS 16 now identifies the startup stage that timed out and retries keyframe requests when only video configuration arrives.\n\n### Dashboard setup and recovery\n\n- The four new CFMOTO presets require a MotoPlay dashboard that provides a Wi-Fi hotspot. Open the dashboard connection page while parked, join its Wi-Fi, stop casting in the official app and start CarPlay. The 800NK Advanced reserves space at the top. Touch and handlebar controls still need testing.\n- The portrait canvases are 600×726 for the NWF150 and 480×624 for the STORR500. The 2026 DS625X responds to clock synchronization requests. Compatibility varies by model year and firmware.\n- The 2025 Benelli 552X now uses 800×368 for the source, capture reply and encoder. Other years retain their previous settings.\n- Ninebot retains a recovery keyframe during decoder interruptions. ZEEHO supports Bonjour discovery and saves confirmed addresses. The app releases rebuildable rendering caches on memory warnings.\n- On iOS 16, cases where the system never requests a video stream still require investigation on the affected device.\n\nBuild 27 requires iOS or iPadOS 16.0 or later. Sign the unsigned IPA before installing. Reuse the previous bundle ID and compatible signing credentials for an in-place update.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.1.3/CarWithin-1.1.3-unsigned.ipa",
+          "size": 6616498,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Chance",
       "bundleIdentifier": "com.moffatman.chan",
       "developerName": "Callum Moffat",
@@ -875,6 +899,34 @@
       ]
     },
     {
+      "name": "DSMgr",
+      "bundleIdentifier": "com.iky.dsmgr",
+      "developerName": "kuroyukihime0",
+      "subtitle": "面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4",
+      "localizedDescription": "DSMgr 是一款基于 Kotlin Multiplatform 与 Compose Multiplatform 构建的 Synology NAS 管理客户端，支持 Android、iOS、macOS、Windows 和 Linux，并针对 DSM 7.3 / 7.4 适配。它集中管理文件、Synology Photos、Docker 容器、下载任务、存储、套件与虚拟机，并内置 AI 运维助手。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/01_auth_light.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/02_dashboard_light.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/05_files.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/07_docker.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/09_opshub.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/14_storage.webp"
+      ],
+      "tintColor": "#1264D1",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.4",
+          "date": "2026-12-14T08:48:45Z",
+          "localizedDescription": "### 安装包瘦身与构建优化\n- **Android 正式版启用 R8 Full Mode 裁剪与资源压缩**：开启 `isMinifyEnabled = true`、`isShrinkResources = true` 并接入 `proguard-android-optimize.txt` 与精简应用侧规则 `composeApp/proguard-rules.pro`（复用各依赖库 Consumer Rules、保留可还原行号堆栈），Android Release APK 体积大幅缩减至约 **2.6 MB**，同时提升运行时性能。\n- **iOS 正式版启用符号剥离与死代码裁剪**：在 `iosApp/project.yml` Release 配置中显式开启 `DEAD_CODE_STRIPPING`、`DEPLOYMENT_POSTPROCESSING` 与 `STRIP_INSTALLED_PRODUCT`，进一步精简未签名 IPA 二进制体积。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kuroyukihime0/DSMgr/releases/download/v1.7.4/DSMgr-1.7.4.ipa",
+          "size": 16075006,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "DukeX",
       "bundleIdentifier": "com.mafty.dukex",
       "developerName": "Manic EMU Development Team",
@@ -970,6 +1022,30 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/EhPanda-Team/EhPanda/releases/download/v2.8.1/EhPanda.ipa",
           "size": 7352364,
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "EmuPC",
+      "bundleIdentifier": "io.github.emupc.EmuPC",
+      "developerName": "EmuPC",
+      "subtitle": "Play the Windows games you own",
+      "localizedDescription": "Run Windows games from Steam, GOG, Epic, EA, itch.io, or Amazon Games on iPhone and iPad through FEX-Emu, Wine, and Metal. Play with a controller, touch controls, or keyboard and mouse; JIT is required.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/EmuPC/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/EmuPC/images/home-phone-r.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/EmuPC/images/game-card-phone-r.webp"
+      ],
+      "tintColor": "#AF52DE",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.0.18",
+          "date": "2026-12-14T00:36:18Z",
+          "localizedDescription": "## EmuPC 2.0.18\n\nEmuPC has a new look, and it brings together every fix from the 2.0.10 to 2.0.17 betas plus a new round of game fixes.\n\n### A fresh new look\n- **New home screen.** Your last game fills the top with its art, with a big **Play** button to pick up where you left off and a **Played recently** row below.\n- **Controller home.** Big game covers sit in a sliding row, and the name and details change as you move. A Store banner shows your friends' most-played game and a pick for you.\n- **Simpler game page.** It shows the art, the cover, Play and the key facts, sized to fit its content. **Advanced settings** opens the full details. Options and Mods open right inside the controller home's details panel.\n- **Downloads** show a clear status with a big percentage. Unfinished Steam downloads survive a relaunch or reinstall and come back paused.\n- **Settings** follow the iOS style with coloured icons. Console-style menus no longer cover the whole screen.\n- **New app icon.**\n\n### Game fixes\n- **Java games** (Project Zomboid, Slay the Spire) no longer freeze at startup. Two parts of the x86 emulator could wait on each other forever (#28, #32). Slay the Spire also gets the OpenGL layer it needs.\n- **Ubisoft Connect games** start. Ubisoft's launcher used to quit right away with \"Error at hooking\", and now it runs, signs in and starts the game. Far Cry 3 and Far Cry 4 have been played this way, and **Rayman Legends** gets recommended settings (#36). Thanks to rbarton124 for the Ubisoft Connect work.\n- **The Sims 3** gets past \"Service initialization failed\" and has recommended settings (#21).\n- **Dave the Diver** no longer freezes at startup (#25, #26).\n- **Balatro and other LÖVE games** no longer crash on start (#17).\n- **Slay the Spire 2, Stardew Valley and other .NET games** no longer freeze a few seconds into startup (#16).\n- **The Binding of Isaac and other 32-bit games** that reserve a big block of memory keep it inside their own memory, instead of crashing at startup (#15).\n- **Unity 6 games** (R.E.P.O.) draw at the screen's real size instead of one stretched pixel.\n- **RimWorld on an older branch** (such as 1.6) starts that branch's own program. When Steam updates a game or switches its branch, EmuPC now deletes the files the new version dropped, as Steam on Windows does (#33).\n- **Direct3D 9 games** no longer sit on a black window when the Wine Direct3D option is set without desktop OpenGL (#34).\n\n### Smoother and faster\n- **OpenGL games aren't halved by the 60 FPS limit** any more. A frame that ran slightly long used to cost a whole extra frame (#15).\n- **OpenGL games that grow their picture** after starting no longer lose its right side (#15).\n- **60 Hz iPads** are no longer stuck at 30 FPS (#22).\n- **AVX support** for 64-bit games that use it across threads.\n- The FPS readout now counts frames from games running through GL4ES.\n\n### JIT and setup\n- **JIT without LocalDevVPN.** LocalDevVPN has left the App Store. Enable JIT now works through any VPN that reaches this device: sing-box MT (Loopback profile), Clash Mi, WireGuard, Shadowrocket, Loon, Surge and others (#27). See the [guide](https://yabdelsa2862-lab.github.io/EmuPC/guide.html#vpn).\n- **\"Graphics card the game sees\"** now reaches 32-bit games, DirectDraw and Wine's Direct3D (#21).\n- **DirectX setup** in Steam games is skipped instead of failing every install, because EmuPC already has what it installs (#20).\n- Crash logs for 32-bit games now say where the crash happened, which helps fix games we can't test.\n\nThanks to everyone who tested the betas and sent logs, and to @sKiLdUsT for the memory and OpenGL fixes in 2.0.15 and 2.0.16.\n\nInstall it over your current EmuPC to keep your games and settings.\n\nSHA-256: `7569f17c1b6b57bf3f5933e74ba4abbdefac098938cb7b0b97c416df13bbba6c`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.0.18/EmuPC-2.0.18.ipa",
+          "size": 182873184,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -1490,6 +1566,29 @@
           "localizedDescription": "Hey everyone,\r\nSorry for not working on or updating this app in a while, but this release fixes the -80045 sign in issue and other bugs!",
           "downloadURL": "https://gh-proxy.com/https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
           "size": 4562979,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "developerName": "copymuse",
+      "subtitle": "面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具",
+      "localizedDescription": "iReloc 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用，通过系统 CoreAccessories 创建虚拟外设并以标准 GPS 配件身份注入实时坐标。无需实体外设、电脑、VPN 或 Wi-Fi，可在蜂窝网络下独立运行。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iReloc/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iReloc/images/home.webp"
+      ],
+      "tintColor": "#007AFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-10T12:20:10Z",
+          "localizedDescription": "- **Anti-Reselling & Disclaimer**: Added clear anti-reselling notices and legal disclaimers.\r\n- **Fixed Plaintext MFi-v3 Credential Exposure in IPA**: Removed plaintext `MFi/` files from the `.ipa` bundle and switched to encrypted embedded credential protection.\r\n- **Comprehensive AI-Assisted UI & UX Polish**: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\r\n- **Anti-Snapback & Background Keep-Alive Enhancements**: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, `CLBackgroundActivitySession` authorization guards, and expanded `gs-loc` anti-snapback rules.\r\n- **Copy & Localization Refinements**: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "size": 6845016,
           "minOSVersion": "16.0"
         }
       ]
@@ -2037,6 +2136,29 @@
           "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.1`\n- Commit: `0b5ee73a9d0adfc4e35620059c90db033efa0460`\n- Build: `199`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n- `MeloX-iOS-no-watch-unsigned.ipa`：仅供 iPhone 和 iPad 使用的未签名安装包\n\n### 安装说明\n\n请选择所需的 IPA，签名后安装。\n\n### 版本信息\n\n- 版本：`v1.6.1`\n- Commit：`0b5ee73a9d0adfc4e35620059c90db033efa0460`\n- 构建编号：`199`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了播放页悬浮窗歌词按钮的显示开关，隐藏后可将投送按钮从音量条右侧移到该位置\n- 增加了悬浮窗歌词背景不透明度设置，可将歌词背景调至透明，画中画窗口的实际底色取决于系统\n- 增加了歌曲和专辑的 🅴 标志，方便在搜索、曲目列表和播放页区分露骨内容版本\n- 修复了网易云音乐登录二维码失效的问题\n- 修复了歌曲播放结束或切歌后，听歌时长未正确上报到网易云音乐的问题\n- 修复了自上传且未匹配网易云曲库的网盘歌曲无法显示内嵌歌词的问题\n- 修复了大歌单随机播放容易重复开场的问题。网易云歌曲按云端顺序播放，起点会避开最近听过的歌曲，收藏歌曲页也可直接随机播放\n- 优化了 MelismaKit 歌词的排版和滚动效果，长按歌词可直接分享选中的句子（感谢 @kmgcc）\n- iOS 默认开启 MelismaKit 歌词渲染，保留已保存的开关设置\n\n## English\n\n- Added an option to hide the Floating Lyrics button in the player and move AirPlay from the volume slider to its place\n- Added a background opacity slider for floating lyrics. The lyrics background can be fully transparent, while the system controls the Picture in Picture window backdrop\n- Added an 🅴 badge to distinguish explicit songs and albums in search results, track lists and the player\n- Fixed invalid QR codes when signing in to NetEase Cloud Music\n- Fixed listening time reporting to NetEase Cloud Music when a track finishes or is skipped\n- Fixed missing embedded lyrics for Cloud Drive uploads without a matching NetEase catalog track\n- Fixed repetitive openings when shuffling large playlists. NetEase tracks follow the cloud order, starting past recently played songs. Shuffle is also available in Liked Songs\n- Improved MelismaKit lyrics layout and scrolling. Touch and hold a line to share it (thanks to @kmgcc)\n- MelismaKit is now enabled by default on iOS. Your saved preference is preserved",
           "downloadURL": "https://gh-proxy.com/https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-unsigned.ipa",
           "size": 34588870,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "MetricMeasurement",
+      "bundleIdentifier": "com.research.metricmeasurement-poc",
+      "developerName": "abooodix0",
+      "subtitle": "CocoaTop-inspired iOS process monitor",
+      "localizedDescription": "A CocoaTop-inspired process monitor for iPhone, showing live device-wide CPU and RAM usage alongside process snapshots from performance traces. Inspect memory, CPU time, thread states, and I/O counters, and share the latest trace; requires iOS 26.0 or later.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/MetricMeasurement/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/MetricMeasurement/images/main.webp"
+      ],
+      "tintColor": "#90F0D0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-06T01:48:29Z",
+          "localizedDescription": "## Changes\n\n- Show live device-wide used RAM and CPU usage in the process list.\n- Add an app icon and refine the process monitor interface.\n\nThe IPA targets iOS 26.0 or later and requires signing before installation.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/abooodix0/SysMetricMeasurement/releases/download/v0.1.0/MetricMeasurement-v0.1.0.ipa",
+          "size": 1333733,
           "minOSVersion": "26.0"
         }
       ]
@@ -3657,6 +3779,31 @@
       ]
     },
     {
+      "name": "ZFeed",
+      "bundleIdentifier": "com.mcxen.ZFeed",
+      "developerName": "mcxen",
+      "subtitle": "轻量、纯净的多源 RSS 阅读器",
+      "localizedDescription": "支持本地 RSS、Feedly 与 Inoreader 的多源 RSS 阅读器：原生富文本排版、离线公式、无图模式、e-ink 阅读、宽屏双栏，支持 OPML 导入导出与 PDF / Markdown 导出。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ZFeed/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ZFeed/images/01-recommend.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ZFeed/images/02-subscriptions.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ZFeed/images/03-datasources.webp"
+      ],
+      "tintColor": "#F97316",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.0.4",
+          "date": "2026-12-02T13:37:32Z",
+          "localizedDescription": "知新 (ZFeed) · Android：大多数设备请下载 arm64-v8a 主包；其余 compat APK 仅供对应架构。iOS 为未签名 IPA，SideStore / AltStore 订阅源：https://github.com/mcxen/ZFeed/releases/latest/download/altstore-source.json 。校验见 SHA256SUMS.txt。\n\n<!-- Release notes generated using configuration in .github/release.yml at 0ef57326d263d5bfa67963fd9e77e9c6379b57c7 -->\n\n\n\n**Full Changelog**: https://github.com/mcxen/ZFeed/compare/v0.0.3...v0.0.4",
+          "downloadURL": "https://gh-proxy.com/https://github.com/mcxen/ZFeed/releases/download/v0.0.4/zfeed-v0.0.4-unsigned.ipa",
+          "size": 16381006,
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
       "name": "ZhihuMinusMinus",
       "bundleIdentifier": "com.huamu013.ZhihuMinusMinus",
       "developerName": "huamurui",
@@ -3717,6 +3864,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/news.webp",
       "notify": true,
       "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.30-release"
+    },
+    {
+      "appID": "com.iky.dsmgr",
+      "title": "DSMgr 1.7.4 · 14 Dec 2026",
+      "identifier": "DSMgr-release-v1.7.4",
+      "caption": "DSMgr 1.7.4 is available.",
+      "date": "2026-12-14T08:48:45Z",
+      "tintColor": "#1264D1",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DSMgr/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/kuroyukihime0/DSMgr/releases/tag/v1.7.4"
     },
     {
       "appID": "com.linkpass888.airbeep",
@@ -3796,6 +3954,17 @@
       "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.4"
     },
     {
+      "appID": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "title": "CarWithin 1.1.3 · 14 Dec 2026",
+      "identifier": "CarWithin-release-v1.1.3",
+      "caption": "CarWithin 1.1.3 is available.",
+      "date": "2026-12-14T02:38:20Z",
+      "tintColor": "#03E4BD",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CarWithin/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/xmz28/CarWithin/releases/tag/v1.1.3"
+    },
+    {
       "appID": "com.carcanvas.wq",
       "title": "CarCanvas 3.0.2 · 14 Dec 2026",
       "identifier": "CarCanvas-release-v3.0.2",
@@ -3849,6 +4018,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Sub-Store/images/news.png",
       "notify": true,
       "url": "https://github.com/dododook/my-ipas/releases/tag/Sub-Store-1.0"
+    },
+    {
+      "appID": "io.github.emupc.EmuPC",
+      "title": "EmuPC 2.0.18 · 14 Dec 2026",
+      "identifier": "EmuPC-release-v2.0.18",
+      "caption": "EmuPC 2.0.18 is available.",
+      "date": "2026-12-14T00:36:18Z",
+      "tintColor": "#AF52DE",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/EmuPC/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/yabdelsa2862-lab/EmuPC/releases/tag/v2.0.18"
     },
     {
       "appID": "com.google.ios.youtube",
@@ -4181,6 +4361,17 @@
       "url": "https://github.com/81199000/GuoDuo/releases/tag/v1.3.0"
     },
     {
+      "appID": "com.ireloc.ios",
+      "title": "iReloc 1.1.0 · 10 Dec 2026",
+      "identifier": "iReloc-release-1.1.0",
+      "caption": "iReloc 1.1.0 is available.",
+      "date": "2026-12-10T12:20:10Z",
+      "tintColor": "#007AFF",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iReloc/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/copymuse/iReloc/releases/tag/1.1.0"
+    },
+    {
       "appID": "mumu.pduola.WQManager",
       "title": "WQManager 0.7.1 · 10 Dec 2026",
       "identifier": "WQManager-release-v0.7.1",
@@ -4379,6 +4570,17 @@
       "url": "https://github.com/ResistanceTo/MiniWatts/releases/tag/v1.7.1"
     },
     {
+      "appID": "com.research.metricmeasurement-poc",
+      "title": "MetricMeasurement 0.1.0 · 06 Dec 2026",
+      "identifier": "MetricMeasurement-release-v0.1.0",
+      "caption": "MetricMeasurement 0.1.0 is available.",
+      "date": "2026-12-06T01:48:29Z",
+      "tintColor": "#90F0D0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/MetricMeasurement/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/abooodix0/SysMetricMeasurement/releases/tag/v0.1.0"
+    },
+    {
       "appID": "com.zarz.mornye",
       "title": "Mornye 5.5.1 · 05 Dec 2026",
       "identifier": "Mornye-release-v5.5.1",
@@ -4454,6 +4656,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AniCh/images/news.png",
       "notify": true,
       "url": "https://github.com/Sle2p/AniCh/releases/tag/1.5.29"
+    },
+    {
+      "appID": "com.mcxen.ZFeed",
+      "title": "ZFeed 0.0.4 · 02 Dec 2026",
+      "identifier": "ZFeed-release-v0.0.4",
+      "caption": "ZFeed 0.0.4 is available.",
+      "date": "2026-12-02T13:37:32Z",
+      "tintColor": "#F97316",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ZFeed/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/mcxen/ZFeed/releases/tag/v0.0.4"
     },
     {
       "appID": "com.wm0104.RepoPocket",
