@@ -154,6 +154,9 @@ iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱，基于 worse_query�
 ### <a href="https://github.com/Leviidev/Fathom"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Fathom/icon.png" alt="Fathom icon" width="24" align="top"> Fathom</a>
 iOS 上的 x86-64 PC 模拟器，用 FEXCore 把 Linux 可执行文件即时翻译到 ARM64，需要 JIT。
 
+### <a href="https://github.com/huami1314/Facet"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Facet/icon.png" alt="Facet icon" width="24" align="top"> Facet</a>
+适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。
+
 ### <a href="https://github.com/claration/Feather"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Feather/icon.png" alt="Feather icon" width="24" align="top"> Feather</a>
 面向开发者证书的免费开源侧载工具，支持 AltStore 源、签名安装与 Ellekit 注入。
 

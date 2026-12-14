@@ -1,0 +1,38 @@
+# altgen config for the Facet AltStore source.
+# IPA from GitHub Releases: Facet_X.Y.Z.ipa.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "huami1314/Facet"
+
+[source]
+name = "Facet"
+subtitle = "Facet AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for Facet"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Facet/icon.png"
+website = "https://github.com/huami1314/Facet"
+tint_color = "#2DD4A8"
+
+[app]
+name = "Facet"
+bundle_identifier = "com.huami.facet"
+developer_name = "huami1314"
+subtitle = "钱包卡面与系统自定义"
+description = "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Facet/icon.png"
+screenshots = []
+tint_color = "#2DD4A8"
+min_os_version = "16.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Releases ship Facet_X.Y.Z.ipa.
+asset_pattern = "^Facet_.*\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Facet/images/news.png"
+
+[output]
+path = "apps.json"
