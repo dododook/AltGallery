@@ -187,6 +187,9 @@ iOS 27 MobileGestalt 编辑器，支持地区代码、设备预设与备份。
 ### <a href="https://github.com/zxsos/HGhubX"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/HGhubX/icon.webp" alt="HGhubX icon" width="24" align="top"> HGhubX</a>
 按需接入第三方插件与站点订阅的纯壳视频客户端——基于 Tauri 2，支持局域网推源与跨端扫码同步。
 
+### <a href="https://github.com/dododook/my-ipas/releases/tag/HotBox-1.4.23"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/HotBox/icon.png" alt="HotBox icon" width="24" align="top"> HotBox</a>
+原生 SwiftUI 应用。
+
 ### <a href="https://github.com/Leviidev/Husk"><img src="https://raw.githubusercontent.com/dododook/AltGallery/master/apps/Husk/icon.png" alt="Husk icon" width="24" align="top"> Husk</a>
 在 iOS 上运行 Android 应用：导入 APK 即可全屏打开，需要 JIT 与调试器。
 

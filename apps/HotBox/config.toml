@@ -1,0 +1,40 @@
+# altgen config for the HotBox AltStore source.
+# IPA is hosted on dododook/my-ipas.
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "dododook/my-ipas"
+
+[source]
+name = "HotBox"
+subtitle = "HotBox AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for HotBox"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HotBox/icon.png"
+website = "https://github.com/dododook/my-ipas/releases/tag/HotBox-1.4.23"
+tint_color = "#6B4CDE"
+
+[app]
+name = "HotBox"
+bundle_identifier = "com.xiaobai.hotbox"
+developer_name = "xiaobai"
+subtitle = "原生 SwiftUI 应用"
+description = "HotBox，原生 SwiftUI 应用。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HotBox/icon.png"
+screenshots = []
+tint_color = "#F04020"
+min_os_version = "17.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Only the HotBox IPA in dododook/my-ipas; other apps in that repo are ignored.
+asset_pattern = "HotBox_.*\\.ipa$"
+version_pattern = "HotBox_([0-9.]+)\\.ipa$"
+version_source = "filename"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HotBox/images/news.png"
+
+[output]
+path = "apps.json"
