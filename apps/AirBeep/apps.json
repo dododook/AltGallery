@@ -16,11 +16,11 @@
       "tintColor": "#2080F0",
       "versions": [
         {
-          "version": "3.0.5",
-          "date": "2026-12-12T16:10:52Z",
-          "localizedDescription": "## [3.0.5] - 2026-12-13\n\n### English / Improved\n- **iCloud Drive hint.** If detection fails because the carrier bookmark\n  cannot be built, the home screen now suggests opening the Files app and\n  creating any folder or file in iCloud Drive, then trying again. A standing\n  note also reminds you to make sure iCloud Drive is turned on for the\n  system Files app.\n\n---\n\n### 中文 / 优化\n- **iCloud 云盘提示。** 因 carrier bookmark 无法建立导致检测失败时，首页\n  会提示打开「文件」App，在 iCloud 云盘里随便新建一个文件夹或文件后\n  再试；下方注释常驻提醒：请确保系统「文件」App 的 iCloud 云盘处于\n  开启状态。\n\n---\n\n**Requirements / 系统要求**：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / later versions untested, not blocked）。",
-          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
-          "size": 260357,
+          "version": "3.0.7",
+          "date": "2026-12-14T07:24:35Z",
+          "localizedDescription": "## [3.0.7] - 2026-12-14\r\n\r\n### English / Added\r\n- **Signature warning.** If the signed application-identifier does not match\r\n  the app's bundle id, a one-time alert says the two disagree and the app may\r\n  not work.\r\n\r\n### English / Fixed\r\n- **Works without iCloud Drive.** When the iCloud Drive carrier bookmark could\r\n  not be built, every operation failed. It now falls back to the app's own\r\n  container as the carrier, so iCloud Drive is no longer required.\r\n\r\n### English / Removed\r\n- The iCloud Drive hints on the home screen and in the notes below the\r\n  switches, which are no longer needed.\r\n\r\n---\r\n\r\n### 中文 / 新增\r\n- **签名提醒。** 当签名的证书 application-identifier 与软件 bundle identifier\r\n  不一致时，启动后会弹窗提示可能无法使用。\r\n\r\n### 中文 / 修复\r\n- **不依赖 iCloud 云盘。** 原先 iCloud 云盘的 carrier 书签建不出来时，\r\n  所有操作都会失败；现在改为回退到 App 自己的容器作为 carrier，\r\n  不再需要开启 iCloud 云盘。\r\n\r\n### 中文 / 移除\r\n- 首页和开关下方关于 iCloud 云盘的提示，已经不再需要。\r\n\r\n---\r\n\r\n**Requirements / 系统要求**：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / later versions untested, not blocked）。",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
+          "size": 256987,
           "minOSVersion": "26.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.linkpass888.airbeep",
-      "title": "AirBeep 3.0.5 · 12 Dec 2026",
-      "identifier": "AirBeep-release-v3.0.5",
-      "caption": "AirBeep 3.0.5 is available.",
-      "date": "2026-12-12T16:10:52Z",
+      "title": "AirBeep 3.0.7 · 14 Dec 2026",
+      "identifier": "AirBeep-release-v3.0.7",
+      "caption": "AirBeep 3.0.7 is available.",
+      "date": "2026-12-14T07:24:35Z",
       "tintColor": "#2080F0",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AirBeep/images/news.png",
       "notify": true,
-      "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.5"
+      "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.7"
     }
   ]
 }

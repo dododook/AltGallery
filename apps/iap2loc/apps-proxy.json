@@ -16,11 +16,11 @@
       "tintColor": "#33D1F5",
       "versions": [
         {
-          "version": "0.2.3",
-          "date": "2026-12-04T07:24:54Z",
-          "localizedDescription": "## v0.2.3\r\n**现已支持 iOS 独立应用，无需其他设备即可使用**\r\n\r\nbundled版内置密钥，其他版本需要自行提取 `identity.pk8` + `certificate.p7b` 放入 `./identity` 文件夹\r\n\r\nThe bundled version has built-in MFi keys, while other versions require users to manually extract `identity.pk8` and `certificate.p7b` and place them in the `./identity` folder",
-          "downloadURL": "https://gh-proxy.com/https://github.com/D1ngtalk/iap2loc/releases/download/v0.2.3/iap2loc-ios.ipa",
-          "size": 4107638,
+          "version": "0.2.4",
+          "date": "2026-12-14T02:25:59Z",
+          "localizedDescription": "## v0.2.4\r\n**iOS 版现已支持一键刷新定位缓存、画中画操作引导及灵动岛交互**\r\n\r\n### iOS\r\n- 新增定位缓存刷新功能，配合快捷指令和画中画引导完成定位刷新\r\n- 新增灵动岛及实时活动交互，支持查看定位信息、调整移动速度、暂停及恢复移动\r\n- 新增英文支持，支持跟随系统语言或手动切换\r\n- 优化定位生效判定，提高高速移动时的稳定性\r\n- 优化界面动画及滚动流畅度\r\n- 修复坐标系切换导致的定位偏移及其他已知问题\r\n\r\n### iOS\r\n- Added guided location cache refresh with Shortcuts and Picture in Picture\r\n- Added interactive Dynamic Island and Live Activities with location details, speed controls, and pause/resume support\r\n- Added English localization with automatic system language detection and manual language selection\r\n- Improved location verification stability during high-speed movement\r\n- Improved animation and scrolling performance\r\n- Fixed location offsets caused by coordinate system switching and other known issues\r\n\r\n---\r\n\r\nbundled 版内置密钥，其他版本需要自行提取 `identity.pk8` + `certificate.p7b` 放入 `./identity` 文件夹，iOS 版可在应用内导入。\r\n\r\nThe bundled version has built-in MFi keys, while other versions require users to manually extract `identity.pk8` and `certificate.p7b` and place them in the `./identity` folder. On iOS, these files can be imported directly within the app.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/D1ngtalk/iap2loc/releases/download/v0.2.4/iap2loc-ios.ipa",
+          "size": 4454969,
           "minOSVersion": "16.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "io.github.d1ngtalk.iap2loc",
-      "title": "iap2loc 0.2.3 · 04 Dec 2026",
-      "identifier": "iap2loc-release-v0.2.3",
-      "caption": "iap2loc 0.2.3 is available.",
-      "date": "2026-12-04T07:24:54Z",
+      "title": "iap2loc 0.2.4 · 14 Dec 2026",
+      "identifier": "iap2loc-release-v0.2.4",
+      "caption": "iap2loc 0.2.4 is available.",
+      "date": "2026-12-14T02:25:59Z",
       "tintColor": "#33D1F5",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iap2loc/images/news.png",
       "notify": true,
-      "url": "https://github.com/D1ngtalk/iap2loc/releases/tag/v0.2.3"
+      "url": "https://github.com/D1ngtalk/iap2loc/releases/tag/v0.2.4"
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "name": "Facet",
+  "subtitle": "Facet AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for Facet",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Facet/icon.png",
+  "website": "https://github.com/huami1314/Facet",
+  "tintColor": "#2DD4A8",
+  "apps": [
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "钱包卡面与系统自定义",
+      "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Facet/icon.png",
+      "tintColor": "#2DD4A8",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-14T05:15:38Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.1/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted / plain-HTTP (`http://…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
+          "size": 1545858,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.huami.facet",
+      "title": "Facet 0.2.1 · 14 Dec 2026",
+      "identifier": "Facet-release-v0.2.1",
+      "caption": "Facet 0.2.1 is available.",
+      "date": "2026-12-14T05:15:38Z",
+      "tintColor": "#2DD4A8",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Facet/images/news.png",
+      "notify": true,
+      "url": "https://github.com/huami1314/Facet/releases/tag/v0.2.1"
+    }
+  ]
+}

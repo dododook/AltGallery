@@ -63,11 +63,11 @@
       "tintColor": "#2080F0",
       "versions": [
         {
-          "version": "3.0.5",
-          "date": "2026-12-12T16:10:52Z",
-          "localizedDescription": "## [3.0.5] - 2026-12-13\n\n### English / Improved\n- **iCloud Drive hint.** If detection fails because the carrier bookmark\n  cannot be built, the home screen now suggests opening the Files app and\n  creating any folder or file in iCloud Drive, then trying again. A standing\n  note also reminds you to make sure iCloud Drive is turned on for the\n  system Files app.\n\n---\n\n### 中文 / 优化\n- **iCloud 云盘提示。** 因 carrier bookmark 无法建立导致检测失败时，首页\n  会提示打开「文件」App，在 iCloud 云盘里随便新建一个文件夹或文件后\n  再试；下方注释常驻提醒：请确保系统「文件」App 的 iCloud 云盘处于\n  开启状态。\n\n---\n\n**Requirements / 系统要求**：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / later versions untested, not blocked）。",
-          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
-          "size": 260357,
+          "version": "3.0.7",
+          "date": "2026-12-14T07:24:35Z",
+          "localizedDescription": "## [3.0.7] - 2026-12-14\r\n\r\n### English / Added\r\n- **Signature warning.** If the signed application-identifier does not match\r\n  the app's bundle id, a one-time alert says the two disagree and the app may\r\n  not work.\r\n\r\n### English / Fixed\r\n- **Works without iCloud Drive.** When the iCloud Drive carrier bookmark could\r\n  not be built, every operation failed. It now falls back to the app's own\r\n  container as the carrier, so iCloud Drive is no longer required.\r\n\r\n### English / Removed\r\n- The iCloud Drive hints on the home screen and in the notes below the\r\n  switches, which are no longer needed.\r\n\r\n---\r\n\r\n### 中文 / 新增\r\n- **签名提醒。** 当签名的证书 application-identifier 与软件 bundle identifier\r\n  不一致时，启动后会弹窗提示可能无法使用。\r\n\r\n### 中文 / 修复\r\n- **不依赖 iCloud 云盘。** 原先 iCloud 云盘的 carrier 书签建不出来时，\r\n  所有操作都会失败；现在改为回退到 App 自己的容器作为 carrier，\r\n  不再需要开启 iCloud 云盘。\r\n\r\n### 中文 / 移除\r\n- 首页和开关下方关于 iCloud 云盘的提示，已经不再需要。\r\n\r\n---\r\n\r\n**Requirements / 系统要求**：iOS/iPadOS 26.0 – 27.3 RC（之后的版本未经测试，但不拦截 / later versions untested, not blocked）。",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
+          "size": 256987,
           "minOSVersion": "26.0"
         }
       ]
@@ -306,7 +306,7 @@
           "date": "2026-12-14T01:11:36Z",
           "localizedDescription": "```js\r\n\r\n1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\r\n2.修改：一些细节\r\n\r\n```",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
-          "size": 74832003,
+          "size": 74832004,
           "minOSVersion": "17.4"
         }
       ]
@@ -350,11 +350,11 @@
       "tintColor": "#3CAEFF",
       "versions": [
         {
-          "version": "nightly-20261213",
-          "date": "2026-12-13T01:03:20Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Tests: the worker's hold in the WaitForEmpty tests starts after the wait\n- iOS: stop the menu music players instead of pausing them\n- iOS: the live preview return pill sits below the Dynamic Island\n- iOS: one Settings Preset checked at a time, shown in the Settings list\n- iOS: Sorani Kurdish as an app language\n- Android: put scrambled DualSense / DualShock 4 layouts back\n- Placement: judge a plan only with the processors it was made for\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261212...6dda8839a15d9f827809a21382163b9209b35ddb",
-          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261213/ARMSX2-nightly-20261213-6dda8839a1-iOS-arm64.ipa",
-          "size": 42473967,
+          "version": "nightly-20261214",
+          "date": "2026-12-14T05:15:01Z",
+          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Android: regenerate the PGO profile on the texture memo, line piece and readback kick spacing\n- GS/VK: price the readback kick's spacing from the kick's cost and the wait per unfinished draw\n- GS/VK: space the readback kick by the last frame's draws, drop its time budget\n- Android: give the Gradle daemon a 6 GB heap\n- GS/TC: a source takes a target's texture only when it shares it\n- GS: a target updated from its dirt leaves the target generation\n- GS: a source joining a page list leaves the page's version\n- Tests: a target moved to the front of its list ends a remembered invalidation by type\n- Tests: the memo's random sequences make two targets of one type at one block\n- GS: texture memo check mode compares every target, not only the remembered one\n- Tests: random sequences of texture cache work find nothing the memo missed\n- Tests: the texture memo's state is written only through its helpers\n- GS: a remembered texture lookup stands only while its source has dropped no blocks\n- GS: the texture cache's writes that a remembered lookup reads go through helpers that move its counters\n- GS: remember a draw's texture lookup and the invalidations after it that find nothing\n- GS/TC: removing a target's sources keeps the draw's own and detaches it\n- GS/TC: a 24-bit target uploaded whole without its alpha keeps its alpha range\n- GS/HW: a new target's preload keeps the target the draw's source was made from\n- GS/HW: the double-buffering invalidation removes the old target, not the draw's\n- GS/Vulkan: set VMA's frame index once a frame, not once a command buffer\n- GS: line-rule quads are no twin base; name LineRule in config dumps\n- GS: AA1 line coverage from the float quotient and one residual\n- GS: carry the line-rule quad's depth unclamped, and clamp it in the pipeline\n- GS: no line-rule quads under a colour ROV\n- GS: keep a line's 2x2 blocks alive for automatic-LOD texture samples\n- GS: give the alpha test's second pass the line rule\n- GS: lines at native resolution as one quad each, lit by the line rule in the pixel program\n- GS: split the line walk's setup from its steps\n- GS: run-program groups in a render pass that has a feedback loop declared\n- GS: the split front refuses AA1 coverage from its own registers before it drains\n- GS/HW: a draw bigger than the target height cache holds for its frame is not a row\n- GS/HW: a draw after a readback, or the first to write depth into an unused depth target, is not a row\n- GS/HW: a freed target leaves the row run\n- GS/HW: the row check counts six things a row skips, each on its own\n- Placement: a state load restarts the full-speed count\n- Placement: nothing moves the prime once the game holds full speed\n- Placement: the prime stays with its standing owner at full speed and goes where the frame waits\n- Placement: the prime's standing owner wins every close call\n- Placement: with the GS split, the prime is given wherever the big class holds the frame threads\n- GS/Metal: port Vulkan's self-priced readback-frame mid-frame kick\n- Counters: a state load keeps the hsync carry of the scanline in progress\n- SPU2: a loaded state keeps each voice's decoded ADPCM block\n- Tests: native scaling's copy of a strip lands where the draw reads it\n- GS/HW: a fractional-scale downscale copy lands where the region is\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261213...2eb73a345576e3519f635f24359491541f23b4e3",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261214/ARMSX2-nightly-20261214-2eb73a3455-iOS-arm64.ipa",
+          "size": 42483616,
           "minOSVersion": "17.0"
         }
       ]
@@ -534,11 +534,11 @@
       "tintColor": "#E03030",
       "versions": [
         {
-          "version": "3.1.3",
-          "date": "2026-12-06T05:42:29Z",
-          "localizedDescription": "## 📝 更新日志\n## [v3.1.3]\n\n### 功能更新\n\n- 漫画列表筛选面板新增固定「跳转页面」功能，支持直接输入页码跳转\n- 漫画下载支持批量选章与指定目标文件夹，下载任务页支持按漫画分组展示\n- 漫画封面新增本地收藏星标，可在外观设置中通过「封面收藏标记」开关控制显示\n- 阅读器章节选择弹窗新增正序 / 倒序切换\n- 阅读设置新增「章节衔接卡片」开关，并优化卡片在不同屏幕下的视觉适配\n- 鸿蒙端新增图像超分（waifu2x）支持\n\n### 修复\n\n- 修复标题栏与阅读页页数弹窗的文字显示错误\n- 修复书架文件夹选择器与书架列表显示顺序不一致的问题\n- 修复关于页版本加载会等待贡献者列表网络请求的问题\n- 修复手机底部弹窗与筛选面板的底部安全区、导航遮罩及拖动关闭问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复发现页账号头像内缩与顶部状态栏色差问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复搜索框聚焦跳动、书架就地编辑搜索词与空文件夹下多选工具栏不可用等问题 by [wCSnDb](https://github.com/wCSnDb)\n\n### 优化\n\n- 漫画详情页的章节已读状态改为实时刷新，阅读返回后即刻更新\n- 多选悬浮操作栏改为单行可横向滚动布局，避免窄屏下换行遮挡内容\n- 优化平板端侧边导航栏尺寸与触控热区\n- 优化插件调用与本地数据读写性能\n\n### ui调整\n\n- 默认主题色调整为「晴空」（本次升级会自动切为晴空主题并关闭动态取色，可在外观设置中随时重新修改）\n- 优化漫画详情页排版，去除多层卡片嵌套、改进桌面端宽屏双栏展示，并将收藏按钮文案统一为「收藏」与「云收藏」\n- 为简略与详情模式下的漫画卡片及文件夹卡片统一添加投影效果\n- 调整搜索结果栏、插件管理卡片、下拉框与标签指示线等界面细节 by [wCSnDb](https://github.com/wCSnDb)\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.3.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/windows-installer-v3.1.3.exe) |\n| **macOS** | [Breeze-macOS-v3.1.3.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-macOS-v3.1.3.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.3.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/app-arm64-v8a-release-v3.1.3.apk) |\n| **iOS** | [Breeze-iOS-v3.1.3.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa) |\n| **Linux** | [breeze-v3.1.3.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/breeze-v3.1.3.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.3_amd64-v3.1.3.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/breeze_3.1.3_amd64-v3.1.3.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.3.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-ohos-arm64-v3.1.3.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。",
-          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.3/Breeze-iOS-v3.1.3.ipa",
-          "size": 28853719,
+          "version": "3.1.4",
+          "date": "2026-12-14T03:13:46Z",
+          "localizedDescription": "## 📝 更新日志\n## [v3.1.4]\n\n### 功能更新\n\n- 新增「搜索订阅」功能：可在搜索结果页右下角菜单中点击「订阅此搜索」，并在追更页的「搜索订阅」标签页中统一管理与检测更新，支持更新通知与云同步；也可在外观设置中通过「显示搜索订阅」开关随时隐藏或开启\n- 追更、搜索订阅、下载任务与搜索书签页新增列表内搜索功能，方便快速查找条目 by [wCSnDb](https://github.com/wCSnDb)\n- 下载任务页新增已完成记录保留、按漫画分组查看、排序与清理功能，并可在内容与网络设置中通过「保留下载历史」开关控制是否在下载完成后自动清理记录 by [wCSnDb](https://github.com/wCSnDb)\n- 阅读设置新增「图片解码模式」，提供「智能高清」「屏幕像素」「原图分辨率」三种选择；默认的「智能高清」会在放大图片时自动切换为原图分辨率，兼顾清晰度与内存占用\n- 阅读设置新增「条漫滑动」限速选项，支持开启「限制条漫滑动速度」并调节滑动惯性强度（仅本机生效）\n- 外观设置新增「使用旧版底部导航栏」开关，开启后可恢复原有的贴底导航栏样式\n- 漫画编辑（本地与已下载漫画）支持从系统相册选取图片、删除章节以及弹窗编辑标题 by [wCSnDb](https://github.com/wCSnDb)\n- 鸿蒙端新增后台持续下载支持（支持在实况窗显示下载进度），并适配平板设备\n- 安卓端首次开始下载时新增电池优化设置引导，减少后台下载被系统中断的概率；同时新增适配系统主题图标的桌面图标 by [wCSnDb](https://github.com/wCSnDb)\n- iOS 端在应用行为设置中新增「iOS 后台保活（实验性）」开关，用于尽量维持后台下载不被系统挂起\n- 关于页面新增 Matrix 交流群组入口（与 Telegram 群组消息互通）\n\n### 修复\n\n- 修复进出漫画详情页时封面转场动画闪烁、遮挡、列表滚动后位置错位、多层连续跳转返回异常及 iOS 侧滑返回显示异常的问题 by [wCSnDb](https://github.com/wCSnDb)\n- 修复书架多选操作栏在移动端被悬浮底部导航栏遮挡的问题\n- 修复桌面端搜索框文字位置与字距显示异常的问题\n- 修复鼠标悬停与透明色过渡动画中界面短暂发灰的问题 by [wCSnDb](https://github.com/wCSnDb)\n\n### 优化\n\n- 切换条漫/翻页阅读模式及单双页时保持当前阅读进度，并优化条漫列模式定位与放大切换原图时的画面衔接\n- 优化漫画编辑流程，操作即时保存并改善选图体验\n- 为 Windows、macOS、Linux 桌面端列表与弹窗添加鼠标滚轮平滑滚动，并改善无极滚轮的滚动流畅度 by [wCSnDb](https://github.com/wCSnDb)\n- 优化追更页在大量记录下的加载流畅度，减少打开和刷新时的界面卡顿\n\n### ui调整\n\n- 移动端底部导航栏升级为悬浮胶囊样式，优化跨页切换动画与墨水屏适配，并为底栏与桌面端侧栏添加图标动效及按压反馈 by [wCSnDb](https://github.com/wCSnDb)\n\n---\n\n### 📦 推荐下载\n| 平台 | 下载链接 |\n| :--- | :--- |\n| **Windows** | [windows-installer-v3.1.4.exe](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/windows-installer-v3.1.4.exe) |\n| **macOS** | [Breeze-macOS-v3.1.4.dmg](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-macOS-v3.1.4.dmg) |\n| **Android** | [app-arm64-v8a-release-v3.1.4.apk](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/app-arm64-v8a-release-v3.1.4.apk) |\n| **iOS** | [Breeze-iOS-v3.1.4.ipa](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa) |\n| **Linux** | [breeze-v3.1.4.flatpak](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/breeze-v3.1.4.flatpak) |\n| **Linux (DEB)** | [breeze_3.1.4_amd64-v3.1.4.deb](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/breeze_3.1.4_amd64-v3.1.4.deb) |\n| **HarmonyOS** | [Breeze-ohos-arm64-v3.1.4.hap](https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-ohos-arm64-v3.1.4.hap) |\n\n> 💡 **不知道该下载哪个文件？**\n> 请查看 [详细安装指南](https://github.com/breeze-project-org/Breeze#-%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85)。",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
+          "size": 29177806,
           "minOSVersion": "15.0"
         }
       ]
@@ -584,11 +584,11 @@
       "tintColor": "#5B8DEF",
       "versions": [
         {
-          "version": "3.0.1",
-          "date": "2026-12-13T06:42:26Z",
-          "localizedDescription": "### 简体中文\n\n#### 新增\n- **锁定壁纸缓存。** 每张壁纸可单独锁定防系统清除，锁定按钮红色、锁定图带红色小锁角标；不锁定只能缓存 6 个，每锁定一个多存一个，最多 12 个全部存入；最多只能解锁 6 个，多了会被系统清除。顶部显示壁纸总数和已锁定／未锁定计数（未锁定达 6 个变红提醒），支持全部锁定／全部解锁。\n- **备份页。** 备份另起底部 tab（壁纸／备份／设置），显示备份总数，支持恢复全部；长按单个备份弹出预览图和恢复按钮，可单独恢复。备份只在第一次读到时保存、之后不再覆盖，壁纸被删备份也保留。\n- **清除后注销提示。** 清除 CarPlay 壁纸缓存完成后，可选择立即注销重载或稍后。\n\n#### 变更\n- **壁纸排版。** 改两列网格，按文件名排序（同名前缀挨着、Light 在 Dark 前），文件名尾部省略；取消点图片替换，改锁定／替换两按钮等宽、正常触发范围、纯文字；清空改为图片左下角 X，仅已替换时显示；「替换已应用」角标不再常驻；文件名下只留尺寸，不再显示缓存文件大小。\n- **备份排序。** 备份同样按文件名排序，Light 在 Dark 前。\n- **提示与指南。** 壁纸页和指南补上下载缓存与锁定规则：看不到壁纸先在 CarPlay 上切换壁纸下载缓存；满 12 个提示自动收起。清除缓存确认弹窗改从清除按钮处弹出。\n- **去掉车辆识别。** 缓存不分车辆，全部一起显示，不再读取配对记录。\n- **文件访问改走 hotd0g。** 全部文件读写统一走 hotd0g，连接改为直接重试各组合、不再先探测。\n- **README 清理。** 删掉旧漏洞相关说明（App Group 签名要求、worse_query 致谢、按车机区分说明）。\n\n### English\n\n#### Added\n- **Lock wallpaper caches.** Each wallpaper can be locked against system cleanup, with a red lock button and a red lock badge on locked previews. Without locking, only 6 wallpaper files are cached; each locked file lets you keep one more, up to all 12. At most 6 can stay unlocked; any more are cleared by the system. The header shows the wallpaper total and locked/unlocked counts (red once 6 are unlocked), with Lock All and Unlock All.\n- **Backups tab.** Backups get their own bottom tab (Wallpapers / Backups / Settings) with a total count and Restore All. Long-press a backup for its preview and a Restore button to restore just that one. A backup is saved only the first time a file is read and never overwritten; backups stay even after their wallpaper is deleted.\n- **Respring prompt after clearing.** After clearing the CarPlay wallpaper cache, choose to respring now or later.\n\n#### Changed\n- **Wallpaper layout.** Two-column grid sorted by filename (same prefix together, Light before Dark) with tail-truncated names. Tapping the image no longer replaces; Lock and Replace are equal-width text buttons with normal hit areas. Clear is an X at the preview's bottom-left, shown only after replacing. The applied badge no longer stays, and only dimensions are shown under the filename, not the cache file size.\n- **Backup sorting.** Backups are also sorted by filename, Light before Dark.\n- **Hints and guide.** The wallpaper tab and guide now explain downloading the cache and the locking rules: switch wallpapers in CarPlay first if none appear; the hint hides once all 12 are cached. The clear-cache confirmation now pops from its button.\n- **Vehicle identification removed.** The cache is not split per vehicle; everything is listed together and pairing records are no longer read.\n- **File access via hotd0g.** All file reads and writes go through hotd0g, and connections retry each combination directly instead of probing first.\n- **README cleanup.** Removed old-exploit notes (App Group signing requirement, worse_query credit, vehicle separation).\n\n### 日本語\n\n#### 追加\n- **壁紙キャッシュのロック。** 各壁紙を個別にロックしてシステムの削除を防げます。ロックボタンは赤色で、ロック済みプレビューには赤い鍵バッジが付きます。ロックしない場合、キャッシュできる壁紙ファイルは6つまでです。1つロックするごとに、もう1つ多く保存でき、最大12個すべて保存できます。ロック解除できるのは最大6つまでで、それ以上はシステムに削除されます。上部に壁紙の総数とロック済み／未ロック数が表示され（未ロックが6つで赤色警告）、すべてロック／すべて解除もできます。\n- **バックアップタブ。** バックアップは下部タブ（壁紙／バックアップ／設定）に独立し、総数表示とすべて復元に対応。バックアップを長押しするとプレビューと復元ボタンが表示され、個別に復元できます。バックアップは最初に読み取ったときだけ保存され、上書きされません。壁紙が削除されてもバックアップは残ります。\n- **クリア後のリスプリング確認。** CarPlay 壁紙キャッシュのクリア後、すぐにリスプリングするか後でにするか選べます。\n\n#### 変更\n- **壁紙レイアウト。** 2列グリッドでファイル名順（同じ接頭辞が並び、Light が Dark の前）、ファイル名は末尾省略。画像タップでの置き換えを廃止し、ロック／置き換えの等幅テキストボタン（通常のタップ範囲）に変更。クリアはプレビュー左下の X で、置き換え後のみ表示。「適用済み」バッジは常駐しなくなり、ファイル名の下には寸法のみ表示します。\n- **バックアップの並び順。** バックアップもファイル名順で、Light が Dark の前です。\n- **ヒントとガイド。** 壁紙タブとガイドにキャッシュのダウンロードとロックのルールを追加：表示されない場合は先に CarPlay で壁紙を切り替えてください。12個そろうとヒントは自動で隠れます。キャッシュクリアの確認はボタンから表示されます。\n- **車載機識別の廃止。** キャッシュは車載機ごとに分かれていないため、すべてまとめて表示し、ペアリング記録は読み取らなくなりました。\n- **ファイルアクセスを hotd0g 経由に。** すべてのファイル読み書きが hotd0g 経由になり、接続は事前探査せず各組み合わせを直接再試行します。\n- **README の整理。** 旧脆弱性に関する記述（App Group 署名要件、worse_query への謝辞、車載機の区別）を削除しました。",
-          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.1/CarCanvas-v3.0.1-unsigned.ipa",
-          "size": 853132,
+          "version": "3.0.2",
+          "date": "2026-12-14T02:27:01Z",
+          "localizedDescription": "### 简体中文\n\n#### 新增\n- **沙盒 Token（blobswap）。** 设置里可从剪贴板粘贴并激活 YangJiiii/blobswap（hotd0g 激活助手）的沙盒 Token，激活一次后用任意 Bundle ID 都能运行，无需与签名证书绑定的精确 App ID；可查看当前生效的 Token 路径，也可清除已导入的 Token。入口在设置指南下方。\n\n#### 修复\n- **清除缓存回滚时恢复锁定标记。** 清除失败回滚后，壁纸的锁定状态不再丢失。\n\n#### 变更\n- **致谢增加 YangJiiii / blobswap。**\n\n### English\n\n#### Added\n- **Sandbox Token (blobswap).** Paste and activate a sandbox token from YangJiiii/blobswap (the hotd0g activation helper) in Settings. Activate once and CarCanvas runs with any Bundle ID, no longer tied to the exact App ID in your signing certificate. View the active token paths or clear imported tokens. The entry sits under the guide in Settings.\n\n#### Fixed\n- **Lock flags restored when a cache clear rolls back.** If clearing fails and rolls back, wallpapers no longer lose their locked state.\n\n#### Changed\n- **Credits now include YangJiiii / blobswap.**\n\n### 日本語\n\n#### 追加\n- **サンドボックス Token（blobswap）。** 設定で YangJiiii/blobswap（hotd0g 有効化ヘルパー）のサンドボックス Token をクリップボードから貼り付けて有効化できます。一度有効化すれば、署名証明書に紐づく正確な App ID でなくても、任意の Bundle ID で動作します。有効な Token のパス確認や、インポート済み Token の削除もできます。入口は設定のガイドの下です。\n\n#### 修正\n- **キャッシュクリアのロールバック時にロック状態を復元。** クリアに失敗してロールバックしても、壁紙のロック状態が失われなくなりました。\n\n#### 変更\n- **謝辞に YangJiiii / blobswap を追加。**",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.2/CarCanvas-v3.0.2-unsigned.ipa",
+          "size": 864792,
           "minOSVersion": "26.0"
         }
       ]
@@ -678,11 +678,11 @@
       "tintColor": "#EC4949",
       "versions": [
         {
-          "version": "0.1.6",
-          "date": "2026-12-12T19:46:02Z",
-          "localizedDescription": "### 新增\n\n- 新增「设置 › 插件」：从插件源、文件或网址安装插件，启用前确认权限与可访问的网站。\n- iCloud 同步：在一台设备上相关数据，其他设备跟着改变；支持「立即上传」与「立即同步」。\n- iOS 与 iPadOS 支持 AutoMix，与 Mac 使用同一套 MeloX AutoMix：可选智能混音或固定交叉淡化，并可设置过渡长度、淡化曲线、速度匹配、跳过安静的开头与分析失败时的处理方式等；交接期间进度条下方显示「混音中」与过渡进度。\n- 新增「期望音质」：Wi-Fi 与蜂窝网络（Mac 为常规网络与个人热点、低数据模式）各设一档，可选标准、较高、极高、无损、Hi-Res、母带或最高，按当前网络生效；音源达不到时使用能找到的最高音质，并可开启「优先全景声」。\n- 「音源优选」改为按歌曲逐项列出官方音源的各档音质与各自定义音源在各平台、各音质下的结果（实际音质、格式、大小、码率与响应时间）；新增「本地」分区，列出已下载与已缓存的文件，可直接切换并从当前位置继续播放，无需联网。\n- 支持自定义音源返回的加密音频，完整下载并解密后播放；加密音频与逐字歌词由应用的统一解密入口处理，对所有插件开放。\n- 新增「听歌报告」：按周、月、年或全部时间统计听歌时长、最常听的歌曲与歌手、听歌趋势、听歌时段与最长连续听歌天数，可生成分享卡片并存储到照片；记录保存在本机，无需登录，可在更多菜单中清除。\n- 新增 AMLL TTML 歌词源：优先使用人工校对的逐字歌词，和声以较小、较暗的字显示在主歌词下方；也可在歌词来源中手动选择。\n- 评论支持切换，查看同一首歌在不同平台的评论。\n- 「收藏」取代原来的红心与「添加到歌单」：一个面板列出所有「我喜欢」与歌单，自动匹配同一首歌后收藏或移除，也可在指定新建歌单并直接收藏。\n- 音乐库合并展示所有歌单，可选「合并显示」或「按平台分组」；支持长按播放、打开、重命名、删除或取消收藏，在指定平台新建歌单，以及拖动调整顺序。\n- 新增「运行日志」（设置 ›「诊断」）：记录启动、账号、播放与音源、下载、同步等操作以及发热、耗电与卡顿线索，可筛选、复制或导出后随问题反馈提交；不记录 Cookie、登录令牌或搜索词。\n- iOS 下载的歌曲改为保存在「文件」App 的「我的 iPhone › Coda › 下载」中，以「歌手 - 歌名」命名；旧版本下载的歌曲会自动移入。\n\n### 改进\n\n- Mac 与 iOS 统一为同一套播放引擎（改编自 MeloX 的双轨播放引擎）：播放、拖动进度、缓冲、边播边缓存与失败换源在两端行为一致；Mac 保留输出设备选择与频谱可视化。\n- 重构播放链路：已下载和已缓存的歌曲优先从本地播放，其余同时向音源查询，有结果达到期望音质时立即播放；某个音源连不上或放不出声时从当前位置换下一个，只有全部失败才跳到下一首。\n- 自定义音源的查询结果在播放、预取、音源优选与下载之间共享，不再重复请求；从期望音质开始逐档降档，直到找到可播放的音质。\n- 按文件头与平均码率核对实际音质：标称音质与实际不符时以红字标出，「最佳音源」按实际音质排序；账号无权播放某档音质时标明原因。\n- 统一音质名称：标准、较高、极高、无损、Hi-Res、母带、全景声、高清臻音，同一档音质在所有界面只用一个名称。\n- 下载音源选择、播放页与 Mac 底部播放栏的音源优选统一为同一套界面与查询逻辑；设置中的播放选项集中到同一个分区。\n- Mac 的歌曲缓存与 iOS 统一：设置 ›「存储空间」可开关歌曲缓存并选择自动或固定上限。\n- 切换 Wi-Fi 与蜂窝网络后，下一首按新网络的期望音质重新预取，当前歌曲不中断。\n- 调整首页精选卡片、设置页、长页面分区加载与切换动画等界面细节。\n- 提升流畅度并降低开销：iPad 首页大卡片与货架滚动更顺畅，iOS 26 以下的玻璃效果与逐字歌词发光更省资源，封面图片的读取与解码不再阻塞列表。\n\n### 修复\n\n- 修复拖动进度后偶尔播放的声音与显示的时间、歌词对不上的问题。\n- 修复 iOS 锁屏或切到后台后播放被暂停、切歌间隙停住不再继续的问题；系统媒体服务重启后也会自动恢复播放。\n- 修复部分音频格式识别错误、导致无法播放的问题。\n- 修复侧载安装的 iOS 版本后台下载完成后无法读取文件、导致下载失败的问题。\n- 修复 iOS 与 iPadOS 上「iCloud 同步」可能无法选择同步文件夹的问题：改用与导入音源、插件相同的多选文件选择器，进入或勾选文件夹后点右上角「打开」确认。\n- 修复 iPadOS 16 上手指点不中部分图标按钮与音质标签（只有 Apple Pencil 能点中）的问题。\n- 修复 iPad 横向货架滑到浮动侧边栏下方时，靠左的卡片提前消失的问题。\n- 修复非正方形封面撑大封面区域的问题，改为居中裁切。\n- 修复 iOS 播放页音量条在音量为 0 时残留一小段、低音量时两端圆角被压扁的问题；音量条与实体按键、控制中心保持同步。\n- 修复从播放页打开的蜂窝网络下载提示总是显示为深色、不跟随「主题」设置的问题。\n\n### 移除\n\n- 移除歌曲菜单、播放详情页与 Mac 底部播放栏中的「播放平台」，账号排序不再影响播放时使用的平台。\n- 移除「播放时自动优选」开关，其功能由期望音质取代。\n- 移除自定义音源的「导出音源到剪贴板」与「从剪贴板导入音源」，仍可从链接或文件导入。\n- 移除 Mac 旧版 AutoMix 的「智能顺序」、「响度均衡」与调试面板；播放顺序只保留列表顺序与随机播放。\n\n---\n\n### macOS 安装说明 / Installing on macOS\n\n本版 Mac 应用未经 Apple 公证（ad-hoc 签名）。首次打开时 macOS 会提示无法验证开发者：\n\n1. 解压 `Coda-*.zip`，把 **Coda** 拖到「应用程序」。\n2. 双击打开，出现提示后点「完成」。\n3. 打开「系统设置 → 隐私与安全性」，在页面下方点「仍要打开」，输入密码确认。\n\n也可以在终端移除下载隔离标记后直接打开：\n\n```sh\nxattr -dr com.apple.quarantine /Applications/Coda.app\n```\n\nThis build is ad-hoc signed and not notarized. After the first launch is blocked, open **System Settings → Privacy & Security** and click **Open Anyway**, or run the command above.",
-          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.6/Coda-iOS-0.1.6.ipa",
-          "size": 11041413,
+          "version": "0.1.7",
+          "date": "2026-12-14T03:56:52Z",
+          "localizedDescription": "### 新增\r\n\r\n- 登录窗口支持「短信验证码」与「网页登录」。\r\n- 新增实验性功能「动态封面」（仅 iPhone竖屏，默认关闭，在设置 ›「通用」中开启）：按歌名、歌手与专辑名在 Apple Music 网页匹配动态封面。\r\n\r\n### 改进\r\n\r\n- Mac 的输出设备改为与系统同步：在 Coda 中选择设备会同时切换系统输出，在控制中心切换也会立即反映到 Coda。\r\n- iOS 18 以上统一迷你播放栏与打开播放页的缩放转场。\r\n\r\n### 修复\r\n\r\n- 修复 Mac 切换输出设备问题。\r\n- 修复 iOS 18 上音乐库快捷入口反复重新布局，导致应用持续占满 CPU 的问题。\r\n- 修复 iOS 18 竖屏打开或收起播放页时，从屏幕中央而不是迷你播放栏缩放的问题。\r\n- 修复 iOS 26 横屏收起播放页时，迷你播放栏先闪现白色底的问题。\r\n- 修复 iPhone 横屏启动时底部标签栏可能没有隐藏的问题。\r\n- 修复歌手页、专辑页等横向货架中，标题为两行的卡片上下被裁切的问题。\r\n- 修复 Mac 上鼠标悬停首页卡片时，放大的封面上下边缘被切平的问题。",
+          "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.7/Coda-iOS-0.1.7.ipa",
+          "size": 11253583,
           "minOSVersion": "16.0"
         }
       ]
@@ -1021,6 +1021,25 @@
       ]
     },
     {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "钱包卡面与系统自定义",
+      "localizedDescription": "适用于 iPhone 的系统自定义工具：钱包卡面、自定义应用图标、应用红点角标、状态栏覆盖、原生相机开关、系统调整、通话录音静音、快捷指令与控制中心小组件。支持 iOS 16.0–27.3 RC。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Facet/icon.png",
+      "tintColor": "#2DD4A8",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-14T05:15:38Z",
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.1/CHANGELOG_ZH-CN.md)\n\n### Fixed\n\n- Connecting to a self-hosted / plain-HTTP (`http://…`) AI endpoint was blocked by App Transport Security — added an ATS exception to allow non-HTTPS endpoints.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.1/Facet_0.2.1.ipa",
+          "size": 1545858,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Fathom",
       "bundleIdentifier": "app.fathom.emulator",
       "developerName": "Leviidev",
@@ -1347,11 +1366,11 @@
       "tintColor": "#33D1F5",
       "versions": [
         {
-          "version": "0.2.3",
-          "date": "2026-12-04T07:24:54Z",
-          "localizedDescription": "## v0.2.3\r\n**现已支持 iOS 独立应用，无需其他设备即可使用**\r\n\r\nbundled版内置密钥，其他版本需要自行提取 `identity.pk8` + `certificate.p7b` 放入 `./identity` 文件夹\r\n\r\nThe bundled version has built-in MFi keys, while other versions require users to manually extract `identity.pk8` and `certificate.p7b` and place them in the `./identity` folder",
-          "downloadURL": "https://github.com/D1ngtalk/iap2loc/releases/download/v0.2.3/iap2loc-ios.ipa",
-          "size": 4107638,
+          "version": "0.2.4",
+          "date": "2026-12-14T02:25:59Z",
+          "localizedDescription": "## v0.2.4\r\n**iOS 版现已支持一键刷新定位缓存、画中画操作引导及灵动岛交互**\r\n\r\n### iOS\r\n- 新增定位缓存刷新功能，配合快捷指令和画中画引导完成定位刷新\r\n- 新增灵动岛及实时活动交互，支持查看定位信息、调整移动速度、暂停及恢复移动\r\n- 新增英文支持，支持跟随系统语言或手动切换\r\n- 优化定位生效判定，提高高速移动时的稳定性\r\n- 优化界面动画及滚动流畅度\r\n- 修复坐标系切换导致的定位偏移及其他已知问题\r\n\r\n### iOS\r\n- Added guided location cache refresh with Shortcuts and Picture in Picture\r\n- Added interactive Dynamic Island and Live Activities with location details, speed controls, and pause/resume support\r\n- Added English localization with automatic system language detection and manual language selection\r\n- Improved location verification stability during high-speed movement\r\n- Improved animation and scrolling performance\r\n- Fixed location offsets caused by coordinate system switching and other known issues\r\n\r\n---\r\n\r\nbundled 版内置密钥，其他版本需要自行提取 `identity.pk8` + `certificate.p7b` 放入 `./identity` 文件夹，iOS 版可在应用内导入。\r\n\r\nThe bundled version has built-in MFi keys, while other versions require users to manually extract `identity.pk8` and `certificate.p7b` and place them in the `./identity` folder. On iOS, these files can be imported directly within the app.",
+          "downloadURL": "https://github.com/D1ngtalk/iap2loc/releases/download/v0.2.4/iap2loc-ios.ipa",
+          "size": 4454969,
           "minOSVersion": "16.0"
         }
       ]
@@ -1587,12 +1606,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.28",
-          "buildVersion": "29",
-          "date": "2026-12-13T15:56:56Z",
-          "localizedDescription": "### 更新内容\n\n- **iPhone Duo 折叠屏原生 SDK 升级（iOS）**：\n  - iOS 发布构建环境由 `macos-15`（Xcode 26.3 / iOS 26.2 SDK）升级至 `xcode-27`（iOS 27.1+ SDK），并在发布校验中强制检查 `DTSDKName`，解决此前 Release IPA 在 iPhone Duo 内屏展开时以兼容黑边模式运行的问题，全面解锁原生 edge-to-edge 全屏展开布局。\n- **播放器内核锁定、4K 预判与故障切换升级（iOS，#135）**：\n  - 严格锁定模式：选择「系统播放器」或「MPVKit」后不再被 `.ffmpeg` / `.dash`、倍速 `> 2.0×` 或故障切换偷偷跨核；锁定系统播放器遇不支持的 4K 画质时自动向 1080P / 720P 降级并明确提示。\n  - 自动模式 4K 预选与会话记忆：对 VP9 / DV Profile 7 / 无硬解 AV1 / DTS / TrueHD 等编码直走 MPVKit，并记住同源同画质解码失败记录，避免后续切集反复由 AVPlayer 加载失败再切 MPVKit。\n  - 修复「有声无画」首帧检测盲区：容器头有分辨率但画面未实际出帧时快速触发 `droppedVideoTrack`，并将 401/403/404 等网络错误与解码兼容性错误分流处理。\n- **音乐模块 Coda × iDuanJu 全量重构（Android）**：\n  - 同步全新四 Tab 架构（推荐 · 探索 · 典藏 · 音乐库）、悬浮液态玻璃导航与 API 34 局部 Backdrop 防环崩溃修复、3D 典藏 Cover Flow、14 宫格情绪电台、全屏流光播放页与真实系统音量条同步、迷你播放条上滑展开 / 左滑关闭及详情页视觉升级。\n- **TVBox 导入流程简化与排错提示优化（Android）**：\n  - 一键导入：支持剪贴板订阅 / 配置自动识别直导、统一来源选择弹窗与本地文件多选（一次同时选中配置 JSON 与配套 `.jar` 自动配对）。\n  - 本地 `./xxx.jar` 自动配对：配置缺少本地库时在导入后、配置页、TVBox 主页及报错提示处直接提供「去导入本地文件」入口，自动按配置引用的文件名配对并重新加载。\n  - 报错人话化：`NoClassDefFoundError` / `NoSuchMethodError` 等不兼容报错补充「这份配置的 spider 与当前 App 版本不配套，建议更换配置源」提示。\n- **稳定性修复（Android）**：\n  - 修复长按底部导航栏左右拖动并放手切至「小说」Tab 时因 Dalvik 寄存器越界触发的 `VerifyError` 闪退。\n\n---\n- **iOS**：包内版本 1.0.28 build 29（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.28-android（versionCode 128）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f1030b0052efcdf529b718223c27e4ec3080a06f\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49126455886",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.28-release/STV-1.0.28b29-unsigned.ipa",
-          "size": 61604786,
+          "version": "1.0.30",
+          "buildVersion": "31",
+          "date": "2026-12-14T08:49:56Z",
+          "localizedDescription": "### 更新内容\n\n- **iOS 26 / 27 原生大液态玻璃底栏体验修复（iOS）**：\n  - 修复进入详情页/播放器/设置等二级页面时原生底部导航栏不隐藏的问题（移除根视图强制 `.visible` 并新增 UIKit `HideBottomBarHelper` 同步 `hidesBottomBarWhenPushed`）。\n  - 首页新增 `HomeTabBarScrollBinder`，将当前可见片源页的纵向 `UIScrollView` 绑定为 `contentScrollView(for: .bottom)`，使首页下滑同样触发系统原生 `.tabBarMinimizeBehavior(.onScrollDown)` 自动收起底栏。\n  - 在液态玻璃模式下关闭顶部 `AmbientGlow` 扩散光晕，消除顶部色雾干扰。\n- **三端全套图文 + 内嵌点击播放视频/音频播放器**：\n  - 详情页 `blocks` 自动合并连续同封面多线路视频块（如 HLS / H265 / MP4）为单个带线路切换的 16:9 内嵌播放器，默认展示封面、点击封面后原地起播，支持播放/暂停、进度条拖动、静音、切换线路与一键全屏衔接（iOS 接入 `LocalHLSProxy` 修复 HLS/Referer 播放；Android 使用 Media3 `ExoPlayer`；Desktop 使用 `media_kit` + 本地 `ProxyServer`）。\n  - 三端同步新增 `audio` 音频块原地播放条，多图预览灯箱升级为可左右滑动的图集浏览并展示页码。\n- **预约剧云端书架同步与上线本地提醒（三端 + 红果插件 v2.0.23）**：\n  - 红果插件 `v2.0.23` 透出 `releaseTime`（预计上线时间戳）并为榜单请求新增四节点自动容错轮换。\n  - 三端详情页自动识别未上线预约剧，将主按钮切换为「预约 · 预计 X 月 X 日上线 / 已预约」，点击同步至官方云端书架；iOS 端新增 `UpcomingNotifier` 基于本地日历通知在上线当日自动提醒（无需推送证书，自签版 100% 可用）。\n\n---\n- **iOS**：包内版本 1.0.30 build 31（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.30-android（versionCode 130）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f44a063affe22f7e3414504818e378f9efbf94c6\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49240923629",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
+          "size": 61753884,
           "minOSVersion": "16.0"
         }
       ]
@@ -1769,11 +1788,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.76",
-          "date": "2026-12-13T19:53:10Z",
-          "localizedDescription": "### 新功能\n\n- 视频结束页（照官方客户端）：\n  - 半屏播完且不连播时，画面上出现结束页：推荐视频（封面、标题、UP 主、播放 / 弹幕数）、立即播放、重播、分享。点推荐视频在当前页切过去。\n  - 全屏播完不再退出全屏，直接出全屏结束页：上面是 UP 主和关注，右边是重播、点赞、不喜欢、投币、收藏、分享，下面一排推荐视频。点推荐视频在全屏里接着播，左上返回回到半屏结束页。\n  - 「播完退出全屏」因此默认改为关闭，想要原来的效果可以在 设置 › 播放器 › 详情与播放控制 里打开。\n- 合集 / 列表下一集倒计时（照官方客户端）：\n  - 半屏正在看评论区、或简介往下翻了一段时，合集的下一个视频不直接跳过去，先出「合集下一集」卡片，10 秒后自动播放；卡片上可以「取消连播」或「立即播放」。\n  - 滑动评论或简介、切到后台、点结束页上的其他按键，倒计时都会停下，卡片留着，换成 UP 主和播放量。\n  - 正在写评论、看评论大图时只出卡片，不倒计时；其他情况照旧直接连播。\n  - 稍后再看、收藏夹连播时显示「列表下一集」，这部分还没实测。\n- 主题商店改版（GitHub #45）：\n  - 分类筛选：免费、大会员专属、社区原创、官方装扮、收藏集、已安装、我发布的。\n  - 按颜色找主题，可以和分类一起用。\n  - 排序可选推荐、最多下载、最新上架、按名称。\n  - 首页按货架分组展示，主题详情页下面有相似主题。\n\n### 改进\n\n- 长按倍速改回官方客户端的做法：\n  - 按住按默认长按倍速播放（视频页 3×、竖屏 2×），松手恢复；上一版的左右滑调速取消。\n  - 锁定改成可选，设置 › 播放倍速 › 长按倍速锁定：关闭（默认）/ 上滑锁定 / 拖到底部锁定。锁定只对当前视频，提示「锁定倍速中」带「取消」。\n- 竖屏刷视频长按倍速时清屏，只留画面、进度条和倍速提示。\n- 评论输入框照官方客户端重做：\n  - 键盘弹起时贴着键盘升起，点空白处随键盘一起收下，草稿保留。\n  - 工具栏有转到动态、表情、@、图片、更多；表情面板放在键盘的位置。\n  - 「更多」里可以插入视频进度、视频截图、公式等。\n- 消息页（GitHub #43）：「新增粉丝」收进右上角 ⋯；一键已读、清空列表照官方改成弹窗确认。\n- 视频起播前照官方纯黑等待，不再先铺封面；起播 0.8 秒后才出加载圈，播放中卡顿 1 秒后才显示「正在缓冲…」。\n- 右滑返回视频页途中声音不再消失，松手确认离开后才渐弱。\n- 选集面板开着时把手机横过来，直接进全屏，不用先关面板。\n- 点按范围照官方扩大：简介里 UP 主整行都能点开空间，播放器按键、评论下的点赞 / 点踩 / 分享 / 回复更好点中。\n- 选集卡片标题排满两行，卡片下面不再空一截。\n- UP 主空间顶栏照官方整条随滚动淡入，底下加分隔线；快速下滑时不再透出底下的内容。\n- 短视频的高能进度条画成平滑的波形，不再是一排尖刺。\n- 视频页「回首页」按钮换成官方图标库里的房子，挨着返回键；全屏标题栏不再显示。\n- 竖屏刷视频：底栏「切换到普通视频」图标和弹幕图标一样大；右上角 ⋯ 菜单每一项都带图标。\n\n### 修复\n\n- 评论框点「图片」打开相册后，相册反复弹出又关上（GitHub #48）。\n- 评论列表快速滚动时，点赞 / 点踩 / 回复那一排按钮从上面掉下来（GitHub #44，没能复现，按原因修复）。\n- 全屏锁定后把手机竖过来会退出全屏（GitHub #46）。现在锁着时保持全屏，竖着解锁才退出。\n- 直播间横屏全屏时，底部的主屏幕指示条不会自动隐藏。\n- 「我的」页快速下滑后切回首页，首页先闪一下收起的顶栏。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
-          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.76/LiLite-1.0.76-unsigned.ipa",
-          "size": 39294017,
+          "version": "1.0.77",
+          "date": "2026-12-14T04:53:17Z",
+          "localizedDescription": "### 新功能\n\n- AI 字幕：\n  - 没有字幕的视频，在字幕面板（半屏和全屏都有）里点「AI 字幕」，用本机语音识别生成字幕，不用 API Key。\n  - 生成后自动选上并保存在本机，下次打开这个视频时，它会和视频自带的字幕排在一起（「中文 · 本机生成（AI）」）。\n  - iOS 26 起用系统的 SpeechTranscriber，第一次识别某种语言时会先下载语音模型；iOS 17/18 用系统的语音识别。\n  - 「转写服务」里可以换成兼容 OpenAI 接口的在线服务，可以直接用 Agent 里配好的 Key。只能试看的充电视频不能生成。\n  - 这部分还没在真机上实测，遇到问题请反馈。\n- 多线程加速（默认关）：在 设置 › 网络连接 › 视频线路 里打开。\n  - 把视频切成小块，从多个节点同时下载，主要是给海外网络用的；线程数可选自动（4–16）、4、8、16。\n  - 直播、离线缓存、投屏和 AirPlay 不走加速，加速出错时自动回到直连。\n  - 海外网络下的实际提速效果还没实测。\n\n### 改进\n\n- 横竖屏切换：\n  - 进全屏不再先停在一张冻住的截图上，转屏前后画面一直在播。\n  - 控件在转屏动画结束时就出来，不再转完愣一下才跳出来。\n  - 退全屏时横屏控件立刻收起，不再跟着画面一起转；转完马上露出小窗，状态栏也随转屏一起回来。\n- 从作品详情、UP 主空间等页面返回视频页或番剧页时接着播，不再黑屏重新加载。\n- 番剧简介页照官方客户端重排：标题、统计行、追番按钮、选集卡片、花絮和相关推荐的尺寸、字号、间距都照官方。\n- 视频页照官方规格：\n  - 相关推荐换成官方卡片。\n  - 分 P 选集条重排。\n  - 「简介 评论」标签和下面的内容对齐。\n- 列表照官方客户端尺寸：稍后再看、历史、收藏、排行、搜索、追番、关注 / 粉丝、消息等页面，封面、字号和边距都按官方规格，每行下面加细线。\n- 信息流、搜索结果、番剧卡、直播卡、动态卡和评论跟随「字号」设置，换字体时也一起变。\n- 投币弹窗照 PiliPlus 重做：\n  - 全屏半透明浮层，左右切换投一枚或两枚。\n  - 点 22 娘或上滑投币。\n- UP 主投稿列表的「定位至上次观看」改成按观看记录找，没在「播放全部」里看过也能用。\n- 主题商店标出「适配 Duo」的主题；在 iPhone Duo 上，首页多一排专区，筛选里也多一个「适配 Duo」。\n- 作品详情和 UP 主资料页滚动更顺。\n- 离线缓存的全屏播放也有转屏键，手机竖过来时点一下就转成竖屏（这部分还没在真机上实测）。\n- 为防止被注入和篡改，App 在被越狱插件注入、在 LiveContainer 这类 App 里托管运行，或代码被改过时，会在启动时直接退出。自己重签安装不受影响。\n\n### 修复\n\n- iOS 27 上点开消息提醒或 Agent 通知时闪退。\n- 充电专属视频（试看）切到听视频时放不出声。\n- iOS 17 悬浮底栏：从竖屏视频返回后多出一条系统底栏。\n- 大力下拉 UP 主空间弹窗时一顿一顿。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.77/LiLite-1.0.77-unsigned.ipa",
+          "size": 39887499,
           "minOSVersion": "17.0"
         }
       ]
@@ -3473,11 +3492,11 @@
       "tintColor": "#00C7A5",
       "versions": [
         {
-          "version": "1.3.6",
-          "date": "2026-11-20T07:45:40Z",
-          "localizedDescription": "## WQGuard v1.3.6 (Build 27)\n\n### Highlights / 更新摘要\n\n#### 1. Engine 2 Real-World IPA ZIP Compatibility Fix (Issue #2)\nResolved two real-world IPA scanning failures reported in [Issue #2](https://github.com/Kianuni/WQGuard/issues/2) while keeping strict archive integrity and anti-tampering checks enforced:\n- **Streaming `GPFlag` bit-3 (`0x0008`) without trailing Data Descriptor**: App Store / IPA repackagers frequently keep bit 3 set in Local File Headers even after populating Central Directory sizes and CRCs without emitting a trailing Data Descriptor (`descLen == 0`). `NativeZIPArchiveReader` now supports `descLen == 0` alongside 12/16/20/24-byte descriptors while continuing to reject contradictory non-zero Local Header bit-3 fields (`corruptHeader`).\n- **Deflated empty directories & NUL alignment padding**: Added support for `method == 8` empty directory entries (`uncompSize == 0`, `compSize <= 16`) and up to 64 KB of `0x00` alignment padding between entries.\n- **Uncompacted `.appex` / orphan local header isolation (`isOrphanLocalEntry`)**: Superseded or unreferenced `0x04034b50` local headers in archive gaps are isolated from the primary bundle lookup, `hasArchiveMobileProvision`, and Pass 1/Pass 2 scans, yet any unreferenced Mach-O or `.dylib` payloads remain audited in **Pass 2b** and flag `Unreferenced ZIP Local Header` seal tampering on otherwise Apple-signed packages.\n- **iOS `/var` vs `/private/var` Zip Slip false-positive elimination**: Lexical path standardization (`lexicalStandardizedPath`, introduced in `v1.3.4+` and verified end-to-end in `v1.3.6`) prevents iOS sandbox `/private/var` symlink differences from triggering false Zip Slip errors on valid entries (e.g., `Payload/Stremio.app/de.lproj/`).\n\n#### 2. Strict Concurrency Cleanup in `MachOParser`\n- Eliminated the remaining `#SendableClosureCaptures` warnings in `Sources/WQGuardCore/MachO/MachOParser.swift` by capturing immutable chunk slices (`immutableChunks`) and collecting parallel scan outputs through an `@unchecked Sendable` result box (`ChunkResultsBox`).\n\n---\n\n### Verification & Checksums / 验证与校验\n\n- **XCTest Suite (`-strict-concurrency=complete`)**: **50 suites / 1,020 tests passed**, 0 failures, 0 skipped, **0 warnings in `Sources/WQGuardCore`**\n- **CLI Self-Audit**: `wqguard-cli --ipa WQGuard_v1.3.6.ipa --format json` → `\"riskTier\" : \"KNOWN_TOOL\"`, exit code `0`\n- **`WQGuard_v1.3.6.ipa`** (`2,788,591` bytes / `2.7M`)\n  - **SHA-256**: `1a85d5d4ac1cd9fafbd0c9d92bbd3c85793878465216efaefab00702b498806f`\n\n### Release Assets / 发布附件\n\n1. `WQGuard_v1.3.6.ipa` — Unsigned/ad-hoc sideloadable iOS IPA (`Build 27`)\n2. `WQGuard-Brotli-Shield.sgmodule` — Surge Shield Module (`#!version=1.3.6`)\n3. `WQGuard-Brotli-Shield.module` — Shadowrocket Shield Module (`#!version=1.3.6`)\n4. `WQGuard-Brotli-Shield.conf` — Quantumult X Shield Config (`#!version=1.3.6`)\n5. `WQGuard-Brotli-Shield.plugin` — Loon Shield Plugin (`#!version=1.3.6`)\n6. `WQGuard-Brotli-Shield.stoverride` — Stash Shield Override (`#!version=1.3.6`)",
-          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
-          "size": 2788591,
+          "version": "1.3.7",
+          "date": "2026-12-14T06:27:38Z",
+          "localizedDescription": "## WQGuard v1.3.7 (Build 28)\n\n### Highlights / 更新摘要\n\n#### 1. Fix Preinstalled Official Apple `iTunes Store` & Stock App Registry False Positive (Issue #3)\nResolved a false positive reported in [Issue #3](https://github.com/Kianuni/WQGuard/issues/3) on unmodified HK iPhone 17 `pymobiledevice3 apps list` JSON exports where Apple's preinstalled removable **iTunes Store** (`com.apple.MobileStore`) was flagged as high risk, while further strengthening spoofing defenses against third-party `com.apple.*` impersonation:\n- **Canonical Removable Apple Stock Inventory Expansion**: Added `com.apple.MobileStore` (`\"iTunes Store\"`) and 14 additional official Apple iOS/iPadOS first-party apps from Apple's Deployment Guide (`com.apple.rsvp` + internal group prefix `group.rsvp.`, `com.apple.music.classical`, `com.apple.visionproapp`, `com.apple.musicapps.remote`, `com.apple.FinalCutApp`, `com.apple.FinalCutApp.companion`, `com.apple.mobilelogic`, `com.apple.AppStoreConnect`, `com.apple.Research`, `com.apple.classroom`, `com.apple.schoolwork.ClassKitApp`, `com.apple.business-essentials`, `com.apple.ios.configurator`, `com.apple.iCloudDriveApp`) to `InstalledAppRegistryScanner.canonicalRemovableAppleStockBundleIds` and `CSStore2Parser.builtInChineseNames`.\n- **Anti-Spoofing Hardening in `InstalledAppRegistryScanner.isAppleSystemOrFirstPartyApp`**:\n  - Moved third-party App Group, sideload-infrastructure, wallet/messenger impersonation, bare `*` keychain wildcard, and explicit non-Apple/wildcard `application-identifier` checks ahead of early Apple signer (`Apple iPhone OS Application Signing` / `Software Signing`) and non-`com.apple.` first-party checks.\n  - Required any unlisted explicit `Entitlements[\"com.apple.developer.team-identifier\"]` on staged canonical removable stock bundles to carry a matching dot-qualified `<TEAM>.com.apple.<BundleID>` identifier even when `no-sandbox` is absent — ensuring personal/enterprise/ad-hoc/TrollStore `com.apple.MobileStore` imitations continue to trigger `HIGH_RISK`.\n\n---\n\n### Verification & Checksums / 验证与校验\n\n- **XCTest Suite (`-strict-concurrency=complete`)**: **50 suites / 1,022 tests passed**, 0 failures, 0 skipped, **0 warnings in `Sources/WQGuardCore`**\n- **CLI Self-Audit**: `wqguard-cli --ipa WQGuard_v1.3.7.ipa --format json` → `\"riskTier\" : \"KNOWN_TOOL\"`, exit code `0`\n- **`WQGuard_v1.3.7.ipa`** (`2,790,172` bytes / `2.7M`)\n  - **SHA-256**: `6c06e737535171ab0ae7d6c5ff18bfd814bf01db9d28cf4c3e097c086a8a1e20`\n\n### Release Assets / 发布附件\n\n1. `WQGuard_v1.3.7.ipa` — Unsigned/ad-hoc sideloadable iOS IPA (`Build 28`)\n2. `WQGuard-Brotli-Shield.sgmodule` — Surge Shield Module (`#!version=1.3.7`)\n3. `WQGuard-Brotli-Shield.module` — Shadowrocket Shield Module (`#!version=1.3.7`)\n4. `WQGuard-Brotli-Shield.conf` — Quantumult X Shield Config (`#!version=1.3.7`)\n5. `WQGuard-Brotli-Shield.plugin` — Loon Shield Plugin (`#!version=1.3.7`)\n6. `WQGuard-Brotli-Shield.stoverride` — Stash Shield Override (`#!version=1.3.7`)",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+          "size": 2790172,
           "minOSVersion": "16.0"
         }
       ]
@@ -3689,6 +3708,116 @@
   ],
   "news": [
     {
+      "appID": "com.local.STV",
+      "title": "i短剧 1.0.30 · 14 Dec 2026",
+      "identifier": "i短剧-release-v1.0.30-release",
+      "caption": "i短剧 1.0.30 is available.",
+      "date": "2026-12-14T08:49:56Z",
+      "tintColor": "#F05060",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.30-release"
+    },
+    {
+      "appID": "com.linkpass888.airbeep",
+      "title": "AirBeep 3.0.7 · 14 Dec 2026",
+      "identifier": "AirBeep-release-v3.0.7",
+      "caption": "AirBeep 3.0.7 is available.",
+      "date": "2026-12-14T07:24:35Z",
+      "tintColor": "#2080F0",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AirBeep/images/news.png",
+      "notify": true,
+      "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.7"
+    },
+    {
+      "appID": "com.wqguard.app",
+      "title": "WQGuard 1.3.7 · 14 Dec 2026",
+      "identifier": "WQGuard-release-v1.3.7",
+      "caption": "WQGuard 1.3.7 is available.",
+      "date": "2026-12-14T06:27:38Z",
+      "tintColor": "#00C7A5",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WQGuard/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Kianuni/WQGuard/releases/tag/v1.3.7"
+    },
+    {
+      "appID": "com.huami.facet",
+      "title": "Facet 0.2.1 · 14 Dec 2026",
+      "identifier": "Facet-release-v0.2.1",
+      "caption": "Facet 0.2.1 is available.",
+      "date": "2026-12-14T05:15:38Z",
+      "tintColor": "#2DD4A8",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Facet/images/news.png",
+      "notify": true,
+      "url": "https://github.com/huami1314/Facet/releases/tag/v0.2.1"
+    },
+    {
+      "appID": "com.armsx2.ios",
+      "title": "ARMSX2 nightly-20261214 · 14 Dec 2026",
+      "identifier": "ARMSX2-release-nightly-20261214",
+      "caption": "ARMSX2 nightly-20261214 is available.",
+      "date": "2026-12-14T05:15:01Z",
+      "tintColor": "#3CAEFF",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261214"
+    },
+    {
+      "appID": "com.liuliuya.PiliNative",
+      "title": "LiLite 1.0.77 · 14 Dec 2026",
+      "identifier": "LiLite-release-v1.0.77",
+      "caption": "LiLite 1.0.77 is available.",
+      "date": "2026-12-14T04:53:17Z",
+      "tintColor": "#14C8F5",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiLite/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.77"
+    },
+    {
+      "appID": "wow.caicai.coda",
+      "title": "Coda 0.1.7 · 14 Dec 2026",
+      "identifier": "Coda-release-v0.1.7",
+      "caption": "Coda 0.1.7 is available.",
+      "date": "2026-12-14T03:56:52Z",
+      "tintColor": "#EC4949",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Coda/images/news.png",
+      "notify": true,
+      "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.7"
+    },
+    {
+      "appID": "com.zephyr.breeze",
+      "title": "Breeze 3.1.4 · 14 Dec 2026",
+      "identifier": "Breeze-release-v3.1.4",
+      "caption": "Breeze 3.1.4 is available.",
+      "date": "2026-12-14T03:13:46Z",
+      "tintColor": "#E03030",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Breeze/images/news.png",
+      "notify": true,
+      "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.4"
+    },
+    {
+      "appID": "com.carcanvas.wq",
+      "title": "CarCanvas 3.0.2 · 14 Dec 2026",
+      "identifier": "CarCanvas-release-v3.0.2",
+      "caption": "CarCanvas 3.0.2 is available.",
+      "date": "2026-12-14T02:27:01Z",
+      "tintColor": "#5B8DEF",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CarCanvas/images/news.png",
+      "notify": true,
+      "url": "https://github.com/LinkPass888/CarCanvas/releases/tag/v3.0.2"
+    },
+    {
+      "appID": "io.github.d1ngtalk.iap2loc",
+      "title": "iap2loc 0.2.4 · 14 Dec 2026",
+      "identifier": "iap2loc-release-v0.2.4",
+      "caption": "iap2loc 0.2.4 is available.",
+      "date": "2026-12-14T02:25:59Z",
+      "tintColor": "#33D1F5",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iap2loc/images/news.png",
+      "notify": true,
+      "url": "https://github.com/D1ngtalk/iap2loc/releases/tag/v0.2.4"
+    },
+    {
       "appID": "com.xiaobai.hotbox",
       "title": "HotBox 1.4.23 · 14 Dec 2026",
       "identifier": "HotBox-release-HotBox-1.4.23",
@@ -3731,17 +3860,6 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/YouProEXTRA/images/news.png",
       "notify": true,
       "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/youproextra-ipa3"
-    },
-    {
-      "appID": "com.liuliuya.PiliNative",
-      "title": "LiLite 1.0.76 · 13 Dec 2026",
-      "identifier": "LiLite-release-v1.0.76",
-      "caption": "LiLite 1.0.76 is available.",
-      "date": "2026-12-13T19:53:10Z",
-      "tintColor": "#14C8F5",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiLite/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.76"
     },
     {
       "appID": "dev.portquarry.ios",
@@ -3788,17 +3906,6 @@
       "url": "https://github.com/nekohasekai/open-screen-sharing/releases/tag/v1.1.0"
     },
     {
-      "appID": "com.local.STV",
-      "title": "i短剧 1.0.28 · 13 Dec 2026",
-      "identifier": "i短剧-release-v1.0.28-release",
-      "caption": "i短剧 1.0.28 is available.",
-      "date": "2026-12-13T15:56:56Z",
-      "tintColor": "#F05060",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.28-release"
-    },
-    {
       "appID": "com.example.kazumi",
       "title": "Kazumi 2.5.0 · 13 Dec 2026",
       "identifier": "Kazumi-release-2.5.0",
@@ -3830,17 +3937,6 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Reynard-Browser/images/news.png",
       "notify": true,
       "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0"
-    },
-    {
-      "appID": "com.carcanvas.wq",
-      "title": "CarCanvas 3.0.1 · 13 Dec 2026",
-      "identifier": "CarCanvas-release-v3.0.1",
-      "caption": "CarCanvas 3.0.1 is available.",
-      "date": "2026-12-13T06:42:26Z",
-      "tintColor": "#5B8DEF",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CarCanvas/images/news.png",
-      "notify": true,
-      "url": "https://github.com/LinkPass888/CarCanvas/releases/tag/v3.0.1"
     },
     {
       "appID": "dev.bilisail.bilisail",
@@ -3876,28 +3972,6 @@
       "url": "https://github.com/swipt-automation/swipt/releases/tag/nightly"
     },
     {
-      "appID": "com.armsx2.ios",
-      "title": "ARMSX2 nightly-20261213 · 13 Dec 2026",
-      "identifier": "ARMSX2-release-nightly-20261213",
-      "caption": "ARMSX2 nightly-20261213 is available.",
-      "date": "2026-12-13T01:03:20Z",
-      "tintColor": "#3CAEFF",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
-      "notify": true,
-      "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261213"
-    },
-    {
-      "appID": "wow.caicai.coda",
-      "title": "Coda 0.1.6 · 12 Dec 2026",
-      "identifier": "Coda-release-v0.1.6",
-      "caption": "Coda 0.1.6 is available.",
-      "date": "2026-12-12T19:46:02Z",
-      "tintColor": "#EC4949",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Coda/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.6"
-    },
-    {
       "appID": "com.stremiox.app.native",
       "title": "VortX 0.5.8-beta.1 · 12 Dec 2026",
       "identifier": "VortX-release-v0.5.8-beta.1",
@@ -3907,17 +3981,6 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/VortX/images/news.png",
       "notify": true,
       "url": "https://github.com/VortXTV/VortX/releases/tag/v0.5.8-beta.1"
-    },
-    {
-      "appID": "com.linkpass888.airbeep",
-      "title": "AirBeep 3.0.5 · 12 Dec 2026",
-      "identifier": "AirBeep-release-v3.0.5",
-      "caption": "AirBeep 3.0.5 is available.",
-      "date": "2026-12-12T16:10:52Z",
-      "tintColor": "#2080F0",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AirBeep/images/news.png",
-      "notify": true,
-      "url": "https://github.com/LinkPass888/AirBeep/releases/tag/v3.0.5"
     },
     {
       "appID": "com.kianuni.Camlo",
@@ -4305,17 +4368,6 @@
       "url": "https://github.com/Ckxkx/account-atlas/releases/tag/v2.9"
     },
     {
-      "appID": "com.zephyr.breeze",
-      "title": "Breeze 3.1.3 · 06 Dec 2026",
-      "identifier": "Breeze-release-v3.1.3",
-      "caption": "Breeze 3.1.3 is available.",
-      "date": "2026-12-06T05:42:29Z",
-      "tintColor": "#E03030",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Breeze/images/news.png",
-      "notify": true,
-      "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.3"
-    },
-    {
       "appID": "org.zhaohe.MiniWatts",
       "title": "MiniWatts 1.7.1 · 06 Dec 2026",
       "identifier": "MiniWatts-release-v1.7.1",
@@ -4380,17 +4432,6 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Xxx/images/news.png",
       "notify": true,
       "url": "https://github.com/yaog6700-bit/Xxx/releases/tag/1.1.1"
-    },
-    {
-      "appID": "io.github.d1ngtalk.iap2loc",
-      "title": "iap2loc 0.2.3 · 04 Dec 2026",
-      "identifier": "iap2loc-release-v0.2.3",
-      "caption": "iap2loc 0.2.3 is available.",
-      "date": "2026-12-04T07:24:54Z",
-      "tintColor": "#33D1F5",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iap2loc/images/news.png",
-      "notify": true,
-      "url": "https://github.com/D1ngtalk/iap2loc/releases/tag/v0.2.3"
     },
     {
       "appID": "io.nekohasekai.swipterm",
@@ -4677,17 +4718,6 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/GlobalRefresh/images/news.webp",
       "notify": true,
       "url": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/tag/v1.1.2"
-    },
-    {
-      "appID": "com.wqguard.app",
-      "title": "WQGuard 1.3.6 · 20 Nov 2026",
-      "identifier": "WQGuard-release-v1.3.6",
-      "caption": "WQGuard 1.3.6 is available.",
-      "date": "2026-11-20T07:45:40Z",
-      "tintColor": "#00C7A5",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WQGuard/images/news.png",
-      "notify": true,
-      "url": "https://github.com/Kianuni/WQGuard/releases/tag/v1.3.6"
     },
     {
       "appID": "org.animeko.animeko",

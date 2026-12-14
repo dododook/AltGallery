@@ -19,11 +19,11 @@
       "tintColor": "#5B8DEF",
       "versions": [
         {
-          "version": "3.0.1",
-          "date": "2026-12-13T06:42:26Z",
-          "localizedDescription": "### 简体中文\n\n#### 新增\n- **锁定壁纸缓存。** 每张壁纸可单独锁定防系统清除，锁定按钮红色、锁定图带红色小锁角标；不锁定只能缓存 6 个，每锁定一个多存一个，最多 12 个全部存入；最多只能解锁 6 个，多了会被系统清除。顶部显示壁纸总数和已锁定／未锁定计数（未锁定达 6 个变红提醒），支持全部锁定／全部解锁。\n- **备份页。** 备份另起底部 tab（壁纸／备份／设置），显示备份总数，支持恢复全部；长按单个备份弹出预览图和恢复按钮，可单独恢复。备份只在第一次读到时保存、之后不再覆盖，壁纸被删备份也保留。\n- **清除后注销提示。** 清除 CarPlay 壁纸缓存完成后，可选择立即注销重载或稍后。\n\n#### 变更\n- **壁纸排版。** 改两列网格，按文件名排序（同名前缀挨着、Light 在 Dark 前），文件名尾部省略；取消点图片替换，改锁定／替换两按钮等宽、正常触发范围、纯文字；清空改为图片左下角 X，仅已替换时显示；「替换已应用」角标不再常驻；文件名下只留尺寸，不再显示缓存文件大小。\n- **备份排序。** 备份同样按文件名排序，Light 在 Dark 前。\n- **提示与指南。** 壁纸页和指南补上下载缓存与锁定规则：看不到壁纸先在 CarPlay 上切换壁纸下载缓存；满 12 个提示自动收起。清除缓存确认弹窗改从清除按钮处弹出。\n- **去掉车辆识别。** 缓存不分车辆，全部一起显示，不再读取配对记录。\n- **文件访问改走 hotd0g。** 全部文件读写统一走 hotd0g，连接改为直接重试各组合、不再先探测。\n- **README 清理。** 删掉旧漏洞相关说明（App Group 签名要求、worse_query 致谢、按车机区分说明）。\n\n### English\n\n#### Added\n- **Lock wallpaper caches.** Each wallpaper can be locked against system cleanup, with a red lock button and a red lock badge on locked previews. Without locking, only 6 wallpaper files are cached; each locked file lets you keep one more, up to all 12. At most 6 can stay unlocked; any more are cleared by the system. The header shows the wallpaper total and locked/unlocked counts (red once 6 are unlocked), with Lock All and Unlock All.\n- **Backups tab.** Backups get their own bottom tab (Wallpapers / Backups / Settings) with a total count and Restore All. Long-press a backup for its preview and a Restore button to restore just that one. A backup is saved only the first time a file is read and never overwritten; backups stay even after their wallpaper is deleted.\n- **Respring prompt after clearing.** After clearing the CarPlay wallpaper cache, choose to respring now or later.\n\n#### Changed\n- **Wallpaper layout.** Two-column grid sorted by filename (same prefix together, Light before Dark) with tail-truncated names. Tapping the image no longer replaces; Lock and Replace are equal-width text buttons with normal hit areas. Clear is an X at the preview's bottom-left, shown only after replacing. The applied badge no longer stays, and only dimensions are shown under the filename, not the cache file size.\n- **Backup sorting.** Backups are also sorted by filename, Light before Dark.\n- **Hints and guide.** The wallpaper tab and guide now explain downloading the cache and the locking rules: switch wallpapers in CarPlay first if none appear; the hint hides once all 12 are cached. The clear-cache confirmation now pops from its button.\n- **Vehicle identification removed.** The cache is not split per vehicle; everything is listed together and pairing records are no longer read.\n- **File access via hotd0g.** All file reads and writes go through hotd0g, and connections retry each combination directly instead of probing first.\n- **README cleanup.** Removed old-exploit notes (App Group signing requirement, worse_query credit, vehicle separation).\n\n### 日本語\n\n#### 追加\n- **壁紙キャッシュのロック。** 各壁紙を個別にロックしてシステムの削除を防げます。ロックボタンは赤色で、ロック済みプレビューには赤い鍵バッジが付きます。ロックしない場合、キャッシュできる壁紙ファイルは6つまでです。1つロックするごとに、もう1つ多く保存でき、最大12個すべて保存できます。ロック解除できるのは最大6つまでで、それ以上はシステムに削除されます。上部に壁紙の総数とロック済み／未ロック数が表示され（未ロックが6つで赤色警告）、すべてロック／すべて解除もできます。\n- **バックアップタブ。** バックアップは下部タブ（壁紙／バックアップ／設定）に独立し、総数表示とすべて復元に対応。バックアップを長押しするとプレビューと復元ボタンが表示され、個別に復元できます。バックアップは最初に読み取ったときだけ保存され、上書きされません。壁紙が削除されてもバックアップは残ります。\n- **クリア後のリスプリング確認。** CarPlay 壁紙キャッシュのクリア後、すぐにリスプリングするか後でにするか選べます。\n\n#### 変更\n- **壁紙レイアウト。** 2列グリッドでファイル名順（同じ接頭辞が並び、Light が Dark の前）、ファイル名は末尾省略。画像タップでの置き換えを廃止し、ロック／置き換えの等幅テキストボタン（通常のタップ範囲）に変更。クリアはプレビュー左下の X で、置き換え後のみ表示。「適用済み」バッジは常駐しなくなり、ファイル名の下には寸法のみ表示します。\n- **バックアップの並び順。** バックアップもファイル名順で、Light が Dark の前です。\n- **ヒントとガイド。** 壁紙タブとガイドにキャッシュのダウンロードとロックのルールを追加：表示されない場合は先に CarPlay で壁紙を切り替えてください。12個そろうとヒントは自動で隠れます。キャッシュクリアの確認はボタンから表示されます。\n- **車載機識別の廃止。** キャッシュは車載機ごとに分かれていないため、すべてまとめて表示し、ペアリング記録は読み取らなくなりました。\n- **ファイルアクセスを hotd0g 経由に。** すべてのファイル読み書きが hotd0g 経由になり、接続は事前探査せず各組み合わせを直接再試行します。\n- **README の整理。** 旧脆弱性に関する記述（App Group 署名要件、worse_query への謝辞、車載機の区別）を削除しました。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.1/CarCanvas-v3.0.1-unsigned.ipa",
-          "size": 853132,
+          "version": "3.0.2",
+          "date": "2026-12-14T02:27:01Z",
+          "localizedDescription": "### 简体中文\n\n#### 新增\n- **沙盒 Token（blobswap）。** 设置里可从剪贴板粘贴并激活 YangJiiii/blobswap（hotd0g 激活助手）的沙盒 Token，激活一次后用任意 Bundle ID 都能运行，无需与签名证书绑定的精确 App ID；可查看当前生效的 Token 路径，也可清除已导入的 Token。入口在设置指南下方。\n\n#### 修复\n- **清除缓存回滚时恢复锁定标记。** 清除失败回滚后，壁纸的锁定状态不再丢失。\n\n#### 变更\n- **致谢增加 YangJiiii / blobswap。**\n\n### English\n\n#### Added\n- **Sandbox Token (blobswap).** Paste and activate a sandbox token from YangJiiii/blobswap (the hotd0g activation helper) in Settings. Activate once and CarCanvas runs with any Bundle ID, no longer tied to the exact App ID in your signing certificate. View the active token paths or clear imported tokens. The entry sits under the guide in Settings.\n\n#### Fixed\n- **Lock flags restored when a cache clear rolls back.** If clearing fails and rolls back, wallpapers no longer lose their locked state.\n\n#### Changed\n- **Credits now include YangJiiii / blobswap.**\n\n### 日本語\n\n#### 追加\n- **サンドボックス Token（blobswap）。** 設定で YangJiiii/blobswap（hotd0g 有効化ヘルパー）のサンドボックス Token をクリップボードから貼り付けて有効化できます。一度有効化すれば、署名証明書に紐づく正確な App ID でなくても、任意の Bundle ID で動作します。有効な Token のパス確認や、インポート済み Token の削除もできます。入口は設定のガイドの下です。\n\n#### 修正\n- **キャッシュクリアのロールバック時にロック状態を復元。** クリアに失敗してロールバックしても、壁紙のロック状態が失われなくなりました。\n\n#### 変更\n- **謝辞に YangJiiii / blobswap を追加。**",
+          "downloadURL": "https://gh-proxy.com/https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.2/CarCanvas-v3.0.2-unsigned.ipa",
+          "size": 864792,
           "minOSVersion": "26.0"
         }
       ]
@@ -32,14 +32,14 @@
   "news": [
     {
       "appID": "com.carcanvas.wq",
-      "title": "CarCanvas 3.0.1 · 13 Dec 2026",
-      "identifier": "CarCanvas-release-v3.0.1",
-      "caption": "CarCanvas 3.0.1 is available.",
-      "date": "2026-12-13T06:42:26Z",
+      "title": "CarCanvas 3.0.2 · 14 Dec 2026",
+      "identifier": "CarCanvas-release-v3.0.2",
+      "caption": "CarCanvas 3.0.2 is available.",
+      "date": "2026-12-14T02:27:01Z",
       "tintColor": "#5B8DEF",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CarCanvas/images/news.png",
       "notify": true,
-      "url": "https://github.com/LinkPass888/CarCanvas/releases/tag/v3.0.1"
+      "url": "https://github.com/LinkPass888/CarCanvas/releases/tag/v3.0.2"
     }
   ]
 }

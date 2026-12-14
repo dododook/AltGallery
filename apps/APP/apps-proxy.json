@@ -25,7 +25,7 @@
           "date": "2026-12-14T01:11:36Z",
           "localizedDescription": "```js\r\n\r\n1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\r\n2.修改：一些细节\r\n\r\n```",
           "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
-          "size": 74832003,
+          "size": 74832004,
           "minOSVersion": "17.4"
         }
       ]
