@@ -302,11 +302,11 @@
       "tintColor": "#5394F7",
       "versions": [
         {
-          "version": "3.1.5",
-          "date": "2026-12-13T16:32:23Z",
-          "localizedDescription": "```js\r\n\r\n1.改进：下载页-下载任务卡片-关于脱壳内容\r\n2.修复：改动一点代码，解决一下修改导致的bug\r\n\r\n```",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
-          "size": 74804412,
+          "version": "3.1.6",
+          "date": "2026-12-14T01:11:36Z",
+          "localizedDescription": "```js\r\n\r\n1.改进：缓存预热（cache prewarming）下载任务-加载初始时间\r\n2.修改：一些细节\r\n\r\n```",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.6/APP_3.1.6.ipa",
+          "size": 74832003,
           "minOSVersion": "17.4"
         }
       ]
@@ -1292,6 +1292,25 @@
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
           "size": 8061957,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "HotBox",
+      "bundleIdentifier": "com.xiaobai.hotbox",
+      "developerName": "xiaobai",
+      "subtitle": "原生 SwiftUI 应用",
+      "localizedDescription": "HotBox，原生 SwiftUI 应用。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HotBox/icon.png",
+      "tintColor": "#F04020",
+      "versions": [
+        {
+          "version": "1.4.23",
+          "date": "2026-12-14T01:20:35Z",
+          "localizedDescription": "HotBox 1.4.23 unsigned iOS IPA (com.xiaobai.hotbox).",
+          "downloadURL": "https://github.com/dododook/my-ipas/releases/download/HotBox-1.4.23/HotBox_1.4.23.ipa",
+          "size": 3032194,
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -3670,6 +3689,28 @@
   ],
   "news": [
     {
+      "appID": "com.xiaobai.hotbox",
+      "title": "HotBox 1.4.23 · 14 Dec 2026",
+      "identifier": "HotBox-release-HotBox-1.4.23",
+      "caption": "HotBox 1.4.23 is available.",
+      "date": "2026-12-14T01:20:35Z",
+      "tintColor": "#F04020",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HotBox/images/news.png",
+      "notify": true,
+      "url": "https://github.com/dododook/my-ipas/releases/tag/HotBox-1.4.23"
+    },
+    {
+      "appID": "com.pxx917144686.App",
+      "title": "APP 3.1.6 · 14 Dec 2026",
+      "identifier": "APP-release-3.1.6",
+      "caption": "APP 3.1.6 is available.",
+      "date": "2026-12-14T01:11:36Z",
+      "tintColor": "#5394F7",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.1.6"
+    },
+    {
       "appID": "com.substore.app",
       "title": "Sub-Store 1.0 · 14 Dec 2026",
       "identifier": "Sub-Store-release-Sub-Store-1.0",
@@ -3734,17 +3775,6 @@
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WQFiles/images/news.png",
       "notify": true,
       "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.71"
-    },
-    {
-      "appID": "com.pxx917144686.App",
-      "title": "APP 3.1.5 · 13 Dec 2026",
-      "identifier": "APP-release-3.1.5",
-      "caption": "APP 3.1.5 is available.",
-      "date": "2026-12-13T16:32:23Z",
-      "tintColor": "#5394F7",
-      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.1.5"
     },
     {
       "appID": "io.nekohasekai.screensharing",

@@ -1,0 +1,42 @@
+{
+  "name": "HotBox",
+  "subtitle": "HotBox AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for HotBox",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HotBox/icon.png",
+  "website": "https://github.com/dododook/my-ipas/releases/tag/HotBox-1.4.23",
+  "tintColor": "#6B4CDE",
+  "apps": [
+    {
+      "name": "HotBox",
+      "bundleIdentifier": "com.xiaobai.hotbox",
+      "developerName": "xiaobai",
+      "subtitle": "原生 SwiftUI 应用",
+      "localizedDescription": "HotBox，原生 SwiftUI 应用。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HotBox/icon.png",
+      "tintColor": "#F04020",
+      "versions": [
+        {
+          "version": "1.4.23",
+          "date": "2026-12-14T01:20:35Z",
+          "localizedDescription": "HotBox 1.4.23 unsigned iOS IPA (com.xiaobai.hotbox).",
+          "downloadURL": "https://github.com/dododook/my-ipas/releases/download/HotBox-1.4.23/HotBox_1.4.23.ipa",
+          "size": 3032194,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.xiaobai.hotbox",
+      "title": "HotBox 1.4.23 · 14 Dec 2026",
+      "identifier": "HotBox-release-HotBox-1.4.23",
+      "caption": "HotBox 1.4.23 is available.",
+      "date": "2026-12-14T01:20:35Z",
+      "tintColor": "#F04020",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HotBox/images/news.png",
+      "notify": true,
+      "url": "https://github.com/dododook/my-ipas/releases/tag/HotBox-1.4.23"
+    }
+  ]
+}
