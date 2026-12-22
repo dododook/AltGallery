@@ -25,12 +25,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.30",
-          "buildVersion": "31",
-          "date": "2026-12-14T08:49:56Z",
-          "localizedDescription": "### 更新内容\n\n- **iOS 26 / 27 原生大液态玻璃底栏体验修复（iOS）**：\n  - 修复进入详情页/播放器/设置等二级页面时原生底部导航栏不隐藏的问题（移除根视图强制 `.visible` 并新增 UIKit `HideBottomBarHelper` 同步 `hidesBottomBarWhenPushed`）。\n  - 首页新增 `HomeTabBarScrollBinder`，将当前可见片源页的纵向 `UIScrollView` 绑定为 `contentScrollView(for: .bottom)`，使首页下滑同样触发系统原生 `.tabBarMinimizeBehavior(.onScrollDown)` 自动收起底栏。\n  - 在液态玻璃模式下关闭顶部 `AmbientGlow` 扩散光晕，消除顶部色雾干扰。\n- **三端全套图文 + 内嵌点击播放视频/音频播放器**：\n  - 详情页 `blocks` 自动合并连续同封面多线路视频块（如 HLS / H265 / MP4）为单个带线路切换的 16:9 内嵌播放器，默认展示封面、点击封面后原地起播，支持播放/暂停、进度条拖动、静音、切换线路与一键全屏衔接（iOS 接入 `LocalHLSProxy` 修复 HLS/Referer 播放；Android 使用 Media3 `ExoPlayer`；Desktop 使用 `media_kit` + 本地 `ProxyServer`）。\n  - 三端同步新增 `audio` 音频块原地播放条，多图预览灯箱升级为可左右滑动的图集浏览并展示页码。\n- **预约剧云端书架同步与上线本地提醒（三端 + 红果插件 v2.0.23）**：\n  - 红果插件 `v2.0.23` 透出 `releaseTime`（预计上线时间戳）并为榜单请求新增四节点自动容错轮换。\n  - 三端详情页自动识别未上线预约剧，将主按钮切换为「预约 · 预计 X 月 X 日上线 / 已预约」，点击同步至官方云端书架；iOS 端新增 `UpcomingNotifier` 基于本地日历通知在上线当日自动提醒（无需推送证书，自签版 100% 可用）。\n\n---\n- **iOS**：包内版本 1.0.30 build 31（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.30-android（versionCode 130）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f44a063affe22f7e3414504818e378f9efbf94c6\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49240923629",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.30-release/STV-1.0.30b31-unsigned.ipa",
-          "size": 61753884,
+          "version": "1.0.37",
+          "buildVersion": "38",
+          "date": "2026-12-20T19:11:12Z",
+          "localizedDescription": "### 更新内容\n\n- **新增 RSS 阅读与工具平台能力（Android / PC Desktop）**：\n  - 支持订阅 RSS / Atom 源、导入导出 OPML 及 `idj1` 阅读插件，提供分组筛选、未读/星标/稍后阅读状态管理、全文正文提取与跨端同步。\n  - 新增工具库、工具市场与结构化组件引擎，支持 JSON/HTML Recipe 配方工具、原生多步工具、流式输出与受控网页工具，并补齐桌面端 Atom 自闭合标签解析、全量标记已读及跳转深度/超时网络安全策略。\n- **Android 核心能力与体验升级**：\n  - 新增外观三档主题（跟随系统 / 浅色 / 深色）、成人频道/漫画/黄果细粒度门控与片源设备鉴权锁、漫画双指缩放与离线缓存、小说 TTS 朗读与自定义字体下载、长视频下集预取、插件权限变更提示与完整性校验、无障碍标签支持。\n  - 完整保留 Telegram / TDLib 频道能力，修复「继续观看 · 全部」入口失效、7 标签底栏间距、封面加载失败兜底占位与 WebDAV 副标题换行等细节问题。\n- **iOS 体验与稳定性修复**：\n  - 支持本地批量多选导入 `.idjplugin` / `.m3u` 插件（自动按插件 ID 去重取新版本并隔离坏文件）（#152）。\n  - 修复红果云端收藏在本地清空后手动同步无法恢复的问题，并在收藏页补齐自动同步与下拉强制刷新（#131）。\n  - 优化 Telegram 频道编辑排序模式并新增一键置顶，解决长列表拖动卡顿（#141）。\n  - 包含此前合入的 iOS 外挂字幕挂载（#148）、HLS 内嵌 `data:` 子清单与快进取消上游下载（#149）以及搜索栏失焦与转场修复（#144 / #146）。\n- **桌面端播放体验升级**：\n  - 新增「桌面全屏（保留系统任务栏）」模式（快捷键 `W` / `Esc` 或工具栏按钮切换，退出自动恢复原最大化状态）（#142），并在沉浸全屏顶栏补齐切季入口（#133）。\n\n---\n- **iOS**：包内版本 1.0.37 build 38（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.37-android（versionCode 137）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：f5ebe115758bd78c87caee4da7492dc759cf4ab9\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/50663515291",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa",
+          "size": 55802529,
           "minOSVersion": "16.0"
         }
       ]
@@ -39,14 +39,14 @@
   "news": [
     {
       "appID": "com.local.STV",
-      "title": "i短剧 1.0.30 · 14 Dec 2026",
-      "identifier": "i短剧-release-v1.0.30-release",
-      "caption": "i短剧 1.0.30 is available.",
-      "date": "2026-12-14T08:49:56Z",
+      "title": "i短剧 1.0.37 · 20 Dec 2026",
+      "identifier": "i短剧-release-v1.0.37-release",
+      "caption": "i短剧 1.0.37 is available.",
+      "date": "2026-12-20T19:11:12Z",
       "tintColor": "#F05060",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDuanJu/images/news.webp",
       "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.30-release"
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.37-release"
     }
   ]
 }

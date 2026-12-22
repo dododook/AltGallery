@@ -21,11 +21,11 @@
       "tintColor": "#0084ff",
       "versions": [
         {
-          "version": "0.10.1",
-          "date": "2026-11-25T07:00:41Z",
-          "localizedDescription": "uiux小调整；安卓低版本登录修复与性能优化；安卓14+预测性返回（可关闭）；ios 换 xcode27 打包。\r\n\r\n### What's Changed\r\n\r\n* Android 单栏预测性返回与设备圆角（v0.10.1） by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/212\r\n* fix(android): 修复回答横滑误返回，让预览从起手侧露出 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/218\r\n* 增加可切换的信息流性能模式，并记录 Android 8.1 实测 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/223\r\n* 修复 Windows 本地 Release 包冷启动时的 Sentry 模块缺失 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/220\r\n* 修复 Android 8 平板冷启动后无法恢复登录的问题 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/221\r\n* 修复 Android 8 登录恢复，优化正文加载与信息流滚动 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/222\r\n* 固定「最近发布」顶栏并简化翻页控件 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/224\r\n* 统一自绘顶栏返回按钮，补齐文章和游客预览的返回入口 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/225\r\n* 调整回答详情顶栏显隐，增加滚动条越界压缩效果 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/226\r\n* 支持整张底部面板下拉关闭，优化弹出动效 by @huamurui in https://github.com/huamurui/zhihu-minus-minus/pull/227\r\n\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.0...v0.10.1",
-          "downloadURL": "https://gh-proxy.com/https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
-          "size": 14916202,
+          "version": "0.10.3",
+          "date": "2026-12-16T15:01:43Z",
+          "localizedDescription": "✨ 新增\r\n\r\n- 设置中新增「知乎网页版」，支持在应用内浏览知乎，并拦截外部应用跳转。\r\n\r\n🔧 优化与修复\r\n\r\n- 优化 iOS 底部导航栏交互，回滚时自动展开，避免横向翻页误触发。\r\n- 补充 iOS 点击首页标签刷新时的触感反馈。\r\n- 优化回答预览加载失败时的错误提示，方便排查代理及去广告规则导致的问题。\r\n- 修复话题「精华」和「等待回答」列表加载异常。\r\n- 修复 Android 打开知乎网页版时可能出现的闪退。\r\n- 更新部分依赖及 README，补充更多界面截图。\r\n- 正文图片加载失败后自动重试一次，仍然失败时可点击占位图重新加载。\r\n\r\n❤️ 感谢贡献\r\n\r\n感谢 @hhh2210、@NobetaSena 的贡献！\r\n\r\n完整更新记录：v0.10.2...v0.10.3\r\n\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.2...v0.10.3",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+          "size": 15361147,
           "minOSVersion": "15.1"
         }
       ]
@@ -34,14 +34,14 @@
   "news": [
     {
       "appID": "com.huamu013.ZhihuMinusMinus",
-      "title": "ZhihuMinusMinus 0.10.1 · 25 Nov 2026",
-      "identifier": "ZhihuMinusMinus-release-v0.10.1",
-      "caption": "ZhihuMinusMinus 0.10.1 is available.",
-      "date": "2026-11-25T07:00:41Z",
+      "title": "ZhihuMinusMinus 0.10.3 · 16 Dec 2026",
+      "identifier": "ZhihuMinusMinus-release-v0.10.3",
+      "caption": "ZhihuMinusMinus 0.10.3 is available.",
+      "date": "2026-12-16T15:01:43Z",
       "tintColor": "#0084ff",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/images/news.png",
       "notify": true,
-      "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.1"
+      "url": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.3"
     }
   ]
 }

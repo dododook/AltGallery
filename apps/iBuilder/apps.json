@@ -21,11 +21,11 @@
       "tintColor": "#EFB15A",
       "versions": [
         {
-          "version": "0.2.2",
-          "date": "2026-12-12T01:52:41Z",
-          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n> [!IMPORTANT]\n> **New engine and shader chain `1c374d88f11f`** (engine rebased on NX2Apple main): games built with 0.2.1 **must be rebuilt**.\n\n**Engine**\n- Engine patches rebased on NX2Apple main; Rust stage 3 shader chain and SPIRV-Cross ported to it.\n- Mario Kart World: no crash and no 20 s hang on quit.\n- Capture button takes a screenshot; many race and leak fixes (PSO, teardown, pads, LDN, nsz/romfs).\n\n**Games**\n- Naruto Shippuden: Ultimate Ninja Storm 4 EU (`01006CF00CF60000`) profile; the OpenGL library is built at stage 3, so one launch is enough.\n- Each game's OpenGL capture table is now bundled (OpenGL capture was off on iPhone for every game).\n- An empty provisional PSO seed list is replaced by the official one, and the app's own shader packs are no longer mistaken for an exported game on iOS (fewer first-play stutters).\n\n**App**\n- Touch layout editor in Game settings (move and resize each group, per game or for all).\n- Saves: import a JKSV save from the game page, also for a game never launched.\n- \"Send logs\" (was \"Send AIR report\"): the whole scrubbed logs zip is attached.\n- Controls, display, HDR and game language rows shown only for the games that offer them.\n- Errors say why instead of failing silently (NAS, saves, `.p12`, notifications, deletes, sources).\n- NAS redownload for built games whose local file is missing; SFTP / Files folders read two levels deep.\n\n**Fixes** from several bug-hunt passes across pipeline, VFS, shader, SFTP, LAN, OTA, signing, CLI and scripts (see #40).\n\n**Known limits**\n- This IPA was built on the maintainer's Mac (Xcode 27) from `main` and the pinned engine inputs: the GitHub build job does not compile the app with the runner's Xcode 26.6 yet.\n- Nothing in this release has been played on an iPhone from this exact build before publishing.",
-          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.2/iBuilder-0.2.2.ipa",
-          "size": 82491718,
+          "version": "0.2.6",
+          "date": "2026-12-18T12:34:56Z",
+          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n**New**\n- **Every version of a game on your NAS**: when a NAS holds several files of the same game (for example v0 and v1.4.1), the Library shows each one with its version. Before, only the first was shown, and picking the game could silently download the older file.\n- **Logs for early game crashes**: during the first 60 seconds of a game, the engine writes more details to the logs, to find why a game stops at startup.\n\n**Fixed**\n- **Games short of memory space on iOS (#56)**: a game that runs out of addresses keeps the memory region it really uses, and a very large shader image (over 4 GB, seen with Resident Evil 4) leaves room for the game's own memory. Ordinary games load as before.\n- **Missing shapes in some games**: a kind of polygon drawing (NVN type 9, seen with Pokémon Scarlet) is now drawn, and a time zone call no longer fills the log.\n\n**Do I have to rebuild my games?**\n- **From 0.2.3, 0.2.4 or 0.2.5**: no, a game already built should still start. The shader chain is the same (`802d58183c87`).\n- **Games exported as their own app**: export and install them again to get the fixes. They carry their own copy of the code.\n- **From 0.2.2 or older**: yes, once. Saves are kept.\n\nInstall it **over the current app, without deleting it**: deleting the app would also erase your games and saves.\n\n**Known limits**\n- Super Mario Odyssey (v0 and v1.4.1) was confirmed on an iPhone 15 Pro with a test build of the same engine. The Resident Evil 4 and Pokémon Scarlet fixes were tested on the Mac, not yet confirmed on a physical iPhone or iPad.\n- The first launch right after building a large game can stop with a memory error when the app runs without extended memory (for example in LiveContainer): close and reopen the app, then play.\n- This IPA was built on the maintainer's Mac (Xcode 27): the GitHub build job does not compile the app with the runner's Xcode 26.6 yet.\n\nAll the changes: #57.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa",
+          "size": 112614912,
           "minOSVersion": "26.0"
         }
       ]
@@ -34,14 +34,14 @@
   "news": [
     {
       "appID": "dev.ibuilder.app",
-      "title": "iBuilder 0.2.2 · 12 Dec 2026",
-      "identifier": "iBuilder-release-v0.2.2",
-      "caption": "iBuilder 0.2.2 is available.",
-      "date": "2026-12-12T01:52:41Z",
+      "title": "iBuilder 0.2.6 · 18 Dec 2026",
+      "identifier": "iBuilder-release-v0.2.6",
+      "caption": "iBuilder 0.2.6 is available.",
+      "date": "2026-12-18T12:34:56Z",
       "tintColor": "#EFB15A",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iBuilder/images/news.webp",
       "notify": true,
-      "url": "https://github.com/Absenti/iBuilder/releases/tag/v0.2.2"
+      "url": "https://github.com/Absenti/iBuilder/releases/tag/v0.2.6"
     }
   ]
 }

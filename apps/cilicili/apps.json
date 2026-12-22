@@ -21,11 +21,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.1.1",
-          "date": "2026-12-11T18:24:12Z",
-          "localizedDescription": "## v2.1.1 更新说明（Build 823）\n\n本版本在 `v2.1`（Build `797`）基础上累计推进 **25** 个提交，带来 **投屏与画面显示控制**、**视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 边缘效果恢复**、**四套自动深浅/着色应用图标家族与空间优化瘦身**，以及 **「我的 → 关于」Apple Design 图标精修**。\n\n---\n\n### 一、投屏与画面显示控制\n- **全屏沉浸式投屏控制台（AirPlay / DLNA）**：\n  - 全新设计 `overFullScreen` 独立投屏控制页，支持自适应纯色浅/深色表面与层次过渡阴影，进入投屏自动暂停本地播放并在原位展示 16:9 投屏占位卡片，退出投屏页面自动停止 DLNA 或回收 AirPlay 视频并带侧滑误触防护。\n  - 默认启用 AirPlay 直连流传输，支持全路径清晰度切换、DLNA 单集循环、无障碍对比度增强与 iPad 弹窗适配，并在锁屏状态下提供 AirPlay 状态保护。\n- **播放器画面比例、镜像与全屏锁屏**：\n  - 新增画幅填充/适应模式切换、水平镜像翻转与全屏方向锁屏开关；横屏进入投屏支持平滑返回竖屏并优化投屏按钮圆形锐度与图标光学居中。\n\n---\n\n### 二、视频页暂停态 120Hz 滑动流畅度与原生 `.hard` 恢复\n- **无缝嵌套滚动接力与 120Hz 零掉帧**：\n  - 重构视频详情页暂停收起态的嵌套滚动接力逻辑，改用纯 UIKit 透明折叠顶栏与弹性吸附（spring snap），消除暂停收起滚动时的帧率抖动。\n- **恢复原生 `.hard` 顶部滚动边缘效果与外观隔离**：\n  - 精确恢复暂停收起态顶部 `topEdgeEffect.style = .hard`，并保持浅/深色外观与系统状态栏文字严格隔离，透明玻璃按钮与标题在明暗模式下均清晰无黑块。\n\n---\n\n### 三、四套自动深浅/着色应用图标家族与空间优化瘦身\n- **四套全自动适配图标家族**：\n  - 完整内置 4 套自动跟随系统浅色、深色与主屏着色（Tinted）模式切换的应用图标：**经典精修（默认）**、**液态播放**、**灵动萌颜** 与 **怀旧原版**，支持自动兼容迁移旧版图标偏好。\n  - 在「我的 → 显示与界面 → 应用图标」提供简洁的四格圆角实时预览选择器（无冗余文字标题，随明暗模式实时切换缩略图，完整保留无障碍标签、选中态语义与 44pt+ 触控热区）。\n- **方案 A 图标瘦身与 `actool --optimization space` 空间优化**：\n  - 对 4 套共 12 张 1024×1024 应用图标 PNG 执行保边去噪与自适应最优调色板量化（保持 sRGB、无 Alpha、平均 PSNR `40.90 dB`、渐变顺滑无色带），并在 Debug/Release 构建中启用 `ASSETCATALOG_COMPILER_OPTIMIZATION = space;`。\n  - `Assets.car` 由 `22.15 MiB` 压至 **`4.10 MiB`**（zip 压缩后 `3.95 MiB`），未签名 Release IPA 整包体积由 `39.75 MiB` 降至 **`21.80 MiB`**（较 `v2.1` 的 `28.21 MiB` 再减 `6.41 MiB`）。\n\n---\n\n### 四、「我的 → 关于」Apple Design 图标精修\n- 抽离并全页统一 `28×28 pt` 连续圆角图标徽章组件（`SettingsRowIconBadge`），使「关于」区域 4 项与上方设置分组标题左缘精确对齐。\n- 按克制语义配色升级 4 项图标：**版本**（`info.circle.fill` · `.secondary`，有更新态保持色彩稳定）、**检查更新**（`arrow.down.circle.fill` · `.blue`）、**启动时自动检查更新**（`arrow.clockwise.circle.fill` · `.indigo`，替换原 `sparkles`）、**项目地址**（`chevron.left.forwardslash.chevron.right` · `.secondary`，消除重复外链箭头，保留单击打开与长按复制反馈）。\n\n---\n\n### 五、产物校验信息\n- **对应提交**：`f9a76e51`（`main` 分支，`v2.1..HEAD` 共 `25` 个提交）\n- **应用版本**：`2.1.1`（Build `823`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**：`bili-release-unsigned.ipa`（**`21.80 MiB`** / `22,859,361` bytes；Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **完整源码归档**：`cilicili-v2.1.1-source.zip`（**`17.67 MiB`** / `18,530,169` bytes；基于标签 `v2.1.1` / `f9a76e51` 由 `git archive` 生成，不含签名凭据、构建缓存与 `.git`）\n- **SHA-256 校验值**：\n```text\nffcdabf5d3b1b0b319f343ffffb97dc4761e33d617c6059bf49e883f8aed34ec  bili-release-unsigned.ipa\n19d15d5b2e9d7c765f52980883775908a0b8da48365f1d6a523d4661277aca45  cilicili-v2.1.1-source.zip\n```",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.1.1/bili-release-unsigned.ipa",
-          "size": 22859361,
+          "version": "2.2.3",
+          "date": "2026-12-18T13:23:52Z",
+          "localizedDescription": "## v2.2.3 更新说明（Build 1040）\n\n本版本在 `v2.2.2`（Build `1023`）基础上聚焦 **点播与直播全链路加载提速**、**合集/分P/番剧选集 Apple HIG 升级与观看记录番剧链路修复**、**个人空间「投稿」分类查看** 以及 **每日必看性能与体验精修**，累计合入 Build `1024`–`1040` 共 17 个迭代构建。\n\n---\n\n### 一、点播与直播全链路加载提速\n\n- **直播间首帧加速（核心提速三件套 + fMP4 本地预取代理）**：\n  - 新增 `LiveHLSLocalPrefetchProxy` 本地回环 fMP4 预取代理与多节点熔断追踪（`LiveHLSNodeHealthTracker`）。\n  - 探活（`LiveStreamCandidateFastProber`）与本地预取代理共享持久化 `URLSession` 连接池（`URLSessionLiveHLSFetcher.shared`），消除重复 DNS + TCP + TLS 冷握手。\n  - 探活胜出后**零丢弃复用 `.m3u8` 播放列表**，并在点击进入直播间的过渡动画期提前并发预取 `EXT-X-MAP`（`init.mp4`）与末尾 3 个 `.m4s` 分片；`AVPlayer` 首帧请求直接从内存 `<1ms` 秒回。\n  - 直播取流 `fetchLiveStreamInfo` 升级为 `web` -> `android` 错峰对冲策略，保留 HEVC 线路并降低弱网并发竞争。\n- **点播代理与多阶段调度升级**：\n  - 新增代理层中途假死断点续传、全周期 Deadline 对冲、三级优先级调度队列与按需多节点分块并行下载，明显改善拖动与弱网起播体验。\n\n---\n\n### 二、选集体验升级与观看记录番剧链路修复\n\n- **合集 / 分P / 番剧选集 Apple HIG 重构**：\n  - 详情页选集入口卡升级为双行卡片：首行展示真实合集名与 WCAG 达标进度徽章，次行支持「上一集 / 下一集」快捷切换。\n  - 选集弹窗新增多章节横向切换胶囊、顶部单行无标题 Liquid Glass 搜索栏（与关闭、`定位当前`、`正/倒序` 同行排布）、单色「定位当前」按钮以及封面底部 3pt 本机已看进度条。\n- **观看记录打开番剧完整修复**：\n  - 通过 `/x/web-interface/view` 返回的 `redirect_url`（`/bangumi/play/ep...`）自动还原 PGC 身份，并避免将普通合集顶层 `season_id` 误判为番剧；详情升级为 PGC 后即时取消无效推荐加载并切换为番剧分集区。\n  - 番剧进度上报升级为 `type=4` 并附带 `epid` / `sid`；同时引入老观看记录标签/官方账号预判与本机 `bvid -> PGC` 持久缓存，实现从观看记录打开已看番剧 **0ms 首帧即展示紧凑「分集」占位卡片**，消除普通投稿相关推荐闪烁与「暂无相关推荐」。\n\n---\n\n### 三、个人空间与每日必看优化\n\n- **个人空间「投稿」分类查看与底栏修复**：\n  - 支持在 UP 主空间「投稿」Tab 下按 **视频 / 充电专属 / 图文 / 合集 / 系列** 分类筛选浏览，支持充电专属角标叠加、独立分页排序与直达原生图文阅读页。\n  - 修复个人空间底部工具栏分段切换器溢出折叠为更多按钮的问题。\n- **每日必看性能根治与双页重构**：\n  - 根治「我的标签画像」与「每周观看周报」因高频同步磁盘 JSON 解码导致的卡顿（引入内存缓存 + 后台防抖落盘 + 异步快照），并完成 Apple HIG 双页布局重构。\n  - 移除每日必看定时提醒功能及历史提醒配置。\n\n---\n\n### 四、播放器交互与设置备份修复\n\n- **长按一键三连同步**：长按点赞触发一键三连后，再点击收藏按钮拉起收藏夹弹窗可正确同步最新收藏状态。\n- **横屏全屏隐藏系统音量条**：将未裁剪的 `MPVolumeView` 锚定到窗口，彻底隐藏横屏全屏上下滑调节音量时弹出的系统音量 HUD。\n- **设置备份导入导出修复**：修复导出 JSON 备份文件在 iOS 系统文件管理器中无法选中的问题，新增 UIKit `asCopy` 选择器、本地备份目录管理与剪贴板恢复支持。\n\n---\n\n### 五、产物校验信息\n\n- **对应提交**：`3c0907b2`（`main` 分支，标签 `v2.2.3`）\n- **应用版本**：`2.2.3`（Build `1040`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**：`bili-release-unsigned.ipa`（`24.15 MiB` / `25,320,689` bytes；Bundle ID：`com.rayc.cilicili`，已校验无 `_CodeSignature` 与 `embedded.mobileprovision`，可供自签工具重签安装）\n- **完整源码归档**：`cilicili-v2.2.3-source.zip`（`18.11 MiB` / `18,987,194` bytes；基于标签 `v2.2.3` / `3c0907b2` 由 `git archive` 生成，不含签名凭据、构建缓存与 `.git`）\n- **SHA-256 校验值**：\n\n```text\n482b62ebe6569c1cba7b6ac7633729d641bce306ae8a77e8f9dbd914ea6cff86  bili-release-unsigned.ipa\nd20c619833b5bf7e1200612d7f7d4ef6a39d68167b229757936fe2ed04ea65db  cilicili-v2.2.3-source.zip\n```",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.3/bili-release-unsigned.ipa",
+          "size": 25320689,
           "minOSVersion": "26.1"
         }
       ]
@@ -34,14 +34,14 @@
   "news": [
     {
       "appID": "com.rayc.cilicili",
-      "title": "cilicili 2.1.1 · 11 Dec 2026",
-      "identifier": "cilicili-release-v2.1.1",
-      "caption": "cilicili 2.1.1 is available.",
-      "date": "2026-12-11T18:24:12Z",
+      "title": "cilicili 2.2.3 · 18 Dec 2026",
+      "identifier": "cilicili-release-v2.2.3",
+      "caption": "cilicili 2.2.3 is available.",
+      "date": "2026-12-18T13:23:52Z",
       "tintColor": "#F06090",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/cilicili/images/news.webp",
       "notify": true,
-      "url": "https://github.com/Rone89/cilicili/releases/tag/v2.1.1"
+      "url": "https://github.com/Rone89/cilicili/releases/tag/v2.2.3"
     }
   ]
 }

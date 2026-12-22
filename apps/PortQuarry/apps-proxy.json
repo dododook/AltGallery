@@ -20,11 +20,11 @@
       "tintColor": "#70C0F0",
       "versions": [
         {
-          "version": "0.6.8",
-          "date": "2026-12-13T17:37:48Z",
-          "localizedDescription": "Fixes two Settings bugs reported in the Telegram group. Thanks to Moves.!\n\n- **Settings > General > About opens.** It used to freeze: it waited forever for a network-interface readiness key that iOS publishes once its interfaces are named. PortQuarry now provides it from the start.\n- **Setting the date and time by hand.** Changing them in Settings > General > Date & Time crashed Settings. iOS 6 now keeps its own clock: an offset from the real time, saved with its data and followed by the status bar, apps and timers, so a game that needs another date (for example 2013) can have it. Your phone's or computer's own clock is never changed. Turn **Set Automatically** back on to return to the real time.\n\nChecked: `make test`; the new `make settings-smoke` (About opens; changing the year and hour moves the guest clock and status bar; Set Automatically clears it); `make network-status-smoke` and `make region-smoke`; on an iPhone 11 (iOS 26) About opened and the year could be changed without a crash.\n\nNo Apple firmware is included. SHA-256 sums are in `PortQuarry-0.6.8-SHA256SUMS.txt`.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.6.8/PortQuarry-0.6.8-iOS-arm64-unsigned.ipa",
-          "size": 3404349,
+          "version": "0.8.2",
+          "date": "2026-12-21T23:04:40Z",
+          "localizedDescription": "## Changes\n\n- Minecraft PE now tracks the movement and camera fingers separately. A move on the direction pad no longer starts a wait for the first camera move in the same frame. Slow camera pans can still stutter. [#100](https://github.com/atomsprout/portquarry/issues/100)\n- The ARM interpreter uses faster paths for common function returns, bit operations and SIMD instructions.\n- OpenGL ES resolves two frequently used drawing functions once per graphics library. It still reads updated vertex and color data on each draw.\n\n## Compatibility\n\nTested on iPhone 14 and Pixel 10 Pro. These changes do not guarantee 60 FPS in every game. Angry Birds Rio 2.6.1 can still slow down in levels. Shadow Fight 2 1.9.21 can still show error 576 on restart. Keep your save and avoid reinstalling.\n\n## Downloads\n\n- Android arm64 APK signed with the project release key\n- Unsigned iOS arm64 IPA for signing with your own profile\n- SHA-256 checksums for both files\n\nNo system firmware is bundled.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/atomsprout/portquarry/releases/download/v0.8.2/PortQuarry-0.8.2-iOS-arm64-unsigned.ipa",
+          "size": 3529916,
           "minOSVersion": "17.0"
         }
       ]
@@ -33,14 +33,14 @@
   "news": [
     {
       "appID": "dev.portquarry.ios",
-      "title": "PortQuarry 0.6.8 · 13 Dec 2026",
-      "identifier": "PortQuarry-release-v0.6.8",
-      "caption": "PortQuarry 0.6.8 is available.",
-      "date": "2026-12-13T17:37:48Z",
+      "title": "PortQuarry 0.8.2 · 21 Dec 2026",
+      "identifier": "PortQuarry-release-v0.8.2",
+      "caption": "PortQuarry 0.8.2 is available.",
+      "date": "2026-12-21T23:04:40Z",
       "tintColor": "#70C0F0",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/news.png",
       "notify": true,
-      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.6.8"
+      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.8.2"
     }
   ]
 }

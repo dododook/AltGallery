@@ -21,11 +21,11 @@
       "tintColor": "#F0E0D0",
       "versions": [
         {
-          "version": "1.5.29",
-          "date": "2026-12-03T00:07:41Z",
-          "localizedDescription": "- 新增消息中心\r\n- 新增显示未识别剧集的功能\r\n- 新增番剧纠错功能\r\n- 新增网络图片缓存功能\r\n- 新增缓存清理功能\r\n- 观看记录页面新增搜索功能\r\n- 观看记录页面新增云端/本地/画廊(本地)\r\n- 安卓平台新增帧率设置功能\r\n- 优化性能\r\n- 优化错误页UI\r\n- 修复退出播放页面时系统媒体控制器不消失的问题\r\n- 修复安卓平台应用内更新没有存储权限的问题\r\n- 尝试修复平板会变成TV模式的问题",
-          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.29/anich-ios-no_sign-1.5.29.ipa",
-          "size": 41583725,
+          "version": "1.5.32",
+          "date": "2026-12-19T13:42:45Z",
+          "localizedDescription": "- 新增热度、评分排序\r\n- 新增季度筛选\r\n- 新增最近更新加载更多功能\r\n- 修复共享元素过渡动画异常的问题\r\n- 修复弹弹PLAY弹幕获取失败的问题\r\n- 重构反馈功能\r\n- 适配应用协议\r\n~~~\r\nanich://bangumi/32186\r\nanich://b/32186\r\nanich://play/32186/1\r\nanich://search/进击的巨人\r\nanich://site/bgm/454684\r\nanich://open?site=tmdb&id=224207\r\nani://b/32186\r\nanime://b/32186\r\nac://b/32186\r\nch://b/32186\r\n~~~",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+          "size": 41738581,
           "minOSVersion": "12.0"
         }
       ]
@@ -34,14 +34,14 @@
   "news": [
     {
       "appID": "app.anich",
-      "title": "AniCh 1.5.29 · 03 Dec 2026",
-      "identifier": "AniCh-release-1.5.29",
-      "caption": "AniCh 1.5.29 is available.",
-      "date": "2026-12-03T00:07:41Z",
+      "title": "AniCh 1.5.32 · 19 Dec 2026",
+      "identifier": "AniCh-release-1.5.32",
+      "caption": "AniCh 1.5.32 is available.",
+      "date": "2026-12-19T13:42:45Z",
       "tintColor": "#F0E0D0",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AniCh/images/news.png",
       "notify": true,
-      "url": "https://github.com/Sle2p/AniCh/releases/tag/1.5.29"
+      "url": "https://github.com/Sle2p/AniCh/releases/tag/1.5.32"
     }
   ]
 }
