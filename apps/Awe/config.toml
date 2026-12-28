@@ -1,0 +1,38 @@
+# altgen config for the Awe AltStore source.
+# IPA from GitHub Releases: Awe.ipa (unversioned filename).
+# Run: uvx altgen -c config.toml
+
+[github]
+repo = "huami1314/Awe"
+
+[source]
+name = "Awe"
+subtitle = "Awe AltStore source by AltGallery & altgen"
+description = "Auto-updated AltStore source for Awe"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Awe/icon.png"
+website = "https://github.com/huami1314/Awe"
+tint_color = "#FE2C55"
+
+[app]
+name = "Awe"
+bundle_identifier = "com.huami.awe"
+developer_name = "huami1314"
+subtitle = "第三方抖音客户端，适配 iPhone Duo"
+description = "第三方抖音客户端，适配 iPhone Duo 与普通 iPhone。视频流、弹幕倍速、清屏画中画、听抖音、评论私信，折叠屏外屏/内屏/半折分别适配。需要 iOS 26 以上，安装包为未签名 IPA。"
+icon_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Awe/icon.png"
+screenshots = []
+tint_color = "#FE2C55"
+min_os_version = "26.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+# Releases ship a single unversioned Awe.ipa; version comes from the tag.
+asset_pattern = "^Awe\\.ipa$"
+
+[news]
+title_template = "{name} {version} · {date}"
+image_url = "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Awe/images/news.png"
+
+[output]
+path = "apps.json"
