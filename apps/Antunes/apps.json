@@ -1,0 +1,48 @@
+{
+  "name": "Antunes",
+  "subtitle": "Antunes AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for Antunes",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+  "website": "https://github.com/Anyu1014/Antunes",
+  "tintColor": "#222222",
+  "apps": [
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "subtitle": "聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端",
+      "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Antunes/images/explore.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Antunes/images/home.webp",
+        "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Antunes/images/radio.webp"
+      ],
+      "tintColor": "#222222",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "5.5",
+          "date": "2026-12-27T20:57:03Z",
+          "localizedDescription": "# Antunes 5.5\n\nAntunes 5.5 聚焦播放控制条、离线下载与专辑封面体验：双端新增控制条左右滑动切歌、进度条美化、切歌按钮与实时歌词开关、专辑页动态封面及未登录下载到独立的「本地聚合」歌单；同时对齐本地聚合歌单的编辑与批量操作，重构「播放器与歌单风格」设置分区与默认值，并集中修复相似风格漫游与私人漫游的隔离问题。\n\n## 新增（双端）\n\n1. **播放控制条左右滑动切歌**：底部播放控制条歌曲信息区支持左滑切换下一首、右滑切换上一首；滑动过程中实时 1:1 预览上一首或下一首的歌名与歌手，任意横向移动均彻底拦截，避免误触进入播放页。\n2. **播放控制条进度条美化**：在「设置 → 播放器与歌单风格 → 播放控制条」中新增开关（默认关闭）。开启后以均一半透明主题色在控制条内平滑推进显示当前播放进度，Safari 底栏展开与收缩时同步跟随控制条长度变化。\n3. **播放控制条切歌按钮**：新增开关（默认开启），关闭后隐藏底部控制条的上一首、下一首按钮，歌曲信息区与左右滑动边距自动适配。\n4. **播放控制条歌词**：新增开关（默认关闭）。开启后在底部控制条中按当前可用宽度自动分段显示实时歌词（与 Safari 收缩样式一致），宽度随切歌按钮开关自适应。\n5. **专辑页动态封面**：专辑页的渐变封面与经典封面均支持动态封面，与播放页共用「动态封面」开关及同一份本地磁盘缓存。\n6. **非登录状态下载支持**：未登录状态下现可正常下载、查看、离线播放与删除歌曲；保存目录命名为「本地聚合」，与各登录账号的「平台-用户名」目录平级并独立保存。\n\n## 优化\n\n1. **本地聚合歌单对齐普通平台歌单（双端）**：歌单副标题改为 `by 本地聚合` 并接入「→ 编辑」入口，在编辑页内补齐「删除歌单」确认流程；工具栏替换为与普通平台歌单一致的圆形「选择歌曲」与「下载全部」按钮，并补齐「定位当前歌曲」及搜索栏标题。\n2. **「播放器与歌单风格」设置分区与默认值调整（双端）**：细分为「播放器页面」「播放控制条」「系统播放器（iOS）」「歌单封面风格」四个分区，并将「锁屏全屏封面」改名为「系统锁屏全屏封面」。默认值对齐为：动态封面开启、副歌定位默认「区域」、系统播放器歌词开启、播放控制条切歌按钮开启，系统锁屏全屏封面与播放控制条进度条美化/歌词默认关闭。\n3. **相似风格漫游播控左键（双端）**：相似风格漫游下的播控左键统一调整为与私人漫游一致的收藏按钮。\n\n## 修复\n\n1. **相似风格漫游与私人漫游隔离（双端）**：严格隔离两者的状态标志、冷启动恢复、队列推送、通知栏按钮与单曲循环/播放模式拦截；修复私人漫游启动死锁回归及 macOS 编译条件缺口，并清理旧方案的冗余字段。\n\n## 安装包\n\n- **Android**：`Antunes-5.5.apk`，versionCode 55，支持 Android 9（API 28）及以上。\n- **iOS**：`Antunes-5.5.ipa`，版本 5.5（72），arm64，支持 iOS 16 及以上，ad-hoc 侧载签名。\n\n```text\nAntunes-5.5.apk\nSHA-256: 7ba007ac84a5130c9a8cf8390336f04b3c9f201cb64f62132dcf13e5e9c32f35\n\nAntunes-5.5.ipa\nSHA-256: 0710b3d23df9a838d1a88d159a361ed4596b0179f53cfee790b05b802e2fe8e0\n```",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.5/Antunes-5.5.ipa",
+          "size": 14332089,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.antunes.app",
+      "title": "Antunes 5.5 · 27 Dec 2026",
+      "identifier": "Antunes-release-5.5",
+      "caption": "Antunes 5.5 is available.",
+      "date": "2026-12-27T20:57:03Z",
+      "tintColor": "#222222",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Antunes/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Anyu1014/Antunes/releases/tag/5.5"
+    }
+  ]
+}

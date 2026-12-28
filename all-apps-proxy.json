@@ -244,6 +244,31 @@
       ]
     },
     {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "subtitle": "聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端",
+      "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Antunes/images/explore.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Antunes/images/home.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Antunes/images/radio.webp"
+      ],
+      "tintColor": "#222222",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "5.5",
+          "date": "2026-12-27T20:57:03Z",
+          "localizedDescription": "# Antunes 5.5\n\nAntunes 5.5 聚焦播放控制条、离线下载与专辑封面体验：双端新增控制条左右滑动切歌、进度条美化、切歌按钮与实时歌词开关、专辑页动态封面及未登录下载到独立的「本地聚合」歌单；同时对齐本地聚合歌单的编辑与批量操作，重构「播放器与歌单风格」设置分区与默认值，并集中修复相似风格漫游与私人漫游的隔离问题。\n\n## 新增（双端）\n\n1. **播放控制条左右滑动切歌**：底部播放控制条歌曲信息区支持左滑切换下一首、右滑切换上一首；滑动过程中实时 1:1 预览上一首或下一首的歌名与歌手，任意横向移动均彻底拦截，避免误触进入播放页。\n2. **播放控制条进度条美化**：在「设置 → 播放器与歌单风格 → 播放控制条」中新增开关（默认关闭）。开启后以均一半透明主题色在控制条内平滑推进显示当前播放进度，Safari 底栏展开与收缩时同步跟随控制条长度变化。\n3. **播放控制条切歌按钮**：新增开关（默认开启），关闭后隐藏底部控制条的上一首、下一首按钮，歌曲信息区与左右滑动边距自动适配。\n4. **播放控制条歌词**：新增开关（默认关闭）。开启后在底部控制条中按当前可用宽度自动分段显示实时歌词（与 Safari 收缩样式一致），宽度随切歌按钮开关自适应。\n5. **专辑页动态封面**：专辑页的渐变封面与经典封面均支持动态封面，与播放页共用「动态封面」开关及同一份本地磁盘缓存。\n6. **非登录状态下载支持**：未登录状态下现可正常下载、查看、离线播放与删除歌曲；保存目录命名为「本地聚合」，与各登录账号的「平台-用户名」目录平级并独立保存。\n\n## 优化\n\n1. **本地聚合歌单对齐普通平台歌单（双端）**：歌单副标题改为 `by 本地聚合` 并接入「→ 编辑」入口，在编辑页内补齐「删除歌单」确认流程；工具栏替换为与普通平台歌单一致的圆形「选择歌曲」与「下载全部」按钮，并补齐「定位当前歌曲」及搜索栏标题。\n2. **「播放器与歌单风格」设置分区与默认值调整（双端）**：细分为「播放器页面」「播放控制条」「系统播放器（iOS）」「歌单封面风格」四个分区，并将「锁屏全屏封面」改名为「系统锁屏全屏封面」。默认值对齐为：动态封面开启、副歌定位默认「区域」、系统播放器歌词开启、播放控制条切歌按钮开启，系统锁屏全屏封面与播放控制条进度条美化/歌词默认关闭。\n3. **相似风格漫游播控左键（双端）**：相似风格漫游下的播控左键统一调整为与私人漫游一致的收藏按钮。\n\n## 修复\n\n1. **相似风格漫游与私人漫游隔离（双端）**：严格隔离两者的状态标志、冷启动恢复、队列推送、通知栏按钮与单曲循环/播放模式拦截；修复私人漫游启动死锁回归及 macOS 编译条件缺口，并清理旧方案的冗余字段。\n\n## 安装包\n\n- **Android**：`Antunes-5.5.apk`，versionCode 55，支持 Android 9（API 28）及以上。\n- **iOS**：`Antunes-5.5.ipa`，版本 5.5（72），arm64，支持 iOS 16 及以上，ad-hoc 侧载签名。\n\n```text\nAntunes-5.5.apk\nSHA-256: 7ba007ac84a5130c9a8cf8390336f04b3c9f201cb64f62132dcf13e5e9c32f35\n\nAntunes-5.5.ipa\nSHA-256: 0710b3d23df9a838d1a88d159a361ed4596b0179f53cfee790b05b802e2fe8e0\n```",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Anyu1014/Antunes/releases/download/5.5/Antunes-5.5.ipa",
+          "size": 14332089,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "AnymeX",
       "bundleIdentifier": "com.ryan.anymex",
       "developerName": "RyanYuuki",
@@ -1068,6 +1093,35 @@
       ]
     },
     {
+      "name": "ePhone",
+      "bundleIdentifier": "com.ephone.app",
+      "developerName": "ePhone",
+      "subtitle": "Run virtual phones on your iPhone or iPad",
+      "localizedDescription": "ePhone runs virtual phones on your iPhone or iPad. Choose from 16 phones, including iPhone OS 3.1.3 on a virtual iPhone 3G, Android, Linux, Windows Phone, and more; requires iOS 15.0 or later.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ePhone/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ePhone/images/app-library.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ePhone/images/app-settings.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ePhone/images/app-setup.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ePhone/images/app-tiles.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ePhone/images/ubuntu-touch.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ePhone/images/windows-10-mobile-start.webp"
+      ],
+      "tintColor": "#70C060",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2.6",
+          "buildVersion": "73",
+          "date": "2026-12-26T12:27:09Z",
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.6, build 73.\n\n- **File:** `ePhone-2.2.6-adhoc.ipa` (63,177,941 bytes)\n- **SHA-256:** `f2cf1bb9675dbfc1b227998ad352f775c9800d461a3e043788244496707f4ffd`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.6\n\nVersion 2.2.6 adds full-screen emulation, guest sound, clipboard tools, zip phone backups with a Shared folder, a new-build notice and an appearance choice. It also fixes bugs found in a full review of the app: it makes phone data safer, makes Cancel work during unpacking, fixes Clone, the phone bezel and the setup screens, and adds a link to the ePhone Discord server.\n\n- **Full-screen emulation.** Turn on **Settings → Emulation → Full-screen emulation**, or tap **Turn on full-screen** in the three-dot menu of a running phone, to run it without its frame, like UTM: only the screen fills the display and the status bar hides. A small **Controls** button at the top shows the emulator controls when you need them, and a tap on the screen hides them again. It works for every phone, including the iPhone tile, and applies right away.\n- **Community.** The Library and Settings screens link to the [ePhone Discord server](https://discord.gg/W5KYmvntRf) for support, bug reports, feature requests and update news.\n- **Space fit.** Every brand tile shows how much space the phone needs and whether it fits on this iPhone now, or how much more free space it needs. The setup screen repeats it in a banner right above the Download button. The fit uses the free space iOS reports for ePhone, with a fallback when iOS reports no important-usage capacity, so the badge no longer goes missing. If the phone does not fit, Download shows a clear warning and does not start, so you can free space first.\n- **User customisation.** **Settings → User customisation → Appearance** has three choices: **Light**, **Dark** and **System**. System follows the Light or Dark setting on the iPhone. The emulator screen stays dark so the phone picture does not change.\n- **Safer phone data.** An interrupted system image import no longer deletes the old image: the old image is put back at the next launch. The library skips a phone folder whose name does not match its phone. The app removes an imported IPSW or core file only from its temporary folder. Core import swaps the file in one step, so a failed copy keeps the core you already had. Phone folders and imported cores are excluded from iCloud backup.\n- **Checks and Cancel during unpacking.** ZIP entries are checked against their CRC-32 checksum, so a damaged archive stops with an error. Cancel now stops ZIP, gzip and tar.gz unpacking as they stream, stops a tar.xz import before it writes files, and stops a local system image import and sparse image conversion. An XZ file that would unpack to more than about 1.5 GB is refused with a clear message. A plain `.xz` or `.gz` image without another file extension gets a normal `.img` or `.qcow2` name.\n- **Library and screens.** Clone disables its button while a copy runs, keeps names unique, adds the copy once and reports errors. A failed iPhone save can be retried. The phone bezel matches the guest screen shape, so Alcatel, Amazon and x86 screens fit. RAM and memory labels use the same format. The JIT check refreshes when you open it. A library with only iPhone phones no longer shows a missing core banner.\n- **Setup and build checks.** Local firmware imports check space for the unpacked data and no longer offer `.tar` files. The docs deploy now checks local links, the IPA hash and the file size on the download page. The IPA workflow waits for a core build of the same commit and fails if that build failed.\n- **GitHub Releases.** Every build from main is also published as a [GitHub Release](https://github.com/ePhone-ios/ePhone/releases), with the IPA and its SHA-256 attached. Rebuilding the same build replaces its files in place.\n- **App source.** AltStore and SideStore users can add the ePhone source to install ePhone and get new builds. The [install page](https://ephone-ios.github.io/ePhone/installation/#source) shows how, and the source file is [source.json](https://ephone-ios.github.io/ePhone/source.json).\n- **Sound from the phone.** QEMU phones now get a sound card, and ePhone plays the phone's audio on the iPhone speakers while the phone runs. Sound works when the phone system uses that sound card. Turn it off in **Settings → Emulation → Sound**. The ring/silent switch mutes it. The iPhone OS 3.1.3 tile and the legacy ARM32 Windows 10 Mobile build have no sound.\n- **Clipboard.** The emulator menu has two new tools. **Paste iPhone clipboard** types the text on your iPhone clipboard into the phone as key presses. It works on QEMU phones, uses a US keyboard layout and needs a text box in the phone. **Copy text from phone screen** reads the text on the phone screen with on-device text recognition and copies it to the iPhone clipboard. It is in the menu of every phone, including the iPhone tile.\n- **Backups and Shared folder.** A new **Shared** folder shows in the Files app under On My iPhone → ePhone → Shared. Long press a phone and choose **Export backup** to save the whole phone as a zip in Shared, with progress and Cancel. **Import phone backup…** in the Library restores a phone from a zip as a new phone, so the original stays. Large phones use ZIP64, so the zip format can hold backups over 4 GB.\n- **New build notice.** ePhone checks the ePhone source file for a newer build and shows one popup for each new build, with **Download** and **Later** buttons. Download opens the download page. The check stays quiet when you are offline.\n\nDownload page, checksum and help: https://ephone-ios.github.io/ePhone/download/\nAll builds: https://github.com/ePhone-ios/ePhone/releases\nDiscord server: https://discord.gg/W5KYmvntRf\n\nBuilt automatically by GitHub Actions from commit [`6dfeed0`](https://github.com/ePhone-ios/ePhone/commit/6dfeed0b14e83f47179236197be54300dd35e4e3) ([run](https://github.com/ePhone-ios/ePhone/actions/runs/52134658620)).",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
+          "size": 63177941,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "Erosion-CN",
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "developerName": "Kianuni",
@@ -1290,6 +1344,30 @@
       ]
     },
     {
+      "name": "Getipa",
+      "bundleIdentifier": "com.sngx.getipa",
+      "developerName": "公众号少年歌行pro",
+      "subtitle": "轻量版 iOS IPA 商店客户端",
+      "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Getipa/images/store1.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Getipa/images/store2.webp"
+      ],
+      "tintColor": "#7030E0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.5.9",
+          "date": "2026-12-24T14:54:28Z",
+          "localizedDescription": "Getipa v1.5.9 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "downloadURL": "https://gh-proxy.com/https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
+          "size": 3355627,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Ghost Remote",
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "developerName": "OwnGoal Studio",
@@ -1358,6 +1436,51 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
           "size": 16661124,
           "minOSVersion": "18.4"
+        }
+      ]
+    },
+    {
+      "name": "Hackers",
+      "bundleIdentifier": "com.weiranzhang.Hackers",
+      "developerName": "Weiran Zhang",
+      "subtitle": "A native Hacker News reader for iPhone and iPad",
+      "localizedDescription": "An open-source Hacker News client for iPhone and iPad, built with SwiftUI. It offers fast feed browsing, readable comment threads, voting, bookmarks, and search.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Hackers/images/main.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Hackers/images/comment.webp"
+      ],
+      "tintColor": "#1C1C1E",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "5.7.0",
+          "buildVersion": "181",
+          "date": "2026-12-26T10:48:13Z",
+          "localizedDescription": "- **Public profiles:** tap a name in a discussion or choose View Profile on a story to see posts and comments.\n- **Replies:** sign in and open My Profile to read replies. A badge shows how many you haven’t read.\n- **Home Screen widgets:** add Stories for your favourite feed or Bookmarks for stories you’ve saved.\n- **Pool and author search:** choose Pool in the feed menu, or filter search results by username.\n- **Tap to Open:** choose Article in Settings to open stories directly. Tap the count for comments.\n- **Browser gestures:** in Embedded Browser, swipe from the left edge to go back or the right to go forward.\n- **Reading discussions:** threads stay collapsed when you return. See story ages and follow links in text posts.\n- **Adaptive Dark Mode:** Safari’s Adaptive Dark Mode works in the In-App Browser on iPhone, with iOS 27.3 or later.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/weiran/Hackers/releases/download/v5.7.0%2B181/Hackers.ipa",
+          "size": 12372931,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "HDmanager",
+      "bundleIdentifier": "mumu.pduola.HDManager",
+      "developerName": "hseons",
+      "subtitle": "Hotd0g-powered app data manager and cleaner for iOS 16+",
+      "localizedDescription": "An open-source iOS app data manager, backup tool and per-app cache cleaner for iOS 16.0 and later, powered by hotd0g. It can back up and restore app data, clean selected cache and temporary directories, and browse accessible app containers; access depends on the iOS build and signing environment. All data is processed locally.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HDmanager/icon.webp",
+      "tintColor": "#242529",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.7.3",
+          "date": "2026-12-23T08:08:16Z",
+          "localizedDescription": "**WQManager 0.7.3 与 HDManager 0.7.3**\n\n- 备份和恢复校验无法创建目录枚举器时返回错误，不再把枚举失败当成空目录。\n- 恢复写入失败后，自动回滚前再次核对目标容器和 App 运行状态；若目标正在运行，或状态未知且用户未确认关闭，保留恢复日志和安全备份，待关闭 App 后再修复。\n- 读取目录和校验文件遇到权限错误时重试授权。\n- 完整查找后未找到名称库的结果缓存一天，手动刷新可立即重试；共享容器列表在后台解析名称，滚动时不再同步查库。\n\n**安装**\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.7.3.ipa` | WQManager 0.7.3（构建 13），ldid 签名，`mumu.pduola.WQManager`，App Group `group.mumu.wqmanager` |\n| `WQManager-0.7.3.ipa.sha256` | WQManager SHA-256 |\n| `WQManager-0.7.3-dSYM.zip` | WQManager 调试符号 |\n| `HDmanager-0.7.3.ipa` | HDManager 0.7.3（构建 15），ldid 签名（Team `7CWD652HZ9`），`mumu.pduola.HDManager`，App Group `group.mumu.wqmanager.hotd0g` |\n| `HDmanager-0.7.3.ipa.sha256` | HDManager SHA-256 |\n| `HDmanager-0.7.3-dSYM.zip` | HDManager 调试符号 |\n\n```\n4680d544a44b66a7a9eb721210d0915427673c71d76ab2c574d162ed4979331b  WQManager-0.7.3.ipa\n128e28e571e720069c0923f981f14e29a7a55b89c49b66806fb8858f394a867f  HDmanager-0.7.3.ipa\n```\n\n本次不更改备份格式或历史存储目录。升级前请另存重要备份，并确保能找到加密备份的恢复密码。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+          "size": 1885247,
+          "minOSVersion": "16.0"
         }
       ]
     },
@@ -1734,6 +1857,32 @@
       ]
     },
     {
+      "name": "Jellume",
+      "bundleIdentifier": "app.altriayu.jellume",
+      "developerName": "Altria",
+      "subtitle": "Jellyfin 和 Emby 媒体库客户端",
+      "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Jellume/images/home.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Jellume/images/history.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Jellume/images/settings.webp"
+      ],
+      "tintColor": "#D0E0F0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.30.4",
+          "date": "2026-12-24T03:58:59Z",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n* 修复 Emby 远程 STRM 原画播放报错，支持按服务器选择播放方式 by @eater-altria in https://github.com/eater-altria/Jellume/pull/10\n* 修复 Emby STRM 302 播放被 HTTP 策略与系统 TUN Fake IP 拦截的问题 by @lesir831 in https://github.com/eater-altria/Jellume/pull/11\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n* @lesir831 made their first contribution in https://github.com/eater-altria/Jellume/pull/11\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.30.4+160-g63705b967398",
+          "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.30.4%2B160-g63705b967398/Jellume-1.30.4-ios-unsigned.ipa",
+          "size": 21917311,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "JoyComic",
       "bundleIdentifier": "com.example.joycomic",
       "developerName": "xiaoqi419",
@@ -1939,6 +2088,30 @@
       ]
     },
     {
+      "name": "LiquidGlassHelper",
+      "bundleIdentifier": "com.zhosix.glass",
+      "developerName": "zhosix",
+      "subtitle": "为多款 iPhone 应用开启液态玻璃界面",
+      "localizedDescription": "在非 iPhone Duo 的直板 iPhone 上，以数据层方式为微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评和 TikTok 开启液态玻璃界面。仅修改应用本地的实验/灰度配置，不注入、不重签、不越狱；需 iOS 26 或更新版本。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiquidGlassHelper/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiquidGlassHelper/images/guide.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiquidGlassHelper/images/main.webp"
+      ],
+      "tintColor": "#A0C0F0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-22T03:49:57Z",
+          "localizedDescription": "增强微博和小红书稳定性",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zhosix/LiquidGlassHelper/releases/download/v1.0.6/LiquidGlassHelper-1.0.6.ipa",
+          "size": 1959221,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "LiveContainer+SideStore",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer Team",
@@ -2009,6 +2182,32 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9955/LSX4-JIT-128.9955.ipa",
           "size": 77587720,
           "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Luma Music",
+      "bundleIdentifier": "com.kyumin.Music.Luma",
+      "developerName": "Kyumin",
+      "subtitle": "Your music, beautifully",
+      "localizedDescription": "Luma Music is a native, open-source player for your own Navidrome, OpenSubsonic, or supported Jellyfin library. It pairs word-timed lyrics and reactive artwork with gapless playback, AirPlay 2, and offline downloads.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Luma-Music/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Luma-Music/images/album-page-hopeless-romantic.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Luma-Music/images/lock-screen-childhood.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Luma-Music/images/lyrics-translation.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Luma-Music/images/now-playing.webp"
+      ],
+      "tintColor": "#007AFF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-18T17:32:23Z",
+          "localizedDescription": "# Luma Music 1.0 RC4 — Preview\n\n**Fourth release candidate · iPhone and iPad IPA preview**\n\n*Your music. The experience it deserves.*\n\nRC4 brings album covers to the lock screen sooner, adds an Apple Watch companion app to the source, replaces the last AGPL-licensed lyric code with new code written from scratch, and keeps request URLs out of the public log. It also collects the player, Replay, widget, sharing and reliability work done since the RC4 source snapshot that is on `main`.\n\n> **Release status:** Public pre-release, published December 18, 2026. RC4 is the current public release candidate (build 261227, as listed in the distribution source) and the one we intend to be the last before 1.0.\n\n## Download and installation\n\nDownload the [RC4 IPA](https://github.com/GimGyumin/Luma-Music/releases/download/v1.0.0-rc4/Luma-1.0-RC4.ipa) from the [published release](https://github.com/GimGyumin/Luma-Music/releases/tag/v1.0.0-rc4), or install using the [official AltStore / SideStore source](../../README.md#install). Use a compatible sideloading method, then connect to your own music server.\n\nThis is a **pre-release**, not stable 1.0. There is currently no App Store or TestFlight distribution.\n\n**The Apple Watch app is not in this IPA.** Sideloading tools cannot sign a watch app, so the IPA leaves it out. The watch app is part of the source and builds with Xcode.\n\n## What's new in RC4\n\n### Seamless transitions with AutoMix and Gapless\n\nBeat and rhythm analysis power **AutoMix**, blending one track smoothly into the next alongside refined **Crossfade**, true **Gapless** playback, and **ReplayGain** volume leveling.\n\n### A calmer Home, Radio, and all-new Replay\n\nHome introduces Top Picks featuring your favorites, new music, a personal station, and the latest release, alongside dedicated **Radio** and **Search & Discover** views. **Replay** brings year and month views, rankings, milestones, custom cover art, and generated playlists.\n\n### A refined player and clean-room lyrics\n\nThe player debuts a Metal-powered **Luma Flow** backdrop, motion artwork support, and a floating mini player on iOS 18, while album and artist pages adapt naturally across iPhone, iPad, and expanded layouts. Synchronized lyric motion, translation, and pronunciation have been rewritten from scratch with all AGPL-licensed code removed.\n\n### Lock screen covers that appear sooner\n\nWhen a song starts, Luma shows a fast preview cover right away and seamlessly swaps in full-resolution artwork—reusing covers already cached in your library and recovering faster after Siri launches.\n\n### Redesigned widgets and Quick Connect\n\nHome Screen widgets have been redesigned with more reliable background updates, and **Quick Connect** now includes a Live Activity for effortless server sign-in.\n\n### Smarter playlists, credits, and sharing\n\nNatural-language **Playlist Curation**, **MusicBrainz** track credits, and Luma’s own **Share** pages—complete with Navidrome quality and download options—make it easier to explore and share your music.\n\n### An Apple Watch companion app\n\nBrowse your library, control what plays on iPhone, stream directly from your server, or listen to downloaded songs offline with Digital Crown volume control. Standalone playback has been verified in the watch simulator and installed on a real watch, with longer real-world testing still ahead. *(Excluded from the sideload IPA due to signing limits; included in the source for Xcode builds.)*\n\n### iPhone Duo support\n\nOn iPhone Duo, Luma uses the inner display when the phone is unfolded. Album and playlist pages split into a cover column and a track column. The full player puts the cover beside the controls, and opens lyrics or the queue on the other side of the fold. Home rows reflow into two columns.\n\nLuma responds to the space the system gives it. It does not check the device model or the fold position. The layouts need iOS 27.1 or later. On earlier versions, and on other iPhones, Luma keeps its existing layouts.\n\nThe layouts are built with the iOS 27.1 SDK, but they have not been checked on a Duo yet.\n\n### Privacy and everyday reliability\n\nPublic logs no longer carry request URLs containing credentials, song titles, or server names, and Apple artwork lookup remains **off by default**. Playback recovers cleanly across network changes, AirPlay sends audio without taking over Mac receivers, and fast-start remuxing keeps offline downloads responsive.\n\n## More improvements\n\n<details>\n<summary>View detailed changes</summary>\n\n- **Fixes:** the Replay card in New Music showed English counts in Korean; a cancelled library page load showed the error view; the long-press \"add to playlist\" sheet could open empty; the add-music confirm button; Sign Out opened Help in the account sheet; the lyrics screen opens with pronunciation hidden.\n- **Library:** pin, favorite and download menus are shared across detail pages; Home tiles, Songs, Downloaded, search history and Storage were rewritten.\n- **Playback internals:** `PlayerService` was split into `CrossfadePrefetcher`, `PlaybackSessionStore`, `NowPlayingPusher` and `AudioRouteCoordinator`. The audio engine package gained a rendered gapless and crossfade path with tests.\n- **Build:** the build number shown in About now comes from `CURRENT_PROJECT_VERSION`.\n- **Testing:** unit tests are grouped by behaviour in domain folders, with a separate device tier. About 2,170 test cases are declared, up from about 1,620 on `main`.\n- **Platforms:** leftover macOS code was removed; the project is iPhone and iPad only. A separate Luma-Mac project is planned.\n- **Size of the change:** against the code on `main`, the app target changed by about 90,000 added and 61,000 removed lines, mostly from moving files into domain folders and rewriting Cassette-era code; the watch app adds about 5,400 lines.\n\n</details>\n\n## Platform status\n\n| Platform | Availability |\n| --- | --- |\n| iPhone | Public RC4 IPA preview · iOS 18.6 or later |\n| iPad | Public RC4 IPA preview · iPadOS 18.6 or later |\n| iPhone Duo inner display | iOS 27.1 or later · layouts not yet checked on a Duo |\n| Apple Watch | In the source, built with Xcode; not in the sideload IPA |\n| macOS | Separate Luma-Mac project planned for 2027; not included in the iOS IPA |\n\n## Important notes\n\n- A compatible personal Navidrome, OpenSubsonic, or supported Jellyfin server is required; Luma does not provide a music catalog.\n- Lyric timing, pronunciation, translation, artwork effects, and lossless audio depend on the source, device, and enabled integrations.\n- iPhone Duo layouts are built but unverified on a device. Report any issue with folding, unfolding, or the outer display.\n- RC4 is a pre-release. Unit tests last ran in full on December 15 (2,073 passed, 54 skipped); the watch pages and the lock screen change were compiled for a device but their tests were not run. Real-device checks of gapless albums, crossfade, wireless routes, phone calls, Siri, AirPods removal, session restore and iPad layouts are still open.\n- Public distribution of the combined application must comply with the applicable **MPL-2.0** and other third-party license obligations, including any corresponding-source requirements.\n\nFor installation details and current project status, see the [README](https://github.com/GimGyumin/Luma-Music).\n\nReport issues in [GitHub Issues](https://github.com/GimGyumin/Luma-Music/issues).\n\n## Credits and licensing\n\nRC4 drops the AGPL-3.0 AMLL port. The lyric background keeps some layout numbers from **Lyricify Backgrounds (Apache-2.0)**, and pronunciation uses **CMUdict (BSD-style 2-clause terms)**. Their original notices and license texts are documented in [THIRD_PARTY_NOTICES.md](../../THIRD_PARTY_NOTICES.md). These licenses are separate from the Cassette MPL-2.0 obligations.\n\nLuma Music is developed from the **Cassette** project. See [LICENSE](https://github.com/GimGyumin/Luma-Music/blob/main/LICENSE), [NOTICE](https://github.com/GimGyumin/Luma-Music/blob/main/NOTICE), [IMPLEMENTATION-PROVENANCE.md](https://github.com/GimGyumin/Luma-Music/blob/main/IMPLEMENTATION-PROVENANCE.md) and [THIRD_PARTY_NOTICES.md](https://github.com/GimGyumin/Luma-Music/blob/main/THIRD_PARTY_NOTICES.md).",
+          "downloadURL": "https://gh-proxy.com/https://github.com/GimGyumin/Luma-Music/releases/download/v1.0.0-rc4/Luma-1.0-RC4.ipa",
+          "size": 16043440,
+          "minOSVersion": "18.6"
         }
       ]
     },
@@ -2333,6 +2532,31 @@
       ]
     },
     {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "subtitle": "开源原生十合一视频、直播、小说与有声书客户端",
+      "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/MyDouyin/images/1.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/MyDouyin/images/2.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/MyDouyin/images/3.webp"
+      ],
+      "tintColor": "#25F4EE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.4.20",
+          "date": "2026-12-27T16:18:33Z",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.20-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.20-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **自定义应用图标、按平台无痕与 WebDAV 自动同步（Android & iOS）** 设置页新增「应用图标」，支持在 10 个内置模式图标间自由切换（Android 通过 `activity-alias` 保留原桌面快捷方式并同步更换 TV 横幅，iOS 内置 9 套备用图标，#1650）。新增「按平台设置无痕模式」（Android 手机 / 平板 / TV 与 iOS 同步补齐，iOS 同步补齐无痕总开关，#1645）；双端支持坚果云 / WebDAV 自动双向同步，并接入 `MyWebDAV`、`MyAcFun`、Kick、SOOP 与插件文件夹浏览、多集批量下载及小红书三行标题（#1668 #1671 #1288）。\n- **抖音短视频交互与评论区全面升级（Android & iOS）** 同一视频评论区关闭再打开记忆列表与滚动位置（#1684）；竖屏打开评论时上方视频自动缩入 / 上推至可视区不再被遮挡（#1686）；评论顶栏新增可点击的「大家都在搜」（#1683）；设置新增「左滑进入作者主页」开关，关闭后画面中间左右滑直接拖进度条（#1689）。视频底部文案下新增「合集 · 名称 · 第 N 集」入口条支持选集连播（#1687）与官方「内容由 AI 生成」声明提示（#1685）；新增「过滤图文」（#1681）与「隐藏作者与标题」（保留右侧栏，#1673），推荐流弹幕默认贴屏顶并支持切回顶栏下方（#1639）。Android 手机新增左滑进入作者主页跟手推入动画（#1660），修复「我的」关注列表为空、作者页合集为空、本人主页缺失作品及卡片重复时长角标（#1658 #1655 #1657 #1664）；修复 iOS 伴侣同步误清本机抖音登录（感谢 @dowevip，#1629）。\n- **红果、番茄、YouTube、TikTok 与伴侣同步修复（Android & iOS）** 红果短剧修复全屏返回刷剧流回到当前集（#1654）、伴侣同步不再回灌已删记录并补齐手机端长按删除（#1679）、接入官方同 IP 关联与「出品方 / 看完」筛选（#1626 #1651），TV 端支持追剧更新提醒与自动连播未看集；番茄小说支持自定义书源，漫画支持章节离线下载（#1652）。YouTube 与 TikTok 支持标题 / 评论自动翻译（#1651）；YouTube 双语字幕优先匹配实际语音轨并按语言分行合并（#1669），同步受益于 SABR `poToken` 后台提前刷新（#1642）。\n- **Android 播放稳定性与界面修正** 修复网盘 MKV 等单文件片源遇瞬时 502 时因 PGS 字幕轨提前报错导致有缓冲仍中断（#1640）；修复 Android 伴侣页与诊断信息「上次同步」显示 UTC 慢 8 小时的问题（#1677）；同步对齐 Android 手机端顶栏、模式切换与短视频控件布局（#1632 #1644 #1646）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.20-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.20/mydouyin-ios-0.4.20-unsigned.ipa",
+          "size": 22596887,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "Novella",
       "bundleIdentifier": "sh.celia.novella",
       "developerName": "CELIA",
@@ -2530,6 +2754,61 @@
           "localizedDescription": "### What's new\n\n- **Backup filters & limits (#14, #23, #32):**\n  - **Media Types** (`Settings → Backup`): choose **Photos & Videos**, **Photos Only**, or **Videos Only** across selected albums and picked folders.\n  - **Only Back Up After Date** (`Settings → Backup`): back up only items created on or after a chosen date/time, with a quick **Set to Now** button.\n  - **Only While Charging**, **Minimum Battery**, and **Daily Upload Limit** (500 MB–10 GB/day, counting only bytes actually uploaded — duplicates already in Google Photos don't count — and resuming automatically the next day).\n- **Edited photo originals (#33):** Opt-in **Back Up Edited Photo Originals** toggle under `Settings → Backup` to upload the unedited original alongside the edited version (and backfill originals for edited photos already backed up).\n- **Export / Import Backup History (#34):** Save or restore a privacy-safe JSON archive of backed-up item records and Google album links under `Settings → Support → Storage` (no credentials or media), so reinstalling or switching signing certificates doesn't require re-checking your whole library.\n- **Background backup improvements (#47):**\n  - Added `BGAppRefreshTask` scheduling alongside `BGProcessingTask` for more frequent background discovery.\n  - Decoupled background `URLSession` transfer handoff (up to 8 concurrent transfers with a 512 MB staging budget while keeping local export/hashing at 2).\n  - Moved PhotoKit library change scans off the main thread so background expiry and UI turns stay responsive.\n  - Opt-in **Wake on Location Change** (`Settings → Background`, requires Always location permission) to wake and discover new photos when travelling or arriving home; coordinates are ignored.\n\n### Install\n- SideStore / AltStore / Feather source: `https://g8row.github.io/PhotosBackup/apps.json`\n- Or download `PhotosBackup.ipa` (built by GitHub Actions from this tag, verified by `PhotosBackup.ipa.sha256`) once the release workflow finishes attaching it.",
           "downloadURL": "https://gh-proxy.com/https://github.com/g8row/PhotosBackup/releases/download/0.4.1/PhotosBackup.ipa",
           "size": 2973509,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Pikapika",
+      "bundleIdentifier": "opensource.pikapika",
+      "developerName": "ComicSparks",
+      "subtitle": "Ad-free Bika manga client for iOS and other platforms",
+      "localizedDescription": "An easy-to-use, ad-free client for browsing Bika (哔咔) comics on Windows, macOS, Linux, Android, and iOS. It supports downloads, offline reading, and transferring downloads between devices.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Pikapika/images/categories_screen.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Pikapika/images/comic_list.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Pikapika/images/download_list_screen.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Pikapika/images/reader.webp"
+      ],
+      "tintColor": "#F080A0",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.32",
+          "date": "2026-12-19T12:08:32Z",
+          "localizedDescription": "不会打开软件就仔细看这里的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その後は自動更新になります。）自動的にアプリを開けない場合は、アプリ内の稲妻アイコンの一番下にある入口をご確認ください。問題があれば、早めに Issue を作成してください。 / (최대 1시간 정도 지연될 수 있습니다. 발전한 적이 없다고 표시되면 잠시 후 새로고침해 보세요. 이후에는 자동 갱신됩니다.) 앱이 자동으로 열리지 않으면, 앱 내 번개 아이콘 섹션의 맨 아래에서 입구를 찾아주세요. 문제가 있으면 즉시 이슈를 등록해 주세요. / (Puede haber un retraso de hasta 1 hora. Si aparece que no has contribuido, actualiza después de un rato. Después, se renovará automáticamente.) Si la app no se abre automáticamente, busca la entrada al final de la sección del icono de rayo dentro de la app. Si tienes algún problema, abre un issue a tiempo. / (Il peut y avoir jusqu’à 1 heure de délai. Si l’application indique que vous n’avez pas contribué, actualisez après un moment. Ensuite, le renouvellement sera automatique.) Si l’application ne peut pas s’ouvrir automatiquement, veuillez chercher l’entrée tout en bas de la section de l’icône éclair dans l’application. En cas de problème, veuillez ouvrir une issue rapidement.\r\n- METHOD 3：[Play chat games / 通过聊天游戏 / チャットゲームで遊ぶ / 채팅 게임으로 즐기기 / Jugar a juegos de chat / Jouer à des jeux de chat](https://t.me/+7EyAiARvtENkMTU1)",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ComicSparks/pikapika/releases/download/v1.8.32/pikapika-v1.8.32-ios_nosign-flutter_3.38.4.ipa",
+          "size": 22241531,
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "PiliNara",
+      "bundleIdentifier": "com.example.pilinara",
+      "developerName": "Starfallan",
+      "subtitle": "基于 PiliPlus 的第三方 Fork，加入个人定制改动",
+      "localizedDescription": "基于 PiliPlus 的第三方 Fork，保留上游功能并加入个人定制改动。支持导入和导出 PiliPlus 的设置与数据。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi_detail.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PiliNara/images/dynamic.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PiliNara/images/home.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PiliNara/images/member.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PiliNara/images/search.webp"
+      ],
+      "tintColor": "#50B070",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "buildVersion": "6344",
+          "date": "2026-12-24T05:15:03Z",
+          "localizedDescription": "## 2.2.2 -[Anastasya] - 2026-12-24\n\n说明：本版本合并了上游修改与部分近期修复，暂未合并 Refa UI 相关大改动，等待后续版本再看。替换了失效的空降助手地址，并且修复了第三方 CDN 无法打开部分视频的问题，旧版本的推荐尽快更新\n\n本版重点：新增双指双击开关弹幕、过滤列表筛选、AI 多P上下文与跨P跳转、可搜索虚拟化选择器、修复了第三方 CDN 无法加载部分视频的问题，SponsorBlock 切换 ReBSB 节点与 AIGC 标签支持、合集多P一键缓存及 Windows SMTC 时间轴控制；重写弹幕合并大幅提速；上游带来 Flutter 3.50.2、通知栏切集、听视频连播与直播弹幕/SC 纯文本复制；重点修复小窗缩放/生命周期、CDN 换源、直播间菜单崩溃、音量增强与 Linux 打包问题。\n\n### Added\n- **双指双击快捷开关弹幕**：移动端双指双击开关弹幕，可在弹幕设置中开关（默认开启）。（#534）\n- **过滤列表支持筛选**：关键词过滤与屏蔽用户弹窗新增「筛选」栏，校验失败自动退出筛选态定位报错。（#540）\n- **SponsorBlock 节点与 AIGC 标签**：默认切换至 ReBSB 并新增节点选择器，适配 AIGC 整片标签与子项提交。\n- **AI 对话多P与交互升级**：支持追加多P分P上下文及跨P时间戳跳转；长文本提示自动收起，模板下拉换为 MD3E 菜单。\n- **可搜索虚拟化选择器**：AI 模型与字体设置改用可搜索虚拟化弹窗/抽屉，消除长列表卡顿并保留字体预览。\n- **合集下载多P一键缓存**：合集下载面板点击多P视频卡片可确认缓存全部有效分P。\n- **Windows SMTC 时间轴控制**：升级 `audio_service_win` 0.1.0，补全进度/倍速同步、Seek、动态按钮与无闪烁封面，修复关窗崩溃。（#480）\n- **（上游）媒体通知栏切集与听视频连播**：Android 通知栏新增上一首/下一首按钮；听视频默认连续播放下一分P。\n- **（上游）直播弹幕/SC 仅复制文本**：新增纯文本复制选项，保留原整段 JSON 复制。（#536、#3729）\n\n### Changed\n- **弹幕合并性能优化**：改用倒排索引、零正则归一化、列式 IPC 与常驻 Worker，支持两阶段即时发射，大幅降低延迟与内存开销并修复竞态。\n- **双栏比例调节优化**：移动端拖拽柄默认关闭（弹窗可开并收敛热区），放宽窄屏最小栏宽，拖动改为高亮右侧区域。\n- **移除 Linux arm64 构建并更新 README**：回退 #499 构建，更新 Fork 功能说明并补充鸿蒙/Linux ARM64 第三方衍生指引。\n- **（上游）升级至 Flutter 3.50.2 与多项依赖**，Android CI 升级至 Java 21（Windows 端保持关闭 Impeller）。\n\n### Fixed\n- 修复应用内小窗缩放与生命周期：解耦显示缩放与会话记忆，修复系统 PiP 退场异常缩小/跳变、定时器与计数泄漏、非自动播放后台残留声音与归位黑屏。\n- 修复自定义 CDN 换源：清理残留端口/协议，过滤不可换源 `/v1/resource` MCDN，支持 `edge.mountaintoys.cn` 并补齐失败提示。\n- 修复直播间右上角菜单点击粉丝团入口崩溃（移除该入口）。\n- 修复实时音量增强（指定 `af-command` 目标滤镜并补兜底，#510）与超过 100% 音量重进后首次拖动被钳制。\n- 修复后台只听音频恢复中断与退出系统 PiP 状态边界、SponsorBlock 毫秒级跳过精度与片尾收敛、热门页过滤空页与分页节流。\n- 修复缓存视频未按偏好自动开字幕、大字号相关视频错位、首页顶栏遮挡渐变背景。\n- 修复 Linux 图片复制（复用 `nativeapi` 转码 PNG，#531）及 RPM 主包被 `debuginfo` 覆盖的问题。\n- **（上游）** 修复 HTTP/2 握手回退 `http/1.1`（#3712）、移除 Linux 最小窗口尺寸限制（#3579）、修复 macOS 26 退全屏残留遮挡（#3672）。\n- **（上游）** 直播推荐/分区过滤黑名单主播，Opus 补齐词条链接与变量颜色，修复横屏 UP 主作品侧栏刷新（#3675）、下载分集定位（#3611）、短链重定向、在线心跳与多处界面细节。\n\n### Thanks\n- feat(player): 支持双指双击快捷开关弹幕 by @cesaryuan in #534\n- feat(settings): 支持在过滤列表中搜索关键词和用户 by @buhaoye in #540",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Starfallan/PiliNara/releases/download/2.2.2/PiliNara_ios_2.2.2%2B6344.ipa",
+          "size": 26864765,
           "minOSVersion": "15.0"
         }
       ]
@@ -2794,6 +3073,33 @@
       ]
     },
     {
+      "name": "Recon Bolt Revived",
+      "bundleIdentifier": "com.dtl21.Recon-Bolt",
+      "developerName": "TMaume",
+      "subtitle": "Open-source Valorant companion for iOS",
+      "localizedDescription": "Full Recon Bolt Revived app including 12 interactive Home & Lock Screen widgets.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/career.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/duels.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/match-summary.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/statistics.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/weapons.webp"
+      ],
+      "tintColor": "#1D8BFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.7.1",
+          "date": "2026-12-26T15:01:03Z",
+          "localizedDescription": "> [!WARNING]\n> **Choose the right `.ipa` for your Apple ID / sideloading setup:**\n> - **`Recon_Bolt-v2.7.1-Widgets.ipa`** *(uses 2 App IDs · 25.2 MiB)* — Includes the main app + Home & Lock Screen Widgets extension. Works with paid Apple Developer accounts, TrollStore, and **AltStore / SideStore / iloader** on free Apple IDs (`ALTAppGroups` remapping supported) if you have 2 App IDs available. **Sideloadly cannot remap `ALTAppGroups` on free Apple IDs, so widgets will not work with Sideloadly.**\n> - **`Recon_Bolt-v2.7.1-NoWidgets.ipa`** *(uses 1 App ID · 21.2 MiB)* — Main app only without the Widgets extension. Recommended for **Sideloadly** on free Apple IDs or if you want to save App IDs within the 10-App-ID weekly limit.\n\nMajor performance, UI Overhaul, and reliability update introducing **faster cold starts** with tailored screen skeletons, opt-in **Auto Scout** for Live Matches, multi-account **Name History**, **App Icon Studio V2**, a **Top-3 Radiant podium** with auto-paged Leaderboard, and **zero-lag Stats scrolling**.\n\n### Highlights\n\n* **Faster Cold Start, Loading Times & API Optimizations:**\n  * Scoped cold-start hydration to the active tab, added an idle preload cache, switched asset persistence to binary plist, and added tailored screen skeletons with smooth crossfade transitions.\n  * Bisected `SUBJECT_FETCH_ERROR` batches with unfetchable caching, moved Name History search off the main thread, and split Loadout/Inventory caches.\n* **Auto Scout & Multi-Account Name History:**\n  * Added opt-in **Auto Scout** for Live Matches (toggleable in **Settings**) with per-match session caching.\n  * Expanded **Name History** to track friends and party members across all connected accounts.\n* **Zero-Lag Stats & Leaderboard Podium:**\n  * Eliminated scroll lag across **Leaderboard**, **K/D Ratio**, **Win Rate**, **Playtime**, **Hit Distribution**, **Ranked Analysis**, **Economy**, and **Heatmaps** using flattened grouped rows.\n  * Added a **Top-3 Radiant podium** to **Leaderboard** and fixed infinite scroll so the next 100 players load automatically without stutter.\n* **UI Overhaul & Media Polish:**\n  * Added pan support to zoomed image lightboxes, moved the video player to a non-colliding full-screen cover, and added larger **Skin Details** previews with tap-to-zoom.\n  * Synchronized **Match Economy** diverging bars and round selector into a single horizontal timeline.\n  * Hoisted incoming **Friend Requests** above the roster with quick status filters (**In Game / Online / Requests**).\n  * Grouped **Notification Settings** into two compact cards and surfaced **Queue** & **Party Code** controls directly at the top of the **Party** card.\n  * Unified **Career Summary**, **Ranked Analysis**, **Stats** charts, and **Shared Matches** with the design system, plus a compact **Map Ranks** picker sheet.\n* **App Icon Studio V2 & New Secret Icons:**\n  * Redesigned the app icon picker into **App Icon Studio V2** with lazy loading and instant search.\n  * Added new hidden **secret app icons**. *(No spoilers here — happy hunting!)*\n* **Fixes, Localization & Stability:**\n  * Fixed the accent color change bug so theme accents apply live without reloading the root view.\n  * Required confirmation before clearing folders in **Storage Management** and fixed the total match storage calculation.\n  * Guarded Riot Cloud crosshair writes while VALORANT is running, fixed **Wrapped** tab-switch crashes, and completed **French (`fr`)**, **Spanish (`es`)**, and **Latin American Spanish (`es-419`)** translations for all new changes.\n  * Added the **`v2.7.1` Release Share Card** and updated the official website & changelog.\n\n### How to Install\n\nDownload one of the `.ipa` files below and sideload it onto your iOS device using:\n\n* Windows / macOS: **AltStore / SideStore** (supports Widgets) or [Sideloadly](https://sideloadly.io/) (use `NoWidgets` on free Apple IDs)\n* Linux: [iloader](https://github.com/nab138/iloader) (supports Widgets) or `xtool install --usb <file>.ipa`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/TMaume/Recon-Bolt-Revived/releases/download/v2.7.1/Recon_Bolt-v2.7.1-Widgets.ipa",
+          "size": 26433572,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Reloc",
       "bundleIdentifier": "dev.reloc.ios",
       "developerName": "Reukix",
@@ -3021,6 +3327,35 @@
           "downloadURL": "https://gh-proxy.com/https://github.com/donbytyqi/scenebox/releases/download/v1.0.4/SceneBox-1.0.4.ipa",
           "size": 30593765,
           "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "ServerBox",
+      "bundleIdentifier": "com.lollipopkit.toolbox",
+      "developerName": "lollipopkit",
+      "subtitle": "Monitor and manage Linux, Unix, and Windows servers",
+      "localizedDescription": "A cross-platform toolbox for monitoring and managing Linux, Unix, and Windows servers. It brings live metrics, SSH/Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent together in one app.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ServerBox/images/agent.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ServerBox/images/container.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ServerBox/images/files.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ServerBox/images/home.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ServerBox/images/remote-desktop.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ServerBox/images/terminal.webp"
+      ],
+      "tintColor": "#E06060",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.2209",
+          "buildVersion": "2209",
+          "date": "2026-12-24T06:39:16Z",
+          "localizedDescription": "Hotfix for v1.0.2205:\n\n- **macOS crash:** the app no longer quits when it connects to a server and a plugin runs.\n- **Local Linux systems:** a system with read-only directories, such as Rocky Linux, can be deleted, and updating one no longer leaves the old system in the list.\n\nEverything below is from v1.0.2205.\n\n### Added\n\n- **Plugins:** cron, users, services, firewall, storage, sensors, GPU, battery, shares, iperf, processes and benchmark are now signed plugins that ship with the app and can be turned off or updated on their own. Browse the catalog under Settings → Plugins, add other catalog sources, and turn on automatic updates for official plugins.\n- **Upgrade the Monitor from the server page:** a server whose Monitor is out of date says so on its detail page, and the upgrade runs from there with its log.\n- **More file actions over the Monitor:** extract archives, edit in a terminal editor, upload and download on servers reached through the Monitor, and use the sudo key in their terminals.\n- **Run several snippets on several servers:** choose the order and whether to stop on an error, follow progress by server and step, retry what failed, or continue in a terminal.\n- **Wake terminals for synced input:** turning on input sync in a workspace shows which terminals are not connected and can wake them one by one or together.\n- **Terminal shortcuts and sorting:** optional Ctrl+C to copy a selection and Ctrl+A to select all; the terminal page can sort by server order or by when a server was added.\n- **Connection timeout setting:** 1 to 120 seconds, 15 by default, for every kind of connection.\n- **Back to Simple mode:** a server set up in Advanced mode can return to Simple mode, choosing the route to keep.\n- **Winter icon and snow:** a snowy app icon on iOS and Android, and optional snow on the home page that piles up on the bottom bar. Both are offered from December to February; the snow is off by default.\n\n### Changed\n\n- **ProxyCommand needs your approval on each device:** after updating, a server reached only through a ProxyCommand stays disconnected until you connect to it once by hand and approve the command. Commands that arrive through sync or a backup are asked about as well.\n- **Benchmarks start over:** benchmark results saved by earlier versions are not carried into the benchmark plugin.\n- **Post-quantum encryption for backups and sync:** new keys use ML-KEM-768 with X25519. An existing sync key is upgraded when you choose to; update your other devices first, since earlier versions cannot read what the upgraded key protects.\n- **Ready for Monitor 0.6.0:** the coming Monitor 0.6.0 only accepts this version of the app or later. Update the app on every device before upgrading the Monitor.\n- **API tokens and MCP policy ask for the password:** changing a Monitor API token or the global MCP policy now requires the account password.\n- **About page and status layout:** the About page is redesigned with its own update check, and the Crisp status layout is removed.\n\n### Fixed\n\n- **Security hardening:** stricter checks on file names and paths in transfers, archives, backups and shared folders, on plugin network access, and on snippets and agent credentials; updated Rust dependencies with known advisories.\n- **Sync and restore keep the server order:** restoring on another device also reconnects per-server settings, history and snippets to the right servers.\n- **Files written with sudo:** saving through sudo keeps the file's owner and permissions, and downloads keep their ordinary names.\n- **Servers with another way in keep refreshing:** a route that cannot be used in the background no longer stops the others from being tried.\n- **Status cards stuck at the wrong height:** cards no longer stay cut off or oversized after switching tabs.\n- **iOS terminal font:** a picked font file is kept after restarting the app.\n- **Theme store preview:** the preview no longer shows an extra row of colors.\n- **Untranslated labels:** the remaining English labels on the server page are translated in every language.\n\n中文更新日志：https://serverbox.lollipopkit.com/docs/zh/changelog/\n\n**Full Changelog**: https://github.com/lollipopkit/ServerBox/compare/v1.0.2155...v1.0.2209",
+          "downloadURL": "https://gh-proxy.com/https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2209/ServerBox_v1.0.2209_NoSign.ipa",
+          "size": 75423945,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -3845,6 +4180,32 @@
       ]
     },
     {
+      "name": "小浣熊阅读",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "subtitle": "搜书快一点，读书舒服一点",
+      "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
+      "screenshots": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/lagado-ios/images/bookshelf.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/lagado-ios/images/search.webp"
+      ],
+      "tintColor": "#315C50",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.29",
+          "buildVersion": "44",
+          "date": "2026-12-25T07:40:15Z",
+          "localizedDescription": "小浣熊阅读 0.1.29（构建 44），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 优化书源解析与大列表流畅度：规则表达式、JSONPath 与 CSS 选择器新增有界 LRU 缓存，同页多字段提取复用线程亲和的已解析 HTML/XPath 文档，将正文/评论/HTTP 朗读请求构建与登录检测中的同步 JS 移出 Swift 协作线程池，复用共享网络传输配置；发现页与书源管理共用预计算索引及查询缓存，改善海量书源场景下的列表响应速度。\n- 升级换源交互并新增失效书源自动切源：换源页展示当前来源状态、实时探测进度与候选响应延迟标签，支持按书源名/分组/最新章筛选、按响应速度排序、同作者过滤、按分组探测及长按候选项快捷置顶、编辑、停用或删除书源；阅读设置新增「书源失效时自动切换可用源」（默认开启），原书源已停用、被删或目录不可读时自动匹配健康同名源并对齐章节进度。\n- 新增后台悬浮听书与边听边自由浏览：退出阅读页后朗读可在后台继续并自动跨章续播，底栏上方浮现带封面缩略图与快捷控制的迷你听书条，点击随时回到当前听书章节；听书期间在阅读页内手动翻页或滚动浏览时不再强制拉回，底部弹出「回到朗读处」与「从此处续播」双键定位条。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成 913 项核心与模型测试及 iOS 15 模拟器构建回归，尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Aminark/legado-ios/releases/download/v0.1.29/legado-ios-v0.1.29-build44-unsigned.ipa",
+          "size": 33499879,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
       "name": "红果独立版",
       "bundleIdentifier": "com.ooiua.hongguo.ios",
       "developerName": "OOIUa",
@@ -3894,6 +4255,17 @@
       "url": "https://github.com/Leviidev/Husk/releases/tag/3.5.1"
     },
     {
+      "appID": "com.antunes.app",
+      "title": "Antunes 5.5 · 27 Dec 2026",
+      "identifier": "Antunes-release-5.5",
+      "caption": "Antunes 5.5 is available.",
+      "date": "2026-12-27T20:57:03Z",
+      "tintColor": "#222222",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Antunes/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Anyu1014/Antunes/releases/tag/5.5"
+    },
+    {
       "appID": "com.huami.awe",
       "title": "Awe 1.1.0 · 27 Dec 2026",
       "identifier": "Awe-release-v1.1.0",
@@ -3936,6 +4308,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AnymeX/images/news.png",
       "notify": true,
       "url": "https://github.com/RyanYuuki/AnymeX/releases/tag/v3.2.4"
+    },
+    {
+      "appID": "dev.margbug.mydouyin.ios",
+      "title": "MyDouyin 0.4.20 · 27 Dec 2026",
+      "identifier": "MyDouyin-release-mobile-v0.4.20",
+      "caption": "MyDouyin 0.4.20 is available.",
+      "date": "2026-12-27T16:18:33Z",
+      "tintColor": "#25F4EE",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/MyDouyin/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.20"
     },
     {
       "appID": "cz.kolbi.wqfiles",
@@ -4092,6 +4475,28 @@
       "url": "https://github.com/huami1314/orca-ios/releases/tag/v0.2.1"
     },
     {
+      "appID": "com.dtl21.Recon-Bolt",
+      "title": "Recon Bolt Revived 2.7.1 · 26 Dec 2026",
+      "identifier": "Recon Bolt Revived-release-v2.7.1",
+      "caption": "Recon Bolt Revived 2.7.1 is available.",
+      "date": "2026-12-26T15:01:03Z",
+      "tintColor": "#1D8BFF",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Recon-Bolt-Revived/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/TMaume/Recon-Bolt-Revived/releases/tag/v2.7.1"
+    },
+    {
+      "appID": "com.ephone.app",
+      "title": "ePhone 2.2.6 · 26 Dec 2026",
+      "identifier": "ePhone-release-v2.2.6-build.73",
+      "caption": "ePhone 2.2.6 is available.",
+      "date": "2026-12-26T12:27:09Z",
+      "tintColor": "#70C060",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ePhone/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/ePhone-ios/ePhone/releases/tag/v2.2.6-build.73"
+    },
+    {
       "appID": "ani.baka",
       "title": "AniBaka 5.3.1 · 26 Dec 2026",
       "identifier": "AniBaka-release-5.3.1+261226",
@@ -4101,6 +4506,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AniBaka/images/news.png",
       "notify": true,
       "url": "https://github.com/AniBakaBaka/AniBaka/releases/tag/5.3.1+261226"
+    },
+    {
+      "appID": "com.weiranzhang.Hackers",
+      "title": "Hackers 5.7.0 · 26 Dec 2026",
+      "identifier": "Hackers-release-v5.7.0+181",
+      "caption": "Hackers 5.7.0 is available.",
+      "date": "2026-12-26T10:48:13Z",
+      "tintColor": "#1C1C1E",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Hackers/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/weiran/Hackers/releases/tag/v5.7.0+181"
     },
     {
       "appID": "com.linkpass.kazumi",
@@ -4235,6 +4651,17 @@
       "url": "https://github.com/EPXiaohua/MD3Music-iOS/releases/tag/v6.4.1+56"
     },
     {
+      "appID": "com.epiboly.legado",
+      "title": "小浣熊阅读 0.1.29 · 25 Dec 2026",
+      "identifier": "小浣熊阅读-release-v0.1.29",
+      "caption": "小浣熊阅读 0.1.29 is available.",
+      "date": "2026-12-25T07:40:15Z",
+      "tintColor": "#315C50",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/lagado-ios/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Aminark/legado-ios/releases/tag/v0.1.29"
+    },
+    {
       "appID": "org.zhaohe.MiniWatts",
       "title": "MiniWatts 1.8.0 · 25 Dec 2026",
       "identifier": "MiniWatts-release-v1.8.0",
@@ -4268,6 +4695,17 @@
       "url": "https://github.com/vcmi/vcmi/releases/tag/1.8.0"
     },
     {
+      "appID": "com.sngx.getipa",
+      "title": "Getipa 1.5.9 · 24 Dec 2026",
+      "identifier": "Getipa-release-v1.5.9",
+      "caption": "Getipa 1.5.9 is available.",
+      "date": "2026-12-24T14:54:28Z",
+      "tintColor": "#7030E0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Getipa/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.5.9"
+    },
+    {
       "appID": "com.zarz.mornye",
       "title": "Mornye 5.6.0 · 24 Dec 2026",
       "identifier": "Mornye-release-v5.6.0",
@@ -4288,6 +4726,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Erosion-CN/images/news.png",
       "notify": true,
       "url": "https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.19"
+    },
+    {
+      "appID": "com.lollipopkit.toolbox",
+      "title": "ServerBox 1.0.2209 · 24 Dec 2026",
+      "identifier": "ServerBox-release-v1.0.2209",
+      "caption": "ServerBox 1.0.2209 is available.",
+      "date": "2026-12-24T06:39:16Z",
+      "tintColor": "#E06060",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ServerBox/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/lollipopkit/ServerBox/releases/tag/v1.0.2209"
     },
     {
       "appID": "com.coolapk.desktop",
@@ -4312,6 +4761,17 @@
       "url": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/tag/v1.8.0"
     },
     {
+      "appID": "com.example.pilinara",
+      "title": "PiliNara 2.2.2 · 24 Dec 2026",
+      "identifier": "PiliNara-release-2.2.2",
+      "caption": "PiliNara 2.2.2 is available.",
+      "date": "2026-12-24T05:15:03Z",
+      "tintColor": "#50B070",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PiliNara/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Starfallan/PiliNara/releases/tag/2.2.2"
+    },
+    {
       "appID": "com.nusanx.studio",
       "title": "NusaNX NusaNX-0.5.1 · 24 Dec 2026",
       "identifier": "NusaNX-release-NusaNX-0.5.1",
@@ -4321,6 +4781,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/NusaNX/images/news.webp",
       "notify": true,
       "url": "https://github.com/optimalabsistem/NusaNX/releases/tag/NusaNX-0.5.1"
+    },
+    {
+      "appID": "app.altriayu.jellume",
+      "title": "Jellume 1.30.4 · 24 Dec 2026",
+      "identifier": "Jellume-release-direct-v1.30.4+160-g63705b967398",
+      "caption": "Jellume 1.30.4 is available.",
+      "date": "2026-12-24T03:58:59Z",
+      "tintColor": "#D0E0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Jellume/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/eater-altria/Jellume/releases/tag/direct-v1.30.4+160-g63705b967398"
     },
     {
       "appID": "com.mori.downloader",
@@ -4376,6 +4847,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Breeze/images/news.png",
       "notify": true,
       "url": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.5"
+    },
+    {
+      "appID": "mumu.pduola.HDManager",
+      "title": "HDmanager 0.7.3 · 23 Dec 2026",
+      "identifier": "HDmanager-release-v0.7.3",
+      "caption": "HDmanager 0.7.3 is available.",
+      "date": "2026-12-23T08:08:16Z",
+      "tintColor": "#242529",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HDmanager/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/hseons/WQManager/releases/tag/v0.7.3"
     },
     {
       "appID": "mumu.pduola.WQManager",
@@ -4453,6 +4935,17 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Venera-Next/images/news.png",
       "notify": true,
       "url": "https://github.com/CyrilPeng/Venera-Next/releases/tag/v1.21.0"
+    },
+    {
+      "appID": "com.zhosix.glass",
+      "title": "LiquidGlassHelper 1.0.6 · 22 Dec 2026",
+      "identifier": "LiquidGlassHelper-release-v1.0.6",
+      "caption": "LiquidGlassHelper 1.0.6 is available.",
+      "date": "2026-12-22T03:49:57Z",
+      "tintColor": "#A0C0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/LiquidGlassHelper/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/zhosix/LiquidGlassHelper/releases/tag/v1.0.6"
     },
     {
       "appID": "org.eu.eslzzyl.Pixiv-SwiftUI",
@@ -4585,6 +5078,28 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/AniCh/images/news.png",
       "notify": true,
       "url": "https://github.com/Sle2p/AniCh/releases/tag/1.5.32"
+    },
+    {
+      "appID": "opensource.pikapika",
+      "title": "Pikapika 1.8.32 · 19 Dec 2026",
+      "identifier": "Pikapika-release-v1.8.32",
+      "caption": "Pikapika 1.8.32 is available.",
+      "date": "2026-12-19T12:08:32Z",
+      "tintColor": "#F080A0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Pikapika/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/ComicSparks/pikapika/releases/tag/v1.8.32"
+    },
+    {
+      "appID": "com.kyumin.Music.Luma",
+      "title": "Luma Music 1.0 · 18 Dec 2026",
+      "identifier": "Luma Music-release-v1.0.0-rc4",
+      "caption": "Luma Music 1.0 is available.",
+      "date": "2026-12-18T17:32:23Z",
+      "tintColor": "#007AFF",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Luma-Music/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/GimGyumin/Luma-Music/releases/tag/v1.0.0-rc4"
     },
     {
       "appID": "dev.huichen.atlas",
