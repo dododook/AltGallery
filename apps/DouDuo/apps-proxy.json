@@ -19,11 +19,11 @@
       "tintColor": "#FE2C55",
       "versions": [
         {
-          "version": "3.1.1",
-          "date": "2026-12-21T13:07:22Z",
-          "localizedDescription": "# DouDuo 3.1.1\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 胶囊大小可调：设置 → 胶囊 → 胶囊大小，点进去回到首页，屏幕中间出滑块，拖动时右侧按钮列和导航胶囊实时变大变小；没调过时折叠屏展开会自动放大一些\n- 私信：进聊天马上就能打字，点发送后消息立刻上屏，后台等私信连上再发出，不用再盯着「输入框连接中」干等\n\n## 修复\n- 秒开：打开 App 时偶尔又要转圈加载，现在 Wi-Fi 下会提前留好几条短视频，冷启动直接开播（省流量模式下也保留）\n- 私信：发送一条后键盘不再自动收起，可以连续发\n- 关注：在视频页点关注成功后，头像旁的加号立刻变成对勾\n- 「我的」：从菜单点「我的」不再跳到信息页\n- 转发面板：窄屏上分享按钮不再被截断，放不下时自动缩小\n- 概念模式：从作者主页点开的视频，右侧按钮不再压住时间和电量\n- 评论：在作者主页、搜索等列表里打开的视频，评论里点头像能进作者主页\n- 灵动岛：偶尔出现横跨整屏的空胶囊圈\n\n## 优化\n- 清理了一批用不到的旧代码，安装包更精简\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
-          "size": 24542189,
+          "version": "3.3.0",
+          "date": "2026-12-25T12:07:02Z",
+          "localizedDescription": "# DouDuo 3.3.0\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n- 壁纸广场横屏、竖屏都收，可以按横竖筛选\n- 不连电视也能逛壁纸广场、分享作品\n- 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n## 优化\n- 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n## 修复\n- 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n## 使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n- 未公开的作品不能发到壁纸广场\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+          "size": 25364557,
           "minOSVersion": "26.0"
         }
       ]
@@ -32,14 +32,14 @@
   "news": [
     {
       "appID": "me.rrmm.douduo",
-      "title": "DouDuo 3.1.1 · 21 Dec 2026",
-      "identifier": "DouDuo-release-v3.1.1",
-      "caption": "DouDuo 3.1.1 is available.",
-      "date": "2026-12-21T13:07:22Z",
+      "title": "DouDuo 3.3.0 · 25 Dec 2026",
+      "identifier": "DouDuo-release-v3.3.0",
+      "caption": "DouDuo 3.3.0 is available.",
+      "date": "2026-12-25T12:07:02Z",
       "tintColor": "#FE2C55",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/DouDuo/images/news.png",
       "notify": true,
-      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.1.1"
+      "url": "https://github.com/81199000/DouDuo/releases/tag/v3.3.0"
     }
   ]
 }

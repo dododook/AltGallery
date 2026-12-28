@@ -21,11 +21,11 @@
       "tintColor": "#00C7A5",
       "versions": [
         {
-          "version": "1.3.7",
-          "date": "2026-12-14T06:27:38Z",
-          "localizedDescription": "## WQGuard v1.3.7 (Build 28)\n\n### Highlights / 更新摘要\n\n#### 1. Fix Preinstalled Official Apple `iTunes Store` & Stock App Registry False Positive (Issue #3)\nResolved a false positive reported in [Issue #3](https://github.com/Kianuni/WQGuard/issues/3) on unmodified HK iPhone 17 `pymobiledevice3 apps list` JSON exports where Apple's preinstalled removable **iTunes Store** (`com.apple.MobileStore`) was flagged as high risk, while further strengthening spoofing defenses against third-party `com.apple.*` impersonation:\n- **Canonical Removable Apple Stock Inventory Expansion**: Added `com.apple.MobileStore` (`\"iTunes Store\"`) and 14 additional official Apple iOS/iPadOS first-party apps from Apple's Deployment Guide (`com.apple.rsvp` + internal group prefix `group.rsvp.`, `com.apple.music.classical`, `com.apple.visionproapp`, `com.apple.musicapps.remote`, `com.apple.FinalCutApp`, `com.apple.FinalCutApp.companion`, `com.apple.mobilelogic`, `com.apple.AppStoreConnect`, `com.apple.Research`, `com.apple.classroom`, `com.apple.schoolwork.ClassKitApp`, `com.apple.business-essentials`, `com.apple.ios.configurator`, `com.apple.iCloudDriveApp`) to `InstalledAppRegistryScanner.canonicalRemovableAppleStockBundleIds` and `CSStore2Parser.builtInChineseNames`.\n- **Anti-Spoofing Hardening in `InstalledAppRegistryScanner.isAppleSystemOrFirstPartyApp`**:\n  - Moved third-party App Group, sideload-infrastructure, wallet/messenger impersonation, bare `*` keychain wildcard, and explicit non-Apple/wildcard `application-identifier` checks ahead of early Apple signer (`Apple iPhone OS Application Signing` / `Software Signing`) and non-`com.apple.` first-party checks.\n  - Required any unlisted explicit `Entitlements[\"com.apple.developer.team-identifier\"]` on staged canonical removable stock bundles to carry a matching dot-qualified `<TEAM>.com.apple.<BundleID>` identifier even when `no-sandbox` is absent — ensuring personal/enterprise/ad-hoc/TrollStore `com.apple.MobileStore` imitations continue to trigger `HIGH_RISK`.\n\n---\n\n### Verification & Checksums / 验证与校验\n\n- **XCTest Suite (`-strict-concurrency=complete`)**: **50 suites / 1,022 tests passed**, 0 failures, 0 skipped, **0 warnings in `Sources/WQGuardCore`**\n- **CLI Self-Audit**: `wqguard-cli --ipa WQGuard_v1.3.7.ipa --format json` → `\"riskTier\" : \"KNOWN_TOOL\"`, exit code `0`\n- **`WQGuard_v1.3.7.ipa`** (`2,790,172` bytes / `2.7M`)\n  - **SHA-256**: `6c06e737535171ab0ae7d6c5ff18bfd814bf01db9d28cf4c3e097c086a8a1e20`\n\n### Release Assets / 发布附件\n\n1. `WQGuard_v1.3.7.ipa` — Unsigned/ad-hoc sideloadable iOS IPA (`Build 28`)\n2. `WQGuard-Brotli-Shield.sgmodule` — Surge Shield Module (`#!version=1.3.7`)\n3. `WQGuard-Brotli-Shield.module` — Shadowrocket Shield Module (`#!version=1.3.7`)\n4. `WQGuard-Brotli-Shield.conf` — Quantumult X Shield Config (`#!version=1.3.7`)\n5. `WQGuard-Brotli-Shield.plugin` — Loon Shield Plugin (`#!version=1.3.7`)\n6. `WQGuard-Brotli-Shield.stoverride` — Stash Shield Override (`#!version=1.3.7`)",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
-          "size": 2790172,
+          "version": "1.4.2",
+          "date": "2026-12-23T14:39:25Z",
+          "localizedDescription": "### 更新内容\n\n- 新增 `CVE-2026-114015` 本机隧道 TLS 劫持高危检测，覆盖畸形叶子证书剥离特征、`wloc-mitm` 与 `boringfail` 载荷、`com.apple.private.necp*` / `neagent*` 私有网络拦截权限，以及侧载 `NetworkExtension` 隧道配合 `/clls/wloc` 的本机回环劫持元组（支持 Go `__rodata`、Rust `__const` 非 NUL 字符串表及跨组件拆分包）。\n- 新增侧载全机流量隧道前置提醒（`NetworkExtension:SideloadedTunnel`，留意级），无需声明 App Groups 即可识别含 `packet-tunnel-provider`、`allow-vpn`、`com.apple.networkextension.*` 或 `NEPacketTunnelProvider` 的非商店侧载包与未签名扩展；正版 App Store 与 TestFlight 代理客户端、自编译常规 VPN（仅报留意、不误报高危）及 IoT `NEHotspot*` 配网应用均保持零误报。\n- 新增 `installation_proxy`（`PluginKitPlugins`）与 `xcrun devicectl`（`appExtensions` / `ExtensionKit`）已安装隧道扩展权限盘点，同时补齐 Apple 原生网络与共享系统服务、自封签 `.systemextension` 嵌套包兼容。\n- 调整多端防 Brotli 溢出护盾规则与测试套件版本至 `v1.4.2`（`Build 31`，53 个 XCTest 套件共 1,040 项自动化测试全部通过）。\n\n### Release Notes (English)\n\n- Added high-risk static and registry detection for `CVE-2026-114015` on-device TLS MITM payloads, covering malformed X.509 leaf `TBSCertificate` stripping routines, `wloc-mitm` and `boringfail` indicators, restricted `com.apple.private.necp*` / `neagent*` entitlements, and split-component `NetworkExtension` + `/clls/wloc` local loopback hijack tuples across Mach-O, Go `__rodata`, and Rust `__const` sections.\n- Added caution-tier detection (`NetworkExtension:SideloadedTunnel`) for non-App-Store and non-TestFlight sideloaded apps and extensions declaring full-traffic tunnel capabilities with zero App Groups, while keeping verified App Store / TestFlight VPN clients, Apple system services, and IoT `NEHotspot*` helpers free of false positives.\n- Extended `LockdownInstProxyClient` and `InstalledAppRegistryScanner` to parse `PluginKitPlugins`, `ExtensionKit` extension attributes, and `devicectl` `appExtensions` snapshots, alongside self-sealed `.systemextension` nested bundle support.\n- Updated multi-client Brotli downgrade shields and test suites to `v1.4.2` (`Build 31`, 1,040 passing tests across 53 XCTest suites).\n\n### 产物校验 (SHA-256)\n\n| 文件 | 大小 / 平台 | SHA-256 |\n|---|---|---|\n| `WQGuard_v1.4.2.ipa` | 2.9 MB | `7e1e7f160a45b4e9a5153053ff30a229f1d77ab043c102165b7e98c9dc356ba3` |\n| `WQGuard-Brotli-Shield.sgmodule` | Surge | `9c3853cba95335fc32e74cc08e34eb8f9a29856a02dc3b2e3993e2a2ec72f0e3` |\n| `WQGuard-Brotli-Shield.module` | Shadowrocket | `e696f07d38d1e7a30a845d71f81c15bdeec26f70d0a9c3d29f9692fd4cae1c4f` |\n| `WQGuard-Brotli-Shield.conf` | Quantumult X | `5d14a68211afd8d19c529d32294c8f178e9f3966c41fc2da48bb18b8bb13ba3f` |\n| `WQGuard-Brotli-Shield.plugin` | Loon | `da34c10c7a79e2e980fe8e61f901ede115dee8bccfe8301843be45f09ad3e8ad` |\n| `WQGuard-Brotli-Shield.stoverride` | Stash | `0cbae7d5c380e6655ee8b8e74c213c0f9ee9dffcefa9a2f1f6f55a0be831432f` |",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Kianuni/WQGuard/releases/download/v1.4.2/WQGuard_v1.4.2.ipa",
+          "size": 3027285,
           "minOSVersion": "16.0"
         }
       ]
@@ -34,14 +34,14 @@
   "news": [
     {
       "appID": "com.wqguard.app",
-      "title": "WQGuard 1.3.7 · 14 Dec 2026",
-      "identifier": "WQGuard-release-v1.3.7",
-      "caption": "WQGuard 1.3.7 is available.",
-      "date": "2026-12-14T06:27:38Z",
+      "title": "WQGuard 1.4.2 · 23 Dec 2026",
+      "identifier": "WQGuard-release-v1.4.2",
+      "caption": "WQGuard 1.4.2 is available.",
+      "date": "2026-12-23T14:39:25Z",
       "tintColor": "#00C7A5",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WQGuard/images/news.png",
       "notify": true,
-      "url": "https://github.com/Kianuni/WQGuard/releases/tag/v1.3.7"
+      "url": "https://github.com/Kianuni/WQGuard/releases/tag/v1.4.2"
     }
   ]
 }

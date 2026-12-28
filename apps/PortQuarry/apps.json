@@ -20,11 +20,11 @@
       "tintColor": "#70C0F0",
       "versions": [
         {
-          "version": "0.8.2",
-          "date": "2026-12-21T23:04:40Z",
-          "localizedDescription": "## Changes\n\n- Minecraft PE now tracks the movement and camera fingers separately. A move on the direction pad no longer starts a wait for the first camera move in the same frame. Slow camera pans can still stutter. [#100](https://github.com/atomsprout/portquarry/issues/100)\n- The ARM interpreter uses faster paths for common function returns, bit operations and SIMD instructions.\n- OpenGL ES resolves two frequently used drawing functions once per graphics library. It still reads updated vertex and color data on each draw.\n\n## Compatibility\n\nTested on iPhone 14 and Pixel 10 Pro. These changes do not guarantee 60 FPS in every game. Angry Birds Rio 2.6.1 can still slow down in levels. Shadow Fight 2 1.9.21 can still show error 576 on restart. Keep your save and avoid reinstalling.\n\n## Downloads\n\n- Android arm64 APK signed with the project release key\n- Unsigned iOS arm64 IPA for signing with your own profile\n- SHA-256 checksums for both files\n\nNo system firmware is bundled.",
-          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.8.2/PortQuarry-0.8.2-iOS-arm64-unsigned.ipa",
-          "size": 3529916,
+          "version": "0.9.0",
+          "date": "2026-12-27T05:55:42Z",
+          "localizedDescription": "Thank you, [@Movesxml](https://github.com/Movesxml), for contributing device transfers, Gnoix integration, appearance settings and Home button feedback in [#133](https://github.com/atomsprout/portquarry/pull/133). [#135](https://github.com/atomsprout/portquarry/pull/135) brings the second part of that work to 0.9.0.\n\n## Move between iPhone, iPad and Android\n\n1. Install 0.9.0 and the iOS 6 firmware on both devices.\n2. On the source, open Settings → **Move to Another Device** → **Export All Records…**. Save the `.pqbackup` privately and transfer it to the destination.\n3. **Back up the destination first. Import replaces all guest records and imported apps.** Select **Import All Records…**, choose the file and confirm.\n4. Check your apps and saves before deleting anything from the source.\n\nThe backup includes guest records, photos, app data and imported apps. It is unencrypted. Firmware and host settings are separate. Android can now list IPAs from either Documents or Documents/Apps. Unpacked .app bundles are listed only on iOS. [Transfer guide](https://github.com/atomsprout/portquarry/blob/v0.9.0/docs/app-management.md)\n\n## Other changes\n\n- Choose a light or dark appearance or follow the system. Both hosts now show the PortQuarry logo during startup. The iPhone Home button adds haptic feedback on supported devices.\n- Gnoix multitasking guests gain an experimental JIT option. Classic launches retain the existing debugger route. [JIT setup](https://github.com/atomsprout/portquarry/blob/v0.9.0/docs/interpreter.md#arm64-jit)\n\n## Downloads\n\nThe Android arm64 APK is signed. The iOS arm64 IPA needs signing. Neither package includes firmware. SHA-256 checksums are attached.",
+          "downloadURL": "https://github.com/atomsprout/portquarry/releases/download/v0.9.0/PortQuarry-0.9.0-iOS-arm64-unsigned.ipa",
+          "size": 3776514,
           "minOSVersion": "17.0"
         }
       ]
@@ -33,14 +33,14 @@
   "news": [
     {
       "appID": "dev.portquarry.ios",
-      "title": "PortQuarry 0.8.2 · 21 Dec 2026",
-      "identifier": "PortQuarry-release-v0.8.2",
-      "caption": "PortQuarry 0.8.2 is available.",
-      "date": "2026-12-21T23:04:40Z",
+      "title": "PortQuarry 0.9.0 · 27 Dec 2026",
+      "identifier": "PortQuarry-release-v0.9.0",
+      "caption": "PortQuarry 0.9.0 is available.",
+      "date": "2026-12-27T05:55:42Z",
       "tintColor": "#70C0F0",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PortQuarry/images/news.png",
       "notify": true,
-      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.8.2"
+      "url": "https://github.com/atomsprout/portquarry/releases/tag/v0.9.0"
     }
   ]
 }

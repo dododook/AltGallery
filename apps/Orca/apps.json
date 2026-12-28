@@ -21,11 +21,11 @@
       "tintColor": "#151619",
       "versions": [
         {
-          "version": "0.1.10",
-          "date": "2026-12-08T17:12:32Z",
-          "localizedDescription": "**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.1.9...v0.1.10",
-          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.1.10/Orca-iOS-v0.1.10-unsigned.ipa",
-          "size": 15354937,
+          "version": "0.2.1",
+          "date": "2026-12-26T16:23:01Z",
+          "localizedDescription": "### Added\n\n- A Usage widget for the Home Screen, small and medium: an agent's limits, how full they are and when they reset, with a button that has the computer read them again. It needs an app group from whoever signs the app.\n- A space in the empty field takes the suggested prompt, as a swipe does, and the suggestion says so.\n\n### Changed\n\n- Writing is always in the card, with the model beside the +. The one-line form used while the phone stood half open is gone.\n- Beside a list on an unfolded iPhone Duo, the composer rests level with the list's bar.\n\n### Fixed\n\n- The relay session was let go about half a minute after leaving the app, so coming back meant connecting again. It is kept, as before 0.2.0.\n- A chat whose model choices couldn't be read as it opened offered only the agent in its menu until a turn ended. They are read again.\n- A long chat could scroll up by itself a moment after it opened.\n- A message of only a file showed twice after it was sent.\n- A queued message showed no buttons and no sign of waiting until the computer had listed it. It shows as on its way.\n- The model chip could overlap the words in the composer on iPhone Duo.\n\n\n---\n\n## What's Changed\n* fix(composer): stop the model chip overlapping the text on iPhone Duo by @Ssiswent in https://github.com/huami1314/orca-ios/pull/9\n* fix(chat): stop a file-only message showing twice after it is sent by @Ssiswent in https://github.com/huami1314/orca-ios/pull/10\n* fix(chat): stop a long chat scrolling up by itself after it opens by @Ssiswent in https://github.com/huami1314/orca-ios/pull/12\n* feat(home): add a Home Screen usage widget with a refresh button by @Ssiswent in https://github.com/huami1314/orca-ios/pull/15\n\n## New Contributors\n* @Ssiswent made their first contribution in https://github.com/huami1314/orca-ios/pull/9\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.2.0...v0.2.1",
+          "downloadURL": "https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa",
+          "size": 20966216,
           "minOSVersion": "26.0"
         }
       ]
@@ -34,14 +34,14 @@
   "news": [
     {
       "appID": "com.thm.orcaios",
-      "title": "Orca 0.1.10 · 08 Dec 2026",
-      "identifier": "Orca-release-v0.1.10",
-      "caption": "Orca 0.1.10 is available.",
-      "date": "2026-12-08T17:12:32Z",
+      "title": "Orca 0.2.1 · 26 Dec 2026",
+      "identifier": "Orca-release-v0.2.1",
+      "caption": "Orca 0.2.1 is available.",
+      "date": "2026-12-26T16:23:01Z",
       "tintColor": "#151619",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Orca/images/news.webp",
       "notify": true,
-      "url": "https://github.com/huami1314/orca-ios/releases/tag/v0.1.10"
+      "url": "https://github.com/huami1314/orca-ios/releases/tag/v0.2.1"
     }
   ]
 }

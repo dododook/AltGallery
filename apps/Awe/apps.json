@@ -1,0 +1,42 @@
+{
+  "name": "Awe",
+  "subtitle": "Awe AltStore source by AltGallery & altgen",
+  "description": "Auto-updated AltStore source for Awe",
+  "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Awe/icon.png",
+  "website": "https://github.com/huami1314/Awe",
+  "tintColor": "#FE2C55",
+  "apps": [
+    {
+      "name": "Awe",
+      "bundleIdentifier": "com.huami.awe",
+      "developerName": "huami1314",
+      "subtitle": "第三方抖音客户端，适配 iPhone Duo",
+      "localizedDescription": "第三方抖音客户端，适配 iPhone Duo 与普通 iPhone。视频流、弹幕倍速、清屏画中画、听抖音、评论私信，折叠屏外屏/内屏/半折分别适配。需要 iOS 26 以上，安装包为未签名 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Awe/icon.png",
+      "tintColor": "#FE2C55",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-27T20:30:52Z",
+          "localizedDescription": "- 修复带耳机看视频时的回音\n- 倍速锁定后可以恢复正常速度\n- 弹幕可以自选颜色，还有随机色、彩虹色，也能调显示行数\n- 数据流和作者主页能手动刷新\n- 主页作品显示点赞数，标出刚看过的那条\n- 私信显示对方头像",
+          "downloadURL": "https://github.com/huami1314/Awe/releases/download/v1.1.0/Awe.ipa",
+          "size": 8134554,
+          "minOSVersion": "26.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "appID": "com.huami.awe",
+      "title": "Awe 1.1.0 · 27 Dec 2026",
+      "identifier": "Awe-release-v1.1.0",
+      "caption": "Awe 1.1.0 is available.",
+      "date": "2026-12-27T20:30:52Z",
+      "tintColor": "#FE2C55",
+      "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Awe/images/news.png",
+      "notify": true,
+      "url": "https://github.com/huami1314/Awe/releases/tag/v1.1.0"
+    }
+  ]
+}

@@ -16,11 +16,11 @@
       "tintColor": "#FB3728",
       "versions": [
         {
-          "version": "0.25.1",
-          "date": "2026-12-15T15:21:21Z",
-          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.25.1\r\n\r\nThis is a minor release that fixes issues found in 0.25.0. For the complete list of changes, see the [0.25.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.25.0).\r\n\r\n### Bug Fixes\r\n\r\n- Fixed an issue where some iOS built-in fonts would appear blank or use the wrong glyphs on webpages.\r\n- Fixed an issue where iCloud Passwords autofill would enter the password twice on iOS 18 and earlier.",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
-          "size": 111138226,
+          "version": "0.26.1",
+          "date": "2026-12-23T20:09:29Z",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.26.0...0.26.1\r\n\r\nThis is a minor release that fixes issues found in 0.26.0. For the complete list of changes, see the [0.26.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.26.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where tabs would freeze or show blank content after closing another tab from the tab overview.\r\n- Fixed an issue where some fixed or sticky elements would lag behind the toolbar animation.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa",
+          "size": 111415080,
           "minOSVersion": "13.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.minh-ton.Reynard",
-      "title": "Reynard Browser 0.25.1 · 15 Dec 2026",
-      "identifier": "Reynard Browser-release-0.25.1",
-      "caption": "Reynard Browser 0.25.1 is available.",
-      "date": "2026-12-15T15:21:21Z",
+      "title": "Reynard Browser 0.26.1 · 23 Dec 2026",
+      "identifier": "Reynard Browser-release-0.26.1",
+      "caption": "Reynard Browser 0.26.1 is available.",
+      "date": "2026-12-23T20:09:29Z",
       "tintColor": "#FB3728",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Reynard-Browser/images/news.png",
       "notify": true,
-      "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.25.1"
+      "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.26.1"
     }
   ]
 }

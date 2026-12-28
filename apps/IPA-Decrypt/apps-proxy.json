@@ -20,11 +20,11 @@
       "tintColor": "#5B4BB5",
       "versions": [
         {
-          "version": "1.1.5",
-          "date": "2026-12-13T11:29:27Z",
-          "localizedDescription": "# IPA Decrypt · macOS 1.2.6 / iOS 1.1.5\n\nThis release adds optional Store-account redaction for decrypted IPA exports and fixes re-decryption when a previous output already exists.\n\n## macOS 1.2.6 (build 18)\n\n- Show an optional **Remove App Store account metadata** checkbox when exporting a decrypted IPA. It remains off by default.\n- Create a separate redacted copy that removes every `SC_Info` directory and clears Apple ID, account-name, purchaser, and downloader fields from `iTunesMetadata.plist`.\n- Preserve the original encrypted IPA, the default decrypted package, application/version metadata, and the separate `_MASReceipt` receipt.\n- Replace an existing decrypted IPA atomically when re-decrypting a job. A failed attempt leaves the previous successful package intact.\n- Expose an existing decrypted package again even if a later re-decrypt attempt failed.\n\n## iOS 1.1.5 (build 15)\n\n- Ask whether to keep or remove account metadata before exporting or sharing a decrypted IPA. Keeping the metadata remains the default path.\n- Remove nested `SC_Info` content and account identifiers only in the explicitly requested redacted copy.\n- Replace existing decrypted output atomically during re-decryption and preserve the previous package until the new one is complete.\n\n## Why\n\nAn IPA downloaded from the App Store normally contains purchaser metadata and FairPlay licenses. Once the tool produces a package intended for sharing or collaboration, users should be able to remove account-identifying data without changing the default behavior.\n\nThe separate re-decryption failure came from writing a new package over an existing file with a non-replacing move. The new flow stages and verifies the complete replacement first, then swaps it into place.\n\n## Validation\n\n- Synthetic tests decrypt an ARMv7 + ARM64 universal IPA into an already-occupied destination and verify replacement.\n- The same tests verify that the normal decrypted package retains `SC_Info` and account metadata while the optional redacted copy removes them.\n- macOS and iOS Release builds, packaged Mac startup/resources, offline Swift tests, Go tests, vet, race tests, dependency locks, and release-input checks pass.\n- GitHub Source checks and the macOS 15 release-candidate workflow pass.\n\n## 中文\n\n本版本为解密 IPA 的导出增加可选脱敏：默认仍导出完整解密包，用户主动选择时才生成移除 `SC_Info` 和账户标识的独立副本。原始加密 IPA、默认解密包及 `_MASReceipt` 保持不变。\n\n同时修复已有解密结果时重新解密失败的问题。新包完成前旧包保持可用，生成成功后再原子替换，避免文件已存在错误。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-macOS-1.2.6-arm64.dmg` · Apple Silicon · macOS 15+. Ad-hoc signed and not notarized.\n- `IPA-Decrypt-iOS-1.1.5-unsigned.ipa` · iOS 16+. Sign with a method supported by your device before installation.\n- `IPA-Decrypt-source.zip` · Source preparation archive. Generated runtime resources must be prepared as described in the build guide.\n- `SHA256SUMS` · SHA-256 checksums for all release assets.\n\nThe iOS package is unsigned. macOS uses an ad-hoc signature and requires the standard Gatekeeper confirmation documented in the installation guide.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.7/IPA-Decrypt-iOS-1.1.5-unsigned.ipa",
-          "size": 100203661,
+          "version": "1.1.7",
+          "date": "2026-12-27T17:32:07Z",
+          "localizedDescription": "# IPA Decrypt · macOS 1.2.8 / iOS 1.1.7\n\nThis maintenance release improves App Store request diagnostics on both platforms and adds dark and tinted app icons on iOS.\n\n## macOS 1.2.8 (build 20)\n\n- Failed store requests now show redacted Apple failure codes and HTTP status values in error messages and failed processing records. This covers free-license acquisition, version lookup and download requests.\n- Preserve the numeric Apple failure code when a `2059` temporarily-unavailable response triggers a fallback purchase attempt that also fails.\n\n## iOS 1.1.7 (build 17)\n\n- Include the same App Store request diagnostics and retry-code preservation as macOS.\n- Add dark and tinted app icon variants for iOS 18 and later appearance modes. The icons were originally designed and contributed by [@zclg7766-beep](https://github.com/zclg7766-beep) ([#14](https://github.com/Re13orn/IPA-Decrypt/issues/14)).\n\n## Validation\n\n- macOS and iOS Release builds pass.\n- Go tests cover numeric failure-code classification, fallback retry metadata preservation and redaction of raw error text; the offline Swift suite passes.\n- iOS `Assets.car` contains light, `UIAppearanceDark` and `ISAppearanceTintable` 1024×1024 AppIcon renditions.\n- The packaged macOS app passes ad-hoc signature verification and offline startup/helper checks; the DMG is mounted and verified.\n- The unsigned iOS device IPA passes installation-resource and platform checks.\n- Release source, dependency-lock and installation checks pass.\n- The failure-diagnostic path was verified with synthetic metadata and bridge tests. The account-specific authorization failure reported in #13 was not reproduced with a real account during this release validation.\n\n## 中文\n\n本次维护更新改进了两端的 App Store 请求诊断，并为 iOS 增加深色与着色应用图标。\n\n- 商店请求失败时，错误提示与失败任务记录会显示脱敏的 Apple 错误码或 HTTP 状态，覆盖免费授权获取、版本查询与下载请求。\n- Apple 返回 `2059` 临时不可用并触发备用购买参数重试时，如果重试仍失败，会保留首次返回的数字错误码。\n- iOS 1.1.7 同步上述诊断修复，并新增适用于 iOS 18 及以上外观模式的深色与着色图标。图标由 [@zclg7766-beep](https://github.com/zclg7766-beep) 原创设计并贡献（[#14](https://github.com/Re13orn/IPA-Decrypt/issues/14)）。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-macOS-1.2.8-arm64.dmg` · Apple Silicon · macOS 15+. Ad-hoc signed and not notarized.\n- `IPA-Decrypt-iOS-1.1.7-unsigned.ipa` · iOS 16+. Sign with a method supported by your device before installation.\n- `IPA-Decrypt-source.zip` · Source preparation archive. Generated runtime resources must be prepared as described in the build guide.\n- `SHA256SUMS` · SHA-256 checksums for all release assets.\n\nThe iOS package is unsigned. macOS uses an ad-hoc signature and requires the standard Gatekeeper confirmation documented in the installation guide.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.9/IPA-Decrypt-iOS-1.1.7-unsigned.ipa",
+          "size": 100704056,
           "minOSVersion": "16.0"
         }
       ]
@@ -33,14 +33,14 @@
   "news": [
     {
       "appID": "local.ipalab.app",
-      "title": "IPA Decrypt 1.1.5 · 13 Dec 2026",
-      "identifier": "IPA Decrypt-release-v1.2.7",
-      "caption": "IPA Decrypt 1.1.5 is available.",
-      "date": "2026-12-13T11:29:27Z",
+      "title": "IPA Decrypt 1.1.7 · 27 Dec 2026",
+      "identifier": "IPA Decrypt-release-v1.2.9",
+      "caption": "IPA Decrypt 1.1.7 is available.",
+      "date": "2026-12-27T17:32:07Z",
       "tintColor": "#5B4BB5",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/IPA-Decrypt/images/news.png",
       "notify": true,
-      "url": "https://github.com/Re13orn/IPA-Decrypt/releases/tag/v1.2.7"
+      "url": "https://github.com/Re13orn/IPA-Decrypt/releases/tag/v1.2.9"
     }
   ]
 }
