@@ -16,11 +16,11 @@
       "tintColor": "#384048",
       "versions": [
         {
-          "version": "0.2.3",
-          "date": "2026-12-28T00:33:14Z",
+          "version": "0.2.4",
+          "date": "2026-12-28T16:32:43Z",
           "localizedDescription": "* Fixes and improvements",
-          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.3/Swipterm.ipa",
-          "size": 46064880,
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.4/Swipterm.ipa",
+          "size": 46053020,
           "minOSVersion": "15.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "io.nekohasekai.swipterm",
-      "title": "Swipterm 0.2.3 · 28 Dec 2026",
-      "identifier": "Swipterm-release-v0.2.3",
-      "caption": "Swipterm 0.2.3 is available.",
-      "date": "2026-12-28T00:33:14Z",
+      "title": "Swipterm 0.2.4 · 28 Dec 2026",
+      "identifier": "Swipterm-release-v0.2.4",
+      "caption": "Swipterm 0.2.4 is available.",
+      "date": "2026-12-28T16:32:43Z",
       "tintColor": "#384048",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Swipterm/images/news.png",
       "notify": true,
-      "url": "https://github.com/swipt-automation/Swipterm/releases/tag/v0.2.3"
+      "url": "https://github.com/swipt-automation/Swipterm/releases/tag/v0.2.4"
     }
   ]
 }

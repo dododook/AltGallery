@@ -20,11 +20,11 @@
       "tintColor": "#009051",
       "versions": [
         {
-          "version": "1.7.5-475",
-          "date": "2026-12-25T19:43:02Z",
-          "localizedDescription": "iGhostVT 1.7.5-475 loads its background service in the way iOS 27.3 asks for, keeps the tab overview readable with any theme, and can duplicate a tab; it connects to devices on any 1.7 release.\n\n- From iOS 27.3, launchd refuses to load a background service for a program without a new entitlement, and the `launchctl` of today's bootstraps does not have it. The iPhone and iPad packages now load `ighostvtd` through icli 1.2.0, which does. Irisin and other package managers install it along with iGhostVT; if you install the `.deb` by hand, install `com.icli.icli` 1.2.0 or later first.\n- After an update typed into iGhostVT's own terminal on an iPhone or iPad, the terminal could stay unavailable when the update had to replace the background service. The new service is loaded now. The update still loses its terminal at that point, so run `sudo dpkg --configure -a` in a new tab to finish it.\n- The tab overview and the sidebar can be read with a dark theme in light mode, and with a light theme in dark mode.\n- A tab restored but not opened since the launch looked empty in the tab overview. Its last screen can be seen now.\n- A tab's menu has Duplicate Tab: a new tab beside it, in the same directory.\n- On an unfolded iPhone Duo, the last row on the first page of the welcome was cut off. All four rows fit now.\n- Ghost Remote's Settings no longer list the privacy policy. The last page of its welcome still links to it.\n\nThe package scripts were run on virtual iPhones: RootHide on iOS 26.4, 27.0.1 and 27.3, and rootless on iOS 26.4 and 27.3.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.5-475-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.5-475.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-475/GhostRemote-1.7.5-475.ipa",
-          "size": 7140067,
+          "version": "1.7.7-479",
+          "date": "2026-12-28T16:31:25Z",
+          "localizedDescription": "iGhostVT 1.7.7-479 lets you change the terminal's font on iPhone and iPad, and lets an AI app you allowed use every terminal; it connects to devices on any 1.7 release. It takes the place of 1.7.5-477 and 478, which were never published.\n\n- The terminal had one font. Install a font package, and Font appears in Settings under Display; tabs that are already open change with it. The first package is Maple Mono CN, with Chinese characters exactly two columns wide and its own bold and italic. It is `wiki.qaq.igvt-font-maple-mono-cn` in the OwnGoal source.\n- A font can also be installed without a package manager: open a `.igvtfont` file in Files. A font installed this way is removed by swiping it left on the Font page.\n- Programs such as fastfetch could not tell which font the terminal uses. iGhostVT now writes its configuration to `/var/mobile/Library/Application Support/iGhostVT/config.ghostty`, in Ghostty's format, for them to read.\n- An AI app connected through MCP Server said there were no sessions while you had tabs open: it saw only the sessions it had opened itself, on this device alone. It now sees every session here and on each paired device, under the title its tab shows, and can read, type into and close them. A paired device that cannot be reached is listed with the reason.\n- An AI app can also run a command or open a session on a paired device.\n- **Apps you allowed before this release get this access too, without asking again.** To take it back, choose Forget All under MCP Server in Settings ▸ Advanced. The note there, and the alert that asks you to allow an app, now say what the access covers.\n- On iPhone and iPad, `ighostvt-cli` typed in a shell did not find your paired devices or your relay. `hosts`, `pair`, `--host` and `drop` work there now.\n\nOn an iPad, opening a `.igvtfont` file in Files opens another window; your tabs are still in the first one. Fonts were tried on virtual iPhones on iOS 26.4 and 27.3, rootless and roothide, and on a virtual iPad on iPadOS 27.0.1, roothide; not on an iPad with a rootless bootstrap. When the font in use is replaced by a newer version, tabs already open keep the old one until they are opened again. MCP Server on a Mac was not run with this change.\n\nChoose `iphoneos-arm64e` for roothide, `iphoneos-arm64` for a rootless bootstrap, `iGhostVT-1.7.7-479-macos-notarized.zip` for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or `GhostRemote-1.7.7-479.ipa` for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached `compose.yml`; the image is `ghcr.io/owngoal-dev/ighostvt-relay`, and the digest is in `relay-image.txt`. SHA-256 sums are in `SHA256SUMS`, and the Mac app's in `SHA256SUMS.macos`.",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.7-479/GhostRemote-1.7.7-479.ipa",
+          "size": 7144413,
           "minOSVersion": "15.0"
         }
       ]
@@ -33,14 +33,14 @@
   "news": [
     {
       "appID": "wiki.qaq.GhostRemote",
-      "title": "Ghost Remote 1.7.5-475 · 25 Dec 2026",
-      "identifier": "Ghost Remote-release-v1.7.5-475",
-      "caption": "Ghost Remote 1.7.5-475 is available.",
-      "date": "2026-12-25T19:43:02Z",
+      "title": "Ghost Remote 1.7.7-479 · 28 Dec 2026",
+      "identifier": "Ghost Remote-release-v1.7.7-479",
+      "caption": "Ghost Remote 1.7.7-479 is available.",
+      "date": "2026-12-28T16:31:25Z",
       "tintColor": "#009051",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/GhostRemote/images/news.webp",
       "notify": true,
-      "url": "https://github.com/owngoal-dev/iGhostVT/releases/tag/v1.7.5-475"
+      "url": "https://github.com/owngoal-dev/iGhostVT/releases/tag/v1.7.7-479"
     }
   ]
 }

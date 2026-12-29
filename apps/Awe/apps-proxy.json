@@ -16,11 +16,11 @@
       "tintColor": "#FE2C55",
       "versions": [
         {
-          "version": "1.1.0",
-          "date": "2026-12-27T20:30:52Z",
-          "localizedDescription": "- 修复带耳机看视频时的回音\n- 倍速锁定后可以恢复正常速度\n- 弹幕可以自选颜色，还有随机色、彩虹色，也能调显示行数\n- 数据流和作者主页能手动刷新\n- 主页作品显示点赞数，标出刚看过的那条\n- 私信显示对方头像",
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Awe/releases/download/v1.1.0/Awe.ipa",
-          "size": 8134554,
+          "version": "1.1.2",
+          "date": "2026-12-28T13:51:04Z",
+          "localizedDescription": "- 修复：iPhone Duo 横过来布局错乱、被锁在竖屏\n- 修复：iPad 离开视频页会被转回竖屏\n- 修复：横屏全屏时点画面不能暂停和继续，长按倍速、上下滑切换也没反应\n- 优化：横屏时进度条在暂停和倍速时才出来，继续播放就渐隐，不再突然闪一下\n- 优化：转屏时画面跟着一起放大，不再跳一下",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Awe/releases/download/v1.1.2/Awe.ipa",
+          "size": 8297361,
           "minOSVersion": "26.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.huami.awe",
-      "title": "Awe 1.1.0 · 27 Dec 2026",
-      "identifier": "Awe-release-v1.1.0",
-      "caption": "Awe 1.1.0 is available.",
-      "date": "2026-12-27T20:30:52Z",
+      "title": "Awe 1.1.2 · 28 Dec 2026",
+      "identifier": "Awe-release-v1.1.2",
+      "caption": "Awe 1.1.2 is available.",
+      "date": "2026-12-28T13:51:04Z",
       "tintColor": "#FE2C55",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Awe/images/news.png",
       "notify": true,
-      "url": "https://github.com/huami1314/Awe/releases/tag/v1.1.0"
+      "url": "https://github.com/huami1314/Awe/releases/tag/v1.1.2"
     }
   ]
 }
