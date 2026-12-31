@@ -16,11 +16,11 @@
       "tintColor": "#F04080",
       "versions": [
         {
-          "version": "2.0.1",
-          "date": "2026-12-15T03:20:25Z",
-          "localizedDescription": "🌐 **官方网站**：https://joycomic.ojason.top · 💬 **交流社区**：[学AI，上 LINUX DO](https://linux.do)\n\nJoyComic **2.0.1** 现已发布！本次更新重点修复阅读器损坏缓存重试与 WebDAV 云端同步边界问题，并进一步优化多源搜索分页体验。\n\n---\n\n## ✨ 2.0.1 更新内容\n\n- **阅读器坏图缓存自愈**：修复损坏图片写入磁盘或内存缓存后重试仍命中旧坏图的异常，读取解码失败时自动清理损坏缓存并重新拉取。\n- **WebDAV 同步与还原优化**：恢复备份时自动优先匹配最新的云端备份文件、统一路径解析，并在恢复完成后即时刷新本地书架收藏与阅读记录状态。\n- **多源聚合搜索升级**：按源独立保留分页状态并支持按源独立翻页重试，解决多源切换或重试时分页错位的问题。\n- **阅读器视觉与错误页打磨**：统一阅读器内提示色调、页码标签与错误重试交互体验。\n\n---\n\n## 📲 安装方式\n\n> 当前安装包为**未签名 IPA**（`joycomic-unsigned.ipa`）：\n\n1. **TrollStore（巨魔商店，推荐）**：直接分享导入 IPA 即可永久安装，无需定期重签。\n2. **自签工具安装**：使用 **AltStore**、**SideStore** 或 **Sideloadly** 导入签名安装。\n3. **老版本升级**：支持直接覆盖安装，原有书架收藏、阅读历史与 WebDAV 云备份均可直接继承使用。\n\n---\n\n## 📦 文件校验\n\n| 文件名 | 大小 | SHA256 校验值 |\n| --- | --- | --- |\n| `joycomic-unsigned.ipa` | 29.15 MB (`30,564,312` 字节) | `D825B1183AEF1A6D7B179C1226D4CC0041E3F76525D85389965A37B8CFA88593` |",
-          "downloadURL": "https://github.com/xiaoqi419/JoyComic/releases/download/v2.0.1/joycomic-unsigned.ipa",
-          "size": 30564312,
+          "version": "2.1.0",
+          "date": "2026-12-31T03:29:18Z",
+          "localizedDescription": "## JoyComic v2.1.0 — 首个 Android 正式版 + 全站 UI/UX 深度打磨\n\n官网预览：https://joycomic.ojason.top\n\n### 本次更新亮点\n- **全新 Android 正式版上线（包名 `top.ojason.joycomic`）**\n  - 正式 Keystore 签名，后续版本支持无缝覆盖升级。\n  - 原生全面屏 Edge-to-Edge、120Hz 高刷新率支持、自适应桌面图标与 Android 12+ 双主题启动图。\n  - 适配安卓返回键与预测性返回手势（非首页 Tab 先回首页、首页双击退出、全屏播放先退全屏）。\n  - Android 端安全存储开启 `resetOnError` 防恢复异常，移除残缺字体后双端安装包均瘦身 ~4.2 MB。\n- **全 App 两轮 UI/UX 精修（23 个核心界面）**\n  - 首页、分类、收藏、搜索、影视中心全面接入骨架屏、统一空态与卡片按压回弹 + 轻触觉反馈。\n  - 修复详情页头图背景在小状态栏机型（Android / iPad / iPhone SE）向下溢出产生黑条断层的问题。\n  - 阅读器顶部与底部液态玻璃控制栏动效同步，增大单手触控热区，诊断日志收纳进毛玻璃更多菜单。\n  - 影视播放页修复浅色模式下清晰度入口字色过暗问题，优化选集/线路弹窗体验。\n  - 下载管理页补齐底部安全区与中文源名，阅读历史新增阅读进度条与单条删除「撤销」。\n\n### 下载说明\n| 文件 | 适用设备 | 大小 | SHA256 |\n|---|---|---|---|\n| `joycomic-unsigned.ipa` | iOS / iPadOS（TrollStore / 巨魔 / 自签安装） | 25.16 MB | `7C6FFB7B6EF018A2EA051C88E4540E52DC4942CA0D8393253C9BCBD29B1605C0` |\n| `joycomic-v2.1.0-arm64-v8a-signed.apk` | **绝大多数现代 Android 手机（推荐）** | 51.93 MB | `DEC4C66099682E7CBC864DD7E7E8C2BEF49543E0E775031240433E29CE479353` |\n| `joycomic-v2.1.0-armeabi-v7a-signed.apk` | 老旧 32 位 Android 设备备用 | 50.26 MB | `2A09D581F81063B80B95964C455451B498378D394F10260A7294AFFF3BE97724` |",
+          "downloadURL": "https://github.com/xiaoqi419/JoyComic/releases/download/v2.1.0/joycomic-unsigned.ipa",
+          "size": 26377584,
           "minOSVersion": "13.0"
         }
       ]
@@ -29,14 +29,14 @@
   "news": [
     {
       "appID": "com.example.joycomic",
-      "title": "JoyComic 2.0.1 · 15 Dec 2026",
-      "identifier": "JoyComic-release-v2.0.1",
-      "caption": "JoyComic 2.0.1 is available.",
-      "date": "2026-12-15T03:20:25Z",
+      "title": "JoyComic 2.1.0 · 31 Dec 2026",
+      "identifier": "JoyComic-release-v2.1.0",
+      "caption": "JoyComic 2.1.0 is available.",
+      "date": "2026-12-31T03:29:18Z",
       "tintColor": "#F04080",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/JoyComic/images/news.png",
       "notify": true,
-      "url": "https://github.com/xiaoqi419/JoyComic/releases/tag/v2.0.1"
+      "url": "https://github.com/xiaoqi419/JoyComic/releases/tag/v2.1.0"
     }
   ]
 }

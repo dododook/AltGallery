@@ -327,11 +327,11 @@
       "tintColor": "#5394F7",
       "versions": [
         {
-          "version": "3.3.7",
-          "date": "2026-12-29T06:59:28Z",
-          "localizedDescription": "```js\r\n\r\n1.改进：“玻璃”的效果\r\n\r\n```\r\n\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1ea73982-0074-4477-a789-fd6a841dbd79\" />\r\n<img width=\"1320\" height=\"2868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/4e20142e-e2f9-401e-976f-f6be4484fbd3\" />",
-          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.7/APP_3.3.7.ipa",
-          "size": 69202904,
+          "version": "3.3.9",
+          "date": "2026-12-31T08:32:46Z",
+          "localizedDescription": "```js\r\n\r\n1.修改：找了找 bug\r\n2.改进：Rust下载器，修改了lib.rs文件\r\n\r\n```",
+          "downloadURL": "https://gh-proxy.com/https://github.com/pxx917144686/APP/releases/download/3.3.9/APP_3.3.9.ipa",
+          "size": 69427040,
           "minOSVersion": "17.4"
         }
       ]
@@ -375,11 +375,11 @@
       "tintColor": "#3CAEFF",
       "versions": [
         {
-          "version": "nightly-20261220",
-          "date": "2026-12-20T11:08:54Z",
-          "localizedDescription": "Automated nightly build for community testing (unsigned).\n\nEvery download is named `ARMSX2-nightly-DATE-COMMIT-PLATFORM`, so builds\nfrom different nights stay distinguishable after you have downloaded them.\n\n- macOS arm64: macOS-arm64.tar.xz\n- Linux arm64: Linux-arm64.AppImage, for 4K, 16K and 64K page kernels alike\n- Windows arm64: Windows-arm64.zip\n- RetroArch on Linux arm64: Linux-arm64-libretro-core.tar.zst\n- Bare-display kmsdrm handhelds: Linux-arm64-SDL-handheld.tar.zst (Rocknix and Batocera run compositors, so use the Qt AppImage there instead)\n- Android: Android-arm64.apk (installs as ARMSX2 Nightly, alongside the stable app)\n- iOS: iOS-arm64.ipa, unsigned, sideload it (installs as ARMSX2 Nightly, alongside the stable app)\n\nComing from an old nightly? Nightlies are now a separate app, ARMSX2 Nightly, next to stable.\n\n- Android: stable cannot install over an old nightly. Back up your saves and memory cards, uninstall the old nightly, then install the stable APK.\n- iOS: your old nightly is the ARMSX2 iOS app and still has your saves. Copy them into ARMSX2 Nightly with the Files app.\n\n## What's new\n- Achievements: fix a crash when a game closes after its last unlock\n- ARM64: Cancel equal VU0 lanes across distinct VSUB operands\n- GameDB: Count new pictures in Budokai Tenkaichi 3 battles\n- GIF: Reclaim path 1 wrap padding once previous programs drain\n- RGB theme: stop rebuilding the whole app every frame\n- Keep the overload decision through retraining and suspend display callbacks\n- Use sustained guest speed to leave FIFO under heavy load\n- Frame generation: Half Precision says it only applies to older DLLs\n- Keep the Android presentation queue while panel timing retrains\n- Frame generation strings in every language\n- Frame generation in the Play build\n- Frame generation: shade generated frames at the real frame's Shader Resolution size\n- Frame generation: LSFG 4's cost without the PC figure\n- Frame generation: say what LSFG 4 is better at and what it costs\n- Licences: DXVK's shader translator, used by frame generation\n- Frame generation: no false half-precision warning on Lossless Scaling 3.3\n- Frame generation: the game's own frame on a turned screen\n- Frame generation: keep the overlay out of the frames it interpolates\n- Frame generation: read every shader at import and say what the file has\n- Frame generation: half precision on by default, as in ARMSX3\n- Frame generation: say under the model row when the DLL has no LSFG 4\n- PerformanceMetrics: Include the floating-point abs declaration\n- Core: Align temporary 128-bit memory operands\n- VMManager: Close the save selector when the fullscreen UI keeps the GS open\n- GameDB: Restore the SCPS-15097 card filter and correct the Meiro King title\n- Qt: Keep the original memory card suffix on rename\n- Memcard: Preserve compact card data across file and folder conversion\n- GS: Validate replacement texture storage and clean up PNG failures\n- GS: Bound row table offsets on wide four-bit uploads\n- Updater: keep the offer's buttons on short screens\n- VIF: Reserve both tail words when gathering split UNPACK data\n- CDVD: Bound byte reads and DMA by the active CD sector\n- Common: Require complete image extensions when selecting a codec\n- CDVD: Discard buffered sectors on backward seeks\n- ARM64: Keep link and coprocessor hazards in the branch delay slot\n- Frame generation: give the release core the DXBC translator\n- Frame generation: LSFG 4\n- GS: frame generation runs before the RetroArch shader chain (#1191)\n- Implemented a number of improvements from EmuCoreX.  Thanks to Sashkinbro for the ideas.\n- GS/HW: Floor TFX output color/alpha\n- GS: Keep the completed movie buffer through temporary display changes\n- iOS: add the settings Android has that iOS was missing\n- iOS: add the Custom aspect ratio and its Custom Ratio slider\n- iOS: add the 21:9, 20:9 and 19.5:9 aspect ratios Android has\n- Run Android and Linux fast-forward at 1x without display pacing\n- iOS: Graphics Capture row in the pause menu\n- iOS: attach a graphics capture and a save state to Report a Problem\n- GS: quiet dump requests, and unpack a dump bundle\n- GameDB: Enable dynamic pacing for Bully, Silent Hill 3, Need for Speed and Ratchet & Clank\n- GameDB: Sakigake Otokojuku fixes\n- GS:HW: Remove the assertion for dual source blend and SW blending flags being used simultaneously.\n- GS:HW: Use feedback for alpha discard for AFAIL_RGB_ONLY even without FB fetch if barriers are already enabled.\n- GS:HW: Fix some debug logging.\n- Qt: Update Base Translation.\n- Android: TV mode moves only to a real TV or monitor, and the handheld's TV screen has Play on this screen\n- Android: PS2 Mode offers an update before its boot, which plays once it is answered\n- Android: the update offer shows the notes' pictures in the regular UI too, and the launch check logs its steps\n- Android: the update check on launch survives TV mode's move to the TV\n- Android: Recently Played's Clear All is on the library selector, and shows an outline only when selected\n- Android: the update prompts are ARMSX2's own overlays, which a controller works\n- Android: PS2 Mode offers an update on a page of its own, with the notes' pictures, as ARMSX3's XMB does\n- Android: PS2 Mode's update offer waits for the boot, and long notices scroll\n- Android: TV mode's switch moves to Settings > App, beside the second-screen panel\n- Android: the quick menu leaves underclocking out where the device cannot do it\n- Android: the quick menu's underclocking moves to Performance, above frame generation; update check once per start\n- Android: Up from anywhere on the library's top row reaches Recently Played, and one outline shows\n- Android: update notes read as text, and PS2 Mode's notices fit the screen\n- Android: Square opens the highlighted setting's full description on a controller\n- Android: Underclocking gets a page of its own, as in ARMSX3\n- Android: TV mode gives a dialog on the TV keyboard focus, so the D-pad moves between its buttons\n- Android: TV mode moves through a dialog on the TV with the D-pad and the left stick\n- Android: TV mode passes the pad to a dialog shown on the TV, Cross to select and Circle to close\n- Android: TV mode, Auto underclocking and the PS button quick menu, from ARMSX3\n- MTVU: Fix deadlock where ring buffer loops before data is read\n- VU: Increase max run cycles for dev builds\n- GameDB: Remove Transformers MTVU disable\n- MTVU: Flush partial packet when filling MTGS buffer\n- GameDB: Removed no longer needed patches\n- IPU: Add proper I/P picture mode handling to VDEC\n- IPU: Correct VDEC DATA output length and negative handling\n- IPU: Handle invalid macroblock modes from misaligned slices\n- Qt: Update Base Translation.\n- GameDB: fixup some game names\n- Qt: Make scroll wheel behavior configurable\n- Qt: Fix missing PS1 Analog Controller icon\n- Qt: Update Base Translation.\n- GS:VK: Add environment variable to disable extensions\n- GS:VK: Disable push descriptor on MoltenVK\n- GS:VK: Make VK_KHR_push_descriptor optional\n- VK: Clean up extension checking\n- GS:HW: With FB fetch do RGB_ONLY 2 pass with color feedback.\n- GS:HW: Refactor pixel shader dual source blend setup.\n- GS/DX12: Make sure debug layer and agility core versions match.\n- Interpreter: Use sqrtf\n- Interpreter: Don't pxFail on unknown ops\n- Core: Fix some UB\n- GameDB: Fix a few misspelled game titles\n- EE-JIT: JALR case where Store/Load COP1-2 instructions could use link reg\n- EE-JIT: Correct pre-sign extended DIV quotient giving bad result\n- VU-INT: RNEXT should advance even if the write is dummy\n\nFull changelog: https://github.com/ARMSX2/ARMSX2/compare/nightly-20261217...30f990c113a763b4582468be832161604edb57e8",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
-          "size": 43185569,
+          "version": "iOSv2.6.1",
+          "date": "2026-11-25T19:03:43Z",
+          "localizedDescription": "Everything below is compared with 2.6.0.\n\n## New\n\n**Report a Problem.** (@J1coding: #1032) Settings has a new Diagnostics page and the pause menu has a Report a Problem row. They bundle recent logs, settings, crash files, a photo and the paused frame into one report, with sensitive details redacted. After a crash, a freeze or a failed start, the next launch asks once whether you want to send one.\n\n**Automatic Performance Tuning.** (@bmdhacks) A new switch in the emulator settings tries lower resolution, blending accuracy and other options on its own when a game runs slow. It keeps what helps and tells you on screen. It can also lower the emulated CPU clock when the device can't keep up. It is off by default.\n\n**Rebuilt pad layout editor.** (@J1coding: #1065) The old editor is gone, and every entry point now opens the new one: Settings > Virtual Pad > Edit Layout, the pause menu, Per-Game Settings > Pad and the library's game menu. It works with a controller and VoiceOver. You can move, resize and fade pad pieces from 10 percent to full opacity, including the whole D-pad or face button cluster as one piece.\n\n**Floating sticks and L3/R3 in layouts.** (@J1coding: #1065) Each stick can float or stay put, overriding the global Dynamic Thumbsticks setting, and can have its own touch zone. L3 and R3 buttons can be shown, placed and sized like Select and Start. They start hidden, so your existing layouts play as before.\n\n**iPhone Duo support.** (@J1coding) The pause card and in-game panels now lay themselves out around the hinge and fold. Folding or unfolding with the pause card open keeps the item your controller had selected instead of jumping back to Resume. The on-screen pad is refit to the shorter portrait screens, OrbitKeys sizes its keys by window size so the inner screen no longer gets phone-sized keys, and the library, pad editor and menus no longer flip between portrait and landscape when the on-screen keyboard shrinks the window.\n\n## Controls and menus\n\n**Held keys keep moving.** (@J1coding: #1060) Holding an arrow key on a keyboard now keeps moving through menus the way a held D-pad does. In the Use Controller Navigation? alert, Return and space press the highlighted button.\n\n**Haptic Feedback follows the setting.** (@J1coding: #907, #1040, #1053) Turning it off in the middle of a game now stops the phone rumble at the next rumble change, instead of at the next game. The switch now also covers the iPhone game rumble, which ignored it before.\n\n**Hidden pad stays hidden.** (@J1coding: #1002) A virtual pad you hid stays hidden after you open and close the menu.\n\n**Speed shortcut keeps its place.** (@J1coding: #909, #1002) After a trip to the menu, the speed shortcut keeps stepping from the speed the game is really running at.\n\n**Game Library fixes.** (@J1coding: #1002) Renamed games stay in their sorted place when you favorite or unfavorite them. A long press on a card no longer sometimes boots the game after a rotation. The library also decides portrait or landscape in one place, so card settings, layout and the launch animation agree.\n\n**Right-to-left and VoiceOver.** (@J1coding) In languages such as Arabic, the controller focus ring is no longer drawn mirrored away from the control it belongs to. There are also small VoiceOver and layout fixes on every device.\n\n**Version opens About.** (@J1coding: #1002) The Version row in the Settings list now opens the About page, the same way Licenses and Help open their pages.\n\n## Speed\n\n**New VU1 compiler, on by default.** (@bmdhacks) A new whole-program compiler for the PS2's vector unit 1 now runs on top of the existing one. It builds its code on a background thread and falls back to the old compiler when it has to. Compiled code is saved per game and kept in memory, so slow storage no longer stalls save state loads or quitting, and games that move their routines around in memory no longer make it compile the same routine over and over. Turning the compiler off clears the code it saved.\n\n**Faster vector unit code.** (@bmdhacks: #795, #827, #835) Many small improvements to the recompiled vector unit code and its sync with the main CPU do the same work with fewer instructions. Jump tables for vector unit code now only use memory for the parts a game actually fills in.\n\n**Faster game code.** (@bmdhacks, @pstef, @jaypume: #827, #918) Loads and stores in recompiled game code take fewer CPU instructions. Multiplies and divides by constants, multiply-add steps and pairs of shifts compile to fewer instructions, and the main CPU does less work on event checks and system calls. Code for the console's I/O processor is compiled more efficiently too. New code also compiles with fewer stalls.\n\n**Less work per draw.** (@bmdhacks, @sunshineinabox) The graphics thread spends less time on palettes and texture lookups, draws reuse the setup of recent similar draws, triangle strips and sprite pairs are processed in bulk, and repeated copy draws are skipped once they have been recorded. Burnout 3, Baldur's Gate: Dark Alliance, MotoGP, Sly 3 and Spider-Man 3 all benefit.\n\n**Fewer GPU waits.** (@bmdhacks, @sunshineinabox) Games that read the screen back to the CPU, such as Metal Gear Solid 3, SOCOM II and The Punisher, wait less. Several reads now share one trip to the GPU and results are written back a block at a time. Elemental Gelade's depth buffer move stays on the GPU, and draws that hold back alpha bits read their target less often.\n\n**Faster software renderer.** (@bmdhacks) It copies sprites into 16-bit and 32-bit frames straight from memory, which helps sprite-heavy games such as Spider-Man 3 and Stuntman. It also builds only the colour and fog table entries each row needs.\n\n**Faster sound.** (@bmdhacks, @sunshineinabox) Time stretching and surround expansion run on their own thread, and the sound chip mixer does less work for every voice and sample, using the CPU's vector instructions for interpolation and reverb. Stopping a sound stream no longer waits for queued audio.\n\n**Faster movies and texture packs.** (@sunshineinabox) In-game video decoding is quicker, and texture packs decode faster: BC7 textures use vector instructions and JPEG textures decode straight to RGBA.\n\n**Bigger image upload buffers.** (@sunshineinabox) Large image uploads used to fill a 9 MB buffer and make the CPU wait on the graphics. The buffers are now 32 MB on devices with 2 GB of RAM or more, and they keep their size when you load a save state.\n\n## Graphics and Metal\n\n**Apple GPU depth fix for the second alpha pass.** (@TellowKrinkle: #1058) On Apple GPUs, a depth workaround was only half applied to draws that need a second alpha pass, which broke those draws instead of fixing them. It is now applied fully, which brings back the ingredient icons on Mana Khemia 2's synthesis cards.\n\n**Second alpha pass runs its alpha test.** (@J1coding) On iOS, that second pass could write internal values into the picture instead of running its destination alpha test. It now runs the test, as the Vulkan, DX12 and OpenGL renderers already did.\n\n**Lower resolution scales are exact.** (@bmdhacks) Below 1x, every game image buffer now gets an exact scaled size. Draws are no longer slightly mis-scaled when the scaled size was not a whole number of pixels.\n\n**Screen edges trimmed when upscaling.** (@bmdhacks) At 2x or higher, one native pixel is trimmed from every edge of the picture to hide stray garbage along the border.\n\n**Texture pack fixes.** (@bmdhacks) Replacement textures that finish loading late no longer linger in memory, and reloading or cancelling packs no longer collides with the loader. Pack textures whose alpha is slightly off the opaque value are treated as opaque when a game alpha-tests for it, which fixes speckles in River King. The pack browser now loads its list only from the ps2ktxpak catalog.\n\n## Games\n\n**Another Century's Episode 3.** (@bmdhacks: #896) It no longer freezes a few seconds into play with a DECI2 Panic error when using the recompiler.\n\n**Stuntman and Driv3r.** (@bmdhacks) Every version now uses Full floating point clamping in its game settings, which fixes the AI drivers leaving their routes.\n\n**Tales of Destiny.** (@bmdhacks) The sky in the opening flight now gets the right fog value. A built-in game fix sets the VU1 clamp mode to Extra for it.\n\n**Game patches updated.** (@J1coding: #1058) The bundled patches now come straight from the latest PCSX2 patches release, published 2026-11-09, with 4,719 patch files.\n\n## Saves, settings and system\n\n**Save states with threaded VU1.** (@bmdhacks: #835) Loading a save state while VU1 runs on its own thread (MTVU) no longer swaps VU1's memory back to what it held before the load.\n\n**Memory card fixes.** (@bmdhacks) A game no longer reports a good save as damaged when its save loading runs ahead of the memory card service. On folder memory cards, several cases where saves could be lost, written to the wrong file or read back blank are fixed, including save files the device would not open for writing. Saving also skips pointless rewrites when nothing has changed.\n\n**JIT starts on more devices.** (@J1coding: #1004) A12 to A14 devices on iOS 26 no longer need to wait for the StikDebug handshake. On Dopamine 2.1 and later, the app asks to be marked as debugged at launch. The app also runs a tiny test routine from JIT memory before relying on it, so a device that can't run its own generated code is caught early instead of crashing in the first game block. Settings shows JIT Off while the interpreter is running, instead of JIT Access Detected.\n\n**Clearer BIOS errors.** (@bmdhacks) A BIOS file that cannot be read, is empty or is not a PS2 BIOS now says so, instead of the generic request for a BIOS. A PlayStation 1 BIOS, such as one copied from a PS3, is named as one and skipped by the BIOS search.\n\n**Enable Cheats stays in sync.** (@J1coding: #1053) Turning on a cheat, importing a cheat file or merging cheat lists now flips the Enable Cheats toggle right away. Before, it stayed off until the next launch.\n\n**Remove Disc Link works again.** (@J1coding: #907) The disc link panel can clear a linked disc again. Before, a linked disc could be changed but never removed.\n\n**Startup and reconnect fixes.** (@J1coding: #1060) Several problems when the app's scene reconnects while a game is running are fixed, including a lost game picture and a boot request that could start the game twice. Startup also reads and writes the settings file more safely, so a settings change can no longer be overwritten by an old copy.\n\n**Launch and DNS crashes.** (@J1coding: #792, #1060) The app now opens on the iPad 6th generation, which crashed at launch on iPadOS 17.7. It is now built for the A10 chip, which also covers the iPad 7th generation. Swiping away an Internal DNS host no longer crashes the app when that row's text field was still selected, and deleted hosts no longer leave an empty entry behind.\n\n## Accuracy\n\n**CPU timing follows a real console.** (@bmdhacks) The emulated CPU now charges time using a model of how the real console issues pairs of instructions, checked against timings measured on a real SCPH-30001 console. Divides, square roots, integer math, register moves, loads and stores now cost what they cost on hardware.\n\n**Rare vector unit cases match the console.** (@bmdhacks: #835) VU1 now behaves like the real thing in branches in delay slots, in code that runs or loads past the end of its memory, after two writes to the same register, and in a read that must wait for a load. An instruction that writes no fields no longer changes registers on the recompiler, and VU0 programs that reach VU1's registers stay correct when saved code is reused.\n\n**Software renderer and image uploads.** (@bmdhacks) The software renderer treats extreme texture coordinate values the way the console does, based on measurements from an SCPH-30001. 4-bit image uploads with an odd width or an odd starting position now land where the console puts them.\n\n## Fixes\n\n**Rare crashes.** (@bmdhacks, @sunshineinabox, @Jessewb786) Fixed rare out-of-range memory reads and writes in USB microphone setup, in-game video decoding and texture pack loading, a buffer wrap bug in multithreaded VU mode, and a crash when a new game started with MTVU on. A game reading an empty VIF1 queue no longer aborts a release build and gets zeroes instead, as on the console. When a game jumps to a bad address, the recompilers now stop with an accurate error.\n\n**Software renderer glitches.** (@bmdhacks) It no longer refills a texture while a queued draw still reads it, which could produce wrong pixels in Call of Duty 2. It also no longer splits a draw across workers when its frame and depth buffers share memory pages.\n\n**Graphics memory leak.** (@bmdhacks) Resetting the graphics draw buffers now frees the old ones, which fixes a leak of about 2.2 MiB on every reset. Very large vertex buffers also fail with a clear error instead of wrapping around.\n\n**Audio fixes.** (@bmdhacks) A rare timing problem between the emulation and audio threads is fixed, and a stray leftover value no longer leaks into the audio of games that put the sound chip in bypass mode.\n\n**Under the hood.** (@J1coding, @TJnotJT) Much of the app code was split into smaller files. Metal reads vertex colour in a newer way, and the file pickers use the current iOS API instead of a deprecated one.\n\n## Thanks\n\nThanks to everyone who contributed to this release: @bmdhacks, @J1coding, @sunshineinabox, @jpolo1224, @pstef, @SPD13, @Jessewb786, @FadedAtlas and @jaypume\n\nFrom upstream PCSX2: @TellowKrinkle\n\nThanks as well to every tester who sent a video, a log or a \"this is broken\".\n\n**Full changelog:** https://github.com/ARMSX2/ARMSX2/compare/iOSv2.6.0...iOSv2.6.1",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
+          "size": 41420239,
           "minOSVersion": "17.0"
         }
       ]
@@ -490,11 +490,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.6.2",
-          "date": "2026-12-20T10:01:04Z",
-          "localizedDescription": "## 更新内容\n\n- 播放视频时屏幕不再自动变暗熄灭\n- 修复竖屏视频偶尔进入横屏全屏的问题\n- 横屏全屏的锁屏按钮现在会锁住所有操作，不只是锁定方向\n\n感谢 @checkpoint1112 的反馈（#24）\n\n安装方法见 [README](https://github.com/KaiC5504/BiliFast#-%E5%AE%89%E8%A3%85)",
-          "downloadURL": "https://gh-proxy.com/https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa",
-          "size": 19785700,
+          "version": "1.7.0",
+          "date": "2026-12-31T04:44:46Z",
+          "localizedDescription": "## 更新内容\n\n- iPad 全新布局，双指开合即可进出全屏\n- iPad 新增直播、热门和消息\n- 离线缓存支持排序，收藏夹可单独关闭自动缓存\n- 非全屏也能查看视频章节\n- 关闭竖屏模式后，竖屏视频全屏不再变横屏\n- 修复底栏图标变糊、全屏手势失灵、iPad 评论图片显示不全等问题\n\n感谢 @checkpoint1112 的反馈（#24）和 @zzzazaki 的反馈（#35）\n\n安装方法见 [README](https://github.com/KaiC5504/BiliFast#-%E5%AE%89%E8%A3%85)",
+          "downloadURL": "https://gh-proxy.com/https://github.com/KaiC5504/BiliFast/releases/download/v1.7.0-1/BiliFast-1.7.0.ipa",
+          "size": 19801356,
           "minOSVersion": "26.0"
         }
       ]
@@ -510,11 +510,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.3.4+7",
-          "date": "2026-12-27T07:27:33Z",
-          "localizedDescription": "> **⚠️ 重要提醒**\n>\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观与显示 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\n>\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐与过滤 → 推荐来源」选择 **App 推荐**。\n\n**BiliSail 1.3.4+7 · 应用内更新、快速设置与可定制连播 ⛵**\n\n本次汇总自 1.3.4+2 以来的更新。桌面和 Android 直发版可在应用内下载并校验更新。快速设置可预览常用偏好，普通视频可自定义连播顺序，精选在全屏和桌面小窗中也能连续切条。\n\n**⚙️ 更新与快速设置**\n\n- **应用内更新** 在「设置 → 关于」检查更新后，可按平台、架构和安装方式下载对应的安装包。核对文件大小与 SHA-256 后，再由你确认安装或另存。Windows 和 Android 可打开系统安装流程，macOS 可打开 DMG，Linux 根据包类型交给关联程序或另存。首次升级到支持此功能的版本仍需手动安装，iOS 继续从发布页下载。\n- **更新下载源** 版本检查和安装包下载共用所选线路。可选 GitHub 直连、预设镜像或自定义 HTTPS 镜像。旧预设 ghproxy.net 已移除，之前选用该地址的用户可在「设置 → 关于 → 更新下载源」换源。\n- **快速设置** 首次进入时可逐步预览外观布局、首页推荐、播放习惯、画质声音、弹幕字幕与片段跳过，确认后保存，也可直接跳过。宽屏并排显示预览与设置，窄屏可折叠预览。以后仍可从设置目录顶部重新打开。\n\n**🎬 连播、精选与播放修复**\n\n- **连续播放顺序** 在「播放与进度 → 连播与跳过」可开关并排序分 P、视频列表、视频合集和相关推荐，预览从列表进入与直接打开时的下一项。启用连续播放后，默认先播下一 P，从列表进入时接着播列表下一条，直接打开时接着播合集下一条。默认留在原播放列表内，相关推荐与跳出列表均可单独开启。普通视频的本地连播和投屏共用这套顺序，默认播放模式仍是「播完暂停」。\n- **精选与上下滑** 桌面全屏和小窗可用滚轮或方向键切条，画面连续上下滑动，小窗还原后保留当前视频和进度。全屏也可查看简介、评论及进行互动。「精选／上下滑自动连播」默认关闭，开启后播完自动接下一条。[反馈 #274](https://github.com/CKopoer/BiliSail/issues/274)\n- **精选预载** 切条时进度与缓冲条跟随滑入的画面。前台缓冲不足时暂缓未就绪的离屏预载，正在播放的视频优先使用带宽。记忆倍速变更也会同步到待播视频。\n- **桌面多路播放与退出** 改用事件通知读取 mpv 加载状态，缓解保留多个播放页时出现的周期性界面卡顿。小窗播放中退出时，先移除视频画面，再释放播放器。\n- **iOS 全屏与截图** 调整系统状态栏、播放器顶栏和图标明暗，避免系统栏仍显示时与播放器时钟重叠。修复 VideoToolbox 硬解画面截图时可能无法读取当前帧的问题。\n\n**📶 移动画质与流量**\n\n- **按网络选择画质** Android 手机、平板和 iOS 可分别设置 Wi-Fi 与移动数据下的视频和直播画质。升级后移动数据档初始沿用原来的画质选择。从 Wi-Fi 切到移动数据时会提示，可用更低档位时可一键切换。[反馈 #273](https://github.com/CKopoer/BiliSail/issues/273)\n- **B站定向流量支持** 可在清晰度菜单或播放器设置中开启，默认关闭。移动数据下，符合条件的在线点播和下载会尝试兼容线路，并保留普通线路作为备选。回退时会提示可能消耗通用流量，实际抵扣以运营商明细为准。\n\n**💬 分享、评论与账号**\n\n- **视频分享与私信撤回** 普通视频和精选可分享给多个站内联系人、附言或转发到动态，也可复制带分 P 和播放时间的链接。支持的平台可打开系统分享面板。单聊中可在两分钟内撤回符合条件的自己发送的消息。[反馈 #271](https://github.com/CKopoer/BiliSail/issues/271)\n- **楼中楼排序** 默认从最早的回复读起，可切换「最新」或「最热」。切换只刷新当前楼内回复，保留主评论的阅读位置和回复草稿。\n- **账号与推荐过滤** 扫码、密码和短信登录可选 Android 手机或平板身份，现有账号可继续使用。退出登录前会确认。推荐过滤新增 UP 主名称关键词，可在「推荐与过滤 → 内容过滤」中管理。\n\n**🖥️ 界面与 Windows 安装**\n\n- **全局过渡动画** 可在「外观与显示」控制标签、筛选、评论、私信、播放器面板和操作提示等过渡。展开动态、进出楼中楼时保留列表位置，精选关闭信息面板后可继续滑动。\n- **导航与播放页** 移动端内容可延伸到系统手势区，短列表滚动时底栏保持可见。多标签模式的播放页默认隐藏左侧工作区导航，可在「导航与布局 → 工作区」打开。收起视频信息区后，返回操作会先恢复信息区，侧栏开关也会随播放器控件一起淡出。\n- **窗口标题** 窗口标题随可见页面、视频或剧集更新。桌面双窗口分别显示浏览和播放内容，移动端同步系统场景或最近任务标题。[反馈 #278](https://github.com/CKopoer/BiliSail/issues/278)\n- **Windows 安装向导** MSI 和 EXE 完成页默认勾选打开 BiliSail，可自行勾选创建桌面快捷方式。\n\n完整更新范围：[v1.3.4+2 → v1.3.4+7](https://github.com/CKopoer/BiliSail/compare/v1.3.4%2B2...8d216beaade78d176c88818898d745e4b3bb676c)\n\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\n\n**📦 构建与安装说明**\n\n- 源码提交：8d216beaade78d176c88818898d745e4b3bb676c\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/52074409834) 中所列的来源构建产物。\n- BiliSail-1.3.4+7-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.4+7-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.4%2B7/BiliSail-1.3.4%2B7-ios-arm64-unsigned.ipa",
-          "size": 49308789,
+          "version": "1.3.5+0",
+          "date": "2026-12-30T14:49:20Z",
+          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **重要版本更新！！！各平台支持原生分层输出，高清晰度、HDR、杜比视界性能大幅优化，设置 → 画质与声音 → 视频输出开启，同时加入插帧、超分辨率，建议更新**\r\n\r\n**BiliSail 1.3.5+0 · 原生视频分层、画面增强与首页自定义 ⛵**\r\n\r\n本次汇总自 1.3.4+7 以来的更新。支持的设备可将点播画面与弹幕、字幕和控件分层显示。看番时可以开启 Anime4K 超分辨率，横放平板看竖屏视频也能保持横屏。首页标签支持隐藏和排序，评论与动态可分别过滤关键词和带货内容。\r\n\r\n**🎬 视频输出与画面增强**\r\n\r\n- **原生独立分层** Windows、macOS、iOS、Android 11 及以上和 Linux Wayland 支持在兼容设备上分层播放。新安装或旧版没有保存输出偏好时默认启用，升级会保留已保存的选择，包括「兼容渲染」。软件解码时暂用兼容渲染，Linux X11 沿用原有输出。\r\n- **画面异常时切换输出** 在「设置 → 画质与声音 → 视频输出」中选择「兼容渲染」，重新打开视频即可生效。Android 对应选项为「Android 视频输出」。在线点播失败时，播放器也会提示尝试更换「优先视频编码」或视频输出方式。离线文件只提示切换输出。\r\n- **Android HDR 直出** Android 14 及以上设备在硬解和屏幕支持时，可将音视频分轨的 HEVC HDR 画面直接输出到独立视频层。检测未通过时沿用原有渲染方式，HDR 截图保存为 SDR 图片。\r\n- **Anime4K 超分辨率** 在「画质与声音 → 画面增强」选择「效率」或「画质」，增强动画线条和放大后的细节。选定档位后默认只对番剧和国创自动开启，可取消这一限制。播放器内也能临时调整当前视频的档位，换 P 或换集后恢复全局设置。\r\n- **实验性插帧** 支持显示同步时，可混合相邻帧来减轻运动抖动，快速运动时可能有重影。超分和插帧默认关闭，仅适用于兼容的 SDR 点播画面。Android 使用独立视频层时，请在打开视频前启用画面增强，或改用兼容渲染。\r\n- **起播与清晰度** Windows 可直接在独立视频层起播，减少首帧等待，密集弹幕改为批量绘制。修复部分设备因临时播放列表写入失败而打不开媒体的问题。按原分辨率显示时对齐屏幕像素，减少居中或界面缩放引起的模糊。[反馈 #287](https://github.com/CKopoer/BiliSail/issues/287) · [反馈 #296](https://github.com/CKopoer/BiliSail/issues/296)\r\n\r\n**📱 全屏与播放页操作**\r\n\r\n- **全屏方向** 手机默认按视频方向全屏，平板和折叠大屏沿用应用方向。可在「播放与进度 → 全屏方向」指定横屏或竖屏，也能在全屏的「播放配置 → 播放」中临时调整。临时选择在换 P、换集和连播时保留，退出全屏后清除。[反馈 #290](https://github.com/CKopoer/BiliSail/issues/290)\r\n- **移动端播放导航** iOS 单、双标签播放页移除额外的固定标题栏。Android 和 iOS 的「返回」「回到主页」随播放器控件显隐。双标签下，点「回到主页」可保留播放页并切回浏览页，非全屏时点「关闭播放」可直接结束播放，无需逐条返回。[反馈 #299](https://github.com/CKopoer/BiliSail/issues/299)\r\n- **加载失败操作** 手机和平板加载播放页详情失败时，可在提示下方直接返回或回到主页，支持重试的页面也会显示「重试」按钮。\r\n- **精选与上下滑** 全屏时可用快捷键打开、切换或收起简介和评论。重新打开同一视频的评论面板时，保留已加载的内容与阅读位置。修复「还原画面」按钮被遮挡后无法点击的问题。[反馈 #280](https://github.com/CKopoer/BiliSail/issues/280) · [反馈 #286](https://github.com/CKopoer/BiliSail/issues/286)\r\n\r\n**🧭 首页、标签与外观**\r\n\r\n- **首页标签管理** 在「设置 → 导航与布局 → 首页标签管理」或快速设置中，可隐藏热门、直播、精选等入口，拖动手柄或点击箭头调整顺序。窄屏和宽屏共用显示开关，首页顶部、动态顶部、底栏和侧边栏的顺序可分别保存。首页、推荐、动态和我的始终显示，位置可调。[反馈 #297](https://github.com/CKopoer/BiliSail/issues/297)\r\n- **多标签拖动排序** 鼠标拖动标签图标或标题，触屏长按后拖动。工作区首页固定在首位。排序不会切换页面或打断播放，重启应用后不保留本次顺序。\r\n- **中性深灰主题** 可在「外观与显示 → 应用主题」或快速设置中预览并选择「中性深灰」。「跟随系统」在深色模式下仍使用原来的蓝灰配色。\r\n\r\n**💬 内容过滤、弹幕与直播**\r\n\r\n- **评论与动态过滤** 在「设置 → 推荐与过滤 → 评论与动态过滤」中，可分别设置关键词和带货屏蔽开关。楼中楼回复、转发的原动态和商品卡片也在过滤范围内。默认关闭，保存后立即筛选已加载的内容。\r\n- **推荐关键词扩容** 标题和分区各可保存 256 个关键词，UP 主名称可保存 1000 个。升级保留原有词表。设置页显示总数和前 3 个关键词，点开可编辑完整列表。\r\n- **桌面小窗弹幕** 视频、精选和直播小窗都能显示弹幕。字号随窗口缩小，还原后恢复原字号。小窗与普通播放页共用弹幕开关。[反馈 #281](https://github.com/CKopoer/BiliSail/issues/281)\r\n- **直播醒目留言** 在「设置 → 弹幕 → 直播间」开启「长期保留 SC」后，倒计时结束仍可查看本次观看期间最近的 100 条留言。已撤回的留言会移除，换房或切换账号后清空。此项默认关闭。\r\n\r\n**🖥️ 平台与界面修复**\r\n\r\n- **Windows 媒体键** 可在「播放与进度 → 开始播放」关闭默认开启的「系统媒体控制（SMTC）」。关闭后，哔帆退出系统媒体面板，停止响应键盘和耳机的系统媒体键，应用内快捷键仍可用。[反馈 #279](https://github.com/CKopoer/BiliSail/issues/279)\r\n- **macOS 双标签播放窗** 「返回」和「回到主页」移到播放器左上角，全屏时也可使用。回到主页会保留播放窗并切回浏览页。\r\n- **Android 启动与直播** 减少启动时因等待系统响应而停留在应用图标的情况。读取本地设置超过 5 秒时，可重试或导出日志。修复主播开始或结束 PK 时直播画面比例可能异常的问题。[反馈 #293](https://github.com/CKopoer/BiliSail/issues/293)\r\n- **界面缩放** 修复调整界面缩放后，滚动长专栏再选取文字时位置偏移的问题，以及 Android TV 全屏画面四周可能出现的黄色细框。[反馈 #284](https://github.com/CKopoer/BiliSail/issues/284)\r\n- **项目主页与 iOS 软件源** 可在[项目主页](https://ckopoer.github.io/BiliSail/)按设备查找安装包。iPhone 和 iPad 用户可用 Safari 打开[安装与更新](https://ckopoer.github.io/BiliSail/#ios)，通过 SideStore 或 LiveContainer 添加软件源。软件源跟随最新正式版。\r\n\r\n完整更新范围：[v1.3.4+7 → v1.3.5+0](https://github.com/CKopoer/BiliSail/compare/v1.3.4%2B7...61babb21f5c53f066240e2690e5e80092ab9f872)\r\n\r\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\r\n\r\n**📦 构建与安装说明**\r\n\r\n- 源码提交：61babb21f5c53f066240e2690e5e80092ab9f872\r\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/52770338351) 中所列的来源构建产物。\r\n- BiliSail-1.3.5+0-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\r\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\r\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\r\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\r\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\r\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.5+0-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\r\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/CKopoer/BiliSail/releases/download/v1.3.5%2B0/BiliSail-1.3.5%2B0-ios-arm64-unsigned.ipa",
+          "size": 49553154,
           "minOSVersion": "15.0"
         }
       ]
@@ -651,11 +651,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.4.1",
-          "date": "2026-12-30T02:20:15Z",
-          "localizedDescription": "# CarWithin iOS 1.4.1（33）\n\n**使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。已升级的用户请等待后续适配，可先在浏览器和支持的 Wi-Fi 仪表上使用兼容模式。**\n\n- 设置首页按用途分为五组。选择和添加 Wi-Fi 都在「Wi-Fi 与网络」，「主屏与副屏」和「画面与布局」分开设置。\n- iPhone 投屏到 Wi-Fi 仪表时，可在「后台与自动化 → 随车自动化」开启出画后自动锁屏，或设置断电 5、10、30、60 秒后停止投屏。倒计时内恢复供电会取消停止。\n- 快捷指令「停止 CarPlay」可在后台执行，等待连接时也能取消启动。\n- 浏览器投屏遇到 HTTP 80 端口被占用时，会尝试备用端口。请按 App 显示的完整地址访问。\n- 在「反馈与建议」导出日志时，可查看最近一次投屏的阶段、音频中断和输出切换记录。单独分享历史日志时，不再混入其他会话的摘要。\n\n### 锁屏前请留意\n\n先打开「锁屏与后台继续运行」。使用本机 CarPlay 时，还需在系统设置中开启「锁定时允许 CarPlay」。出画稳定约 30 至 45 秒后，系统才开始按自动锁定时长计时。持续操作可能延后锁屏。断电停止仅在检测到过充电后生效。\n\n下载 `CarWithin-1.4.1-unsigned.ipa` 后请自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n**If you use on-device CarPlay, hold off on upgrading to iOS 27.4. If you have already upgraded, use Compatibility mode with browsers and supported Wi-Fi dashboards while support is pending.**\n\n- Settings now has five groups. Add and select networks in Wi-Fi & Network. CarPlay Screen and Display & Layout have separate controls.\n- For Wi-Fi dashboards on iPhone, open Background & Automation → Vehicle automation to allow automatic locking after video starts or stop projection 5, 10, 30 or 60 seconds after power loss. Restoring power before the deadline cancels the stop.\n- The Stop CarPlay shortcut can run in the background and cancel a pending start.\n- Browser projection tries an alternate HTTP port when port 80 is busy. Use the full address shown in the app.\n- Logs exported from Feedback & Suggestions include the latest projection stage, audio interruptions and output changes. Individual historical logs omit the latest session summary.\n\nEnable background operation and, for on-device CarPlay, Allow CarPlay While Locked. The Auto-Lock timer starts about 30 to 45 seconds after stable video begins. Continued input may delay locking. Power-loss detection requires a previous charging state.\n\nSign `CarWithin-1.4.1-unsigned.ipa` before installing. For an in-place upgrade, keep your existing bundle ID and compatible signing settings.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.4.1/CarWithin-1.4.1-unsigned.ipa",
-          "size": 7568490,
+          "version": "1.5.0",
+          "date": "2026-12-31T07:39:21Z",
+          "localizedDescription": "# CarWithin iOS 1.5.0（34）\n\n**iOS 27.4 暂不支持本机 CarPlay。** 已升级的用户可先使用兼容模式显示 GPS 仪表。\n\n- 在「设置 → 投屏与显示」开启「启动后自动全屏」，iPhone 收到首帧后自动进入全屏。默认关闭，退出后本次投屏重连不会再次自动全屏。\n- CarPlay 图标新增「超大（实验）」档位。实际大小与菜单位置由系统和画布比例决定。\n- 改善音频中断结束后的后台投屏恢复，减少切换蓝牙设备时不必要的扬声器切换。诊断日志增加音频路由和恢复记录。\n\n## 安装与验证\n\n下载 `CarWithin-1.5.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原有 Bundle ID 和兼容的签名方式。IPA 包含 MFi 测试身份，源码包不含该身份。\n\n开发版使用 iPhone 和 Mac 模拟春风 6.2 寸仪表，在模拟音频中断并使监听器失效后，两次均恢复后台画面。真实长通话和不同蓝牙耳机仍需实车验证。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/xmz28/CarWithin/releases/download/v1.5.0/CarWithin-1.5.0-unsigned.ipa",
+          "size": 7571396,
           "minOSVersion": "16.0"
         }
       ]
@@ -697,11 +697,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.3.1",
-          "date": "2026-12-27T19:19:03Z",
-          "localizedDescription": "## v2.3.1 更新说明（Build 1324）\n\n本版本在 `v2.3`（Build `1305`）基础上累计合入 Build `1306`–`1324`（共 `35` 次提交），带来 **播放页联合投稿 UP 主展示与独立关注**、**站内转发到动态与删除自己动态**、**全局视频播放模式与返回应用自动续播**、**原生下拉刷新灵敏度**、**视频播放页视觉与间距精修**，以及 **PR #106 点播加载优化** 与 **PR #108 横屏画面对齐修复**。\n\n---\n\n### 一、播放页联合投稿 UP 主与多端自适应布局（Build `1318`–`1319`, `1323`）\n- **普通视频页 & 竖屏播放页统一支持联合投稿**：解析 `staff` 成员列表并批量拉取全员关注状态，支持按 `mid` 独立关注/取消关注（本人自动隐藏关注角标与关注操作）。\n- **视觉与交互**：头像右下角展示关注状态角标，右侧昵称上对齐头像顶部、B 站角色（`UP主 / 参演 / 后期 / 摄影` 等）下对齐头像底部；点击头像弹出系统原生菜单（进入个人空间 / 关注·取消关注），点击昵称直接进入个人空间；超出宽度时左右无羽化、贯穿屏幕横滑查看。\n- **iPhone Duo / iPad 适配（Build `1323`）**：修复 Duo 外屏右侧竖栏安全区导致的联合投稿行裁切问题，使其真正贯穿屏幕；Duo 内屏横屏 / iPad 横屏播放联合投稿视频时，联合投稿 UP 主行与点赞/投币/收藏/转发/更多按钮分两行展示（单 UP 视频维持单行宽屏布局）。\n\n### 二、站内转发到动态与删除自己动态（Build `1309`–`1313`）\n- **全站转发入口**：视频详情页操作栏升级为 5 枚圆形按钮（点赞 · 投币 · 收藏 · 转发 · 更多），动态列表与动态详情页（左上角顶部工具栏）全面支持站内转发动态与视频，支持 233 字配文、二次转发引用、表情选择与「同时评论」。\n- **浮动玻璃转发弹窗**：高度与交互样式对齐评论弹窗，顶部与操作按钮保持中性玻璃样式，视频详情页自动避让播放区不遮挡画面。\n- **删除自己的动态**：在动态详情页右上角 `···` 更多菜单内新增「删除动态」（仅本人动态可见，含二次确认），删除后实时同步移除动态流与个人空间列表并刷新缓存。\n\n### 三、全局视频播放模式与返回应用自动续播（Build `1314`–`1316`）\n- **全局视频播放模式**：「首页视频播放模式」升级为全局「视频播放模式」（经典 / 自动 / 竖屏），统一生效于首页、动态、搜索、UP 主空间、历史、收藏、稍后再看、相关推荐与深链入口。\n- **返回应用自动继续播放**：在 `我的 → 播放设置` 新增开关（默认关闭，纳入设置备份与搜索）；在未开启后台播放且未开启应用外画中画的情况下，播放中离开应用后返回前台可原地平滑继续播放。\n- **竖屏恢复画面对齐**：修复开启返回应用续播后，竖屏模式播放横屏视频切回前台时的画面垂直位移与双影叠化问题。\n\n### 四、原生下拉刷新灵敏度与播放页 UI 精修（Build `1306`–`1308`, `1317`, `1320`–`1321`）\n- **原生下拉刷新灵敏度**：在设置中新增「下拉刷新灵敏度」（系统默认 / 灵敏 `80pt` / 极敏 `64pt`），保留 100% 系统原生刷新控件样式，并在 `scrollViewWillEndDragging` 交由 UIKit 原生弹簧接管，消除非默认档位下拉及松手跳动。\n- **视频播放页 UI 与无障碍精修**：校准樱花粉亮/深色文本与按钮对比度至 WCAG AA；暂停折叠迷你条热区升至 `44×44 pt`；播放器底部进度条静息收细 `4pt`、拖动弹簧膨胀 `10pt` 并强化底缘暗晕；平衡详情页元数据 / 创作者 / 操作行 / 合集卡片四段视觉节奏。\n\n### 五、点播加载恢复与横屏画面对齐（PR #106 & PR #108，Build `1322`）\n- **点播索引恢复与拖动预热（PR #106）**：修复 SIDX 前置 box 偏移计算，为异常 SIDX 增加有界补读与校验，音视频轨道独立复用拖动预热。\n- **横屏画面对齐（PR #108）**：横屏旋转及系统全屏转场结束后按导航容器最终边界对齐视频图层，并在横屏稳定后响应迟到尺寸变化。\n\n---\n\n### 六、验证与产物校验信息\n- **自动化测试（`iPhone Duo`，iOS 27.1）**：合入与修复期间已先后通过联合投稿与操作栏回归（12/12）、PR #106/#108 播放与全屏旋转回归（37/37）、原生下拉刷新灵敏度回归（5/5）及全局播放模式与竖屏恢复回归（70/70）。\n- **对应提交**：`c30b6f96`（`main` 分支，标签 `v2.3.1`）\n- **应用版本**：`2.3.1`（Build `1324`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**（`bili-release-unsigned.ipa`，`26.07 MiB`，Bundle ID：`com.rayc.cilicili`）\n  - SHA-256：`eb728af48dd163c93280f192c9cba7cca1a49d3766bd757c653a6f39e81a78b5`\n- **源码归档包**（`cilicili-v2.3.1-source.zip`，`20.36 MiB`）\n  - SHA-256：`7d097d0bb2822af27d58173b952119c04cd4a1a916f13176e338ac9cfbbf02fe`",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.3.1/bili-release-unsigned.ipa",
-          "size": 27333358,
+          "version": "2.3.2",
+          "date": "2026-12-30T11:53:42Z",
+          "localizedDescription": "## v2.3.2 更新说明（Build 1358）\n\n本版本在 `v2.3.1`（Build `1324`）基础上累计合入 Build `1325`–`1358`（共 `81` 次提交），带来 **全链路 P0/P1/P2 深度性能与起播加速重构**、**免登录 1080P 开关**、**闪退与内存水位诊断（支持一键复制与导出 `.txt`）**、**视频播放页 Apple HIG 纯白底体系与 App Store 同款操作按钮精修**、**原生 Liquid Glass 返回历史菜单全面修复（含设置页三级及以上页面）**、**动态页蜂窝 UP 列表与自动加载**、**评论自动展开折叠与无限加载修复**，以及 **PR #109 可选首页底栏** 与 **PR #110 分层水平边距重构**。\n\n---\n\n### 一、播放起播加速、免登录 1080P 与实验转正（Build `1342`–`1344`, `1348`, `1352`, `1355`）\n- **三轮全链路性能优化（P0 / P1 / P2，Build `1339`, `1342`–`1344`）**：\n  - 缓存 I/O、评论 gRPC 与消息解码全面移出主线程；`VideoRangeCache` 实现异步读盘、3 MiB/1 MiB 背压与原子零拷贝接管；收紧富文本/表情/评论缓存并消除图片双写，显著降低峰值内存占用。\n  - 解锁静态弹幕 120Hz、优化直播弹幕突发表演与 `LiveHLSLocalPrefetchProxy` 内存泄漏及连接复用；竖屏折叠改由 UIKit 驱动、二级滚动几何量化、消除 Zoomy CPU 离屏绘制。\n- **高码率起播 P90 长尾专项优化（Build `1348`）**：大首片优先走并行分块传输、起播慢速 CDN 主动切源、优化 Standby 预解码池提升缓冲保护并修复起播统计口径；首页与相关推荐增加 45ms 按压防抖并在开始拖拽时即时回收误触预热。\n- **免登录 1080P 开关（Build `1352`）**：在「我的 → 播放设置 → 画质与解码」新增「免登录 1080P」（默认开启，支持设置备份与搜索），全链路统一控制 `try_look=1` 与未登录画质上限（`1080P` / `720P`），按开关隔离 PlayURL 缓存并即时生效。\n- **实验功能正式转正（Build `1355`）**：将长期稳定运行的「断点续播预热」（常规 `220ms` / 保守网络 `280ms`）与「可播放降级限时」（`280ms`）固化为正式默认策略，移除开发者诊断页旧实验开关并清理退役配置键。\n\n### 二、闪退与内存水位诊断（Build `1353`–`1354`）\n- **新增「闪退与内存水位诊断」**：位于「我的 → 开发者诊断」，提供**默认关闭**的「后台静默监控」开关（关闭时零定时器、零写盘）。\n- **无副作用前台心跳与异常归因**：开启后仅在前台每 10 秒采样物理内存（`phys_footprint`）、系统剩余可用内存、发热/低电量、iPhone Duo 展开/合盖形态与脱敏页面轨迹；不挂载底层信号拦截器，不影响系统 `.ips` 与 MetricKit，下次冷启自动区分「疑似前台 OOM（Jetsam 强杀）」与「疑似前台崩溃或卡死强杀」。\n- **一键复制与导出**：支持一键复制脱敏文本报告或通过系统分享表导出 `.txt` 诊断文件（含可读趋势摘要与原始历史 JSON）。\n\n### 三、视觉精修与导航交互修复（Build `1325`–`1330`, `1345`–`1347`, `1349`–`1351`, `1356`–`1357`）\n- **返回按钮长按历史菜单全面回归原生（Build `1356`–`1357`）**：\n  - 将底部返回按钮从 `.contextMenu` 还原为原生 `Menu(..., primaryAction:)`，恢复 iOS 26/27 原生 Liquid Glass 原地平滑形变展开动画，消除全屏压暗与 `<` 图标漂移错位。\n  - 修复 `NavigationPath` + `NavigationLink` 混合导航栈校验问题，现在在设置页三级及更深层级页面也可正常长按 `<` 唤醒历史菜单并精准跳回任意上级页面或「我的」。\n- **视频详情页与 Apple HIG 视觉统一（Build `1345`–`1347`, `1349`–`1351`）**：\n  - 视频详情页切入 Apple HIG 标准内容纯白底体系（`systemBackground` + `secondarySystemBackground`），全局通用状态卡自动适配纯白/分组底色，消除「白底套白卡」。\n  - 普通样式圆操作按钮底色像素对齐 App Store 原生 `tertiarySystemFill`（`#EEEEEF`）浅灰底 + 次级灰图标。\n  - 预留 UP 主粉丝数等高占位条，消除进页加载期间 UP 主昵称纵向跳动。\n- **更多页面与布局升级（Build `1325`–`1330`）**：\n  - 合入 PR #109（支持隐藏首页底栏并从首个可见标签启动）与 PR #110（分层水平边距与自适应间距对齐）。\n  - 竖屏播放页新增默认开启的「竖屏原生右滑返回」开关；优化 UP 主个人空间头图、吸顶作者栏与更多菜单；修复动态详情顶栏柔边效果。\n\n### 四、动态与评论体验增强（Build `1331`–`1334`, `1340`–`1341`）\n- **动态页 UP 列表升级（Build `1331`–`1334`）**：新增 watchOS 风格竖向蜂窝 UP 布局、优化选中 UP 头部卡片与返回列表按钮、滚动近底自动加载更多关注 UP，并消除离屏绘制开销。\n- **评论阅读与加载修复（Build `1340`–`1341`）**：动态、视频详情与回复线程支持自动展开折叠评论；消除评论滚动加载更多令牌死锁并补充近底自动触发。\n\n---\n\n### 五、产物与校验信息\n- **对应提交**：`28940949`（`main` 分支，标签 `v2.3.2`）\n- **应用版本**：`2.3.2`（Build `1358`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**（`bili-release-unsigned.ipa`，`26.66 MiB`，Bundle ID：`com.rayc.cilicili`）\n  - SHA-256：`dbaebf9ecd7db78060bcd5dcc4bd4cc1be04b1dfb58bd91df0e8ac812346d6c3`\n- **源码归档包**（`cilicili-v2.3.2-source.zip`，`20.48 MiB`）\n  - SHA-256：`3627a4e34201206105edd80255e7efe8ea544af55d7a3a0c2bee0bf272ff7d60`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Rone89/cilicili/releases/download/v2.3.2/bili-release-unsigned.ipa",
+          "size": 27950890,
           "minOSVersion": "26.1"
         }
       ]
@@ -1083,11 +1083,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "2.1.3",
-          "date": "2026-12-21T22:14:05Z",
-          "localizedDescription": "## EmuPC 2.1.3\n\nSteam chat comes to EmuPC, plus fixes for games that wouldn't start after switching phones and for controllers in Persona 3 Reload.\n\n### New: Steam chat\n- **Message your Steam friends from EmuPC.** Tap the new friends button at the top of the Library, or a friend in Steam Friends. You get your past messages, typing dots, unread counts, Steam avatars and the name of the game each friend is playing.\n- **Notifications**: a banner inside EmuPC, or an iOS notification, when a message arrives while EmuPC is running. iOS pauses EmuPC a little while after you leave it, so messages sent after that wait until you come back.\n- **Chat while playing** is off by default. Turn it on in Steam Friends to keep getting messages during a game. It is a second Steam sign-in beside the game's own, so turn it off if a game's Steam features act up.\n\n### Fixes\n- **\"The session could not start\" on every game** after moving to a new phone or restoring a backup: EmuPC now repairs the permissions of the folder that stopped it (#59).\n- **Persona 3 Reload**: the game now finds your controller. Its recommended settings keep Steam's overlay out of the game, because with it only Steam read the controller (#55).\n- **`env.MADEIRA_PAD_MODE = xbox360` works again.** The Xbox 360 controller it adds was missing from 2.1.1 and 2.1.2. Rayman Legends and Far Cry 4 use it (#36).\n\n### Help with crashes\n- When a game crashes because it asked for a huge block of memory space, the log summary now tells you to turn on **Large memory reservations** (#60).\n- The summary no longer warns about a small JIT pool when the pool is bigger than it asked for.\n\nInstall over your current EmuPC; your games and settings stay. Please report what you find on the [Issues page](https://github.com/yabdelsa2862-lab/EmuPC/issues).\n\nSHA-256: `a8ad579b32be5e5dd0bb70bfad4ba1034aa15c7c601e72cdd30e7bc7a7900abd`",
-          "downloadURL": "https://gh-proxy.com/https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.3/EmuPC-2.1.3.ipa",
-          "size": 184254322,
+          "version": "2.1.4",
+          "date": "2026-12-29T16:20:38Z",
+          "localizedDescription": "## EmuPC 2.1.4\n\nFixes for games that closed, froze or wouldn't download, and a first try at newer OpenGL games.\n\n### Fixes\n- **EmuPC closing about a second after you press Play** when the status bar changes. Confirmed fixed in Persona 3 Reload (#69).\n- **Balatro**: the blue screen is gone, confirmed by the person who reported it (#31).\n- **BioShock Remastered, Civilization VI and other 2K games** that stopped with \"required shared content install metadata\" should now download (#64).\n- **Hades II** should no longer get stuck behind an error window at the first boon. EmuPC now adds the line that fixes it by itself (#66).\n- **Project Zomboid** gets past its black screen with Newer OpenGL turned on, but it still crashes after the terms of service window (#28).\n- **Stardew Valley** uses Windows language tables, which should fix its start. It can still hang while loading a save; the fix for that comes in a later version (#25).\n- **A paused Steam update** now has its Resume button on the first page of Game details (#67).\n- Replay's log import no longer crashes, and a guest log limit above 4000 lines now works.\n\n### New, off by default\n- **Newer OpenGL (experimental)**: Game details › Compatibility. OpenGL 3.3 and later for 64-bit games (#38, #42). It is slow in some games and doesn't fix Teardown yet.\n- **`avail-phys-min-mb`**: tells a game more memory is free, for games that refuse to start because of it (#60).\n\nInstall over your current EmuPC; your games and settings stay. AltStore and SideStore users get it from the EmuPC source. If something doesn't work, please report it on the [Issues page](https://github.com/yabdelsa2862-lab/EmuPC/issues) with a log.\n\n**On a Mac?** Get [EmuSilicon](https://github.com/yabdelsa2862-lab/EmuSilicon), a separate app.\n\nSHA-256: `d7e7ef35f19fee692415217677a9ba61a03cda10c2cf4e988155282944bca384`",
+          "downloadURL": "https://gh-proxy.com/https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.4/EmuPC-2.1.4.ipa",
+          "size": 189383118,
           "minOSVersion": "17.0"
         }
       ]
@@ -1111,12 +1111,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.2.9",
-          "buildVersion": "76",
-          "date": "2026-12-29T22:10:32Z",
-          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.9, build 76.\n\n- **File:** `ePhone-2.2.9-adhoc.ipa` (63,192,432 bytes)\n- **SHA-256:** `2afc135c1e2c3cc768dbd5226cb3f5547d0595650a861994c0ab7c058acfbe8b`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.9\n\nVersion 2.2.9 updates the Sony and Meta tiles.\n\n- **Sony · Xperia UI 13.** The Sony tile no longer says \"Android\" anywhere: the tile, the setup screen and the Real systems entries now show only Xperia UI 13 (ARM64). The preset and steps are unchanged.\n- **Meta · Horizon OS guide.** Horizon OS still has no phone image, so the Meta tile still has no download. Its guide now also lists the two community phone projects found in a deeper search: **Metaport** (an unfinished compatibility layer that aims to run Horizon OS apps on an Android phone inside Cardboard, from your own Quest OTA and bought apps; no releases yet) and **RVR** (runs four supported Quest VR games on an ARM64 phone or BlueStacks and streams them to SteamVR; a game runtime, not Horizon OS). The PC builds Prism, EmuXR2 and OcuBox stay listed.\n- **Real systems.** The Real systems sheet for Meta lists Metaport and RVR, and the Sony sources no longer mention Android.\n\nDownload page, checksum and help: https://ephone-ios.github.io/ePhone/download/\nAll builds: https://github.com/ePhone-ios/ePhone/releases\nDiscord server: https://discord.gg/W5KYmvntRf\n\nBuilt automatically by GitHub Actions from commit [`164ad04`](https://github.com/ePhone-ios/ePhone/commit/164ad04b788e9feeeead98cca7325c683197b5c3) ([run](https://github.com/ePhone-ios/ePhone/actions/runs/52623551496)).",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ePhone-ios/ePhone/releases/download/v2.2.9-build.76/ePhone-2.2.9-adhoc.ipa",
-          "size": 63192432,
+          "version": "2.2.10",
+          "buildVersion": "77",
+          "date": "2026-12-30T16:48:37Z",
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.10, build 77.\n\n- **File:** `ePhone-2.2.10-adhoc.ipa` (63,332,640 bytes)\n- **SHA-256:** `0d2450bef9696ebcb78298659a27d20602f671a71fdd7e5cd43d816638313b32`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.10\n\nVersion 2.2.10 gives ePhone and the docs a bigger app icon with no white space around it.\n\n- **App icon.** The icon now fills its whole square, edge to edge, with no white corners. The glowing phone is larger in the frame. iOS rounds the corners itself, so the icon matches the size of other apps on the Home Screen.\n- **Docs, README and app source.** The docs header, download card, favicon, README picture and AltStore/SideStore source use the same bigger icon. The rounded shape stays, with dark corners instead of white.\n\nDownload page, checksum and help: https://ephone-ios.github.io/ePhone/download/\nAll builds: https://github.com/ePhone-ios/ePhone/releases\nDiscord server: https://discord.gg/W5KYmvntRf\n\nBuilt automatically by GitHub Actions from commit [`3ea2c43`](https://github.com/ePhone-ios/ePhone/commit/3ea2c43638b6eabb09f2373fb273a6f55774e318) ([run](https://github.com/ePhone-ios/ePhone/actions/runs/52789606192)).",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ePhone-ios/ePhone/releases/download/v2.2.10-build.77/ePhone-2.2.10-adhoc.ipa",
+          "size": 63332640,
           "minOSVersion": "15.0"
         }
       ]
@@ -1178,11 +1178,11 @@
       "tintColor": "#2DD4A8",
       "versions": [
         {
-          "version": "0.4.5",
-          "date": "2026-12-29T18:09:42Z",
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-          "size": 4176267,
+          "version": "0.4.12",
+          "date": "2026-12-31T08:22:32Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed the time colon overlapping the digits next to it with some fonts.\n- Fixed letters, digits, punctuation and Japanese kana sitting slightly off to one side after applying a font.\n- Fixed character size and line spacing adjustments having no effect on English, digits and Japanese.\n\n### Added\n\n- Added a Chinese punctuation spacing adjustment.\n\n---\n\n支持 iOS/iPadOS 27.0–27.2.1。\n\n### 修复\n\n- 修复部分字体的时间冒号与旁边数字重叠的问题。\n- 修复应用字体后英文、数字、标点和日文假名左右位置略有偏移的问题。\n- 修复字面大小和行距调整对英文、数字和日文不生效的问题。\n\n### 新增\n\n- 新增中文标点间距调整。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/Facet/releases/download/v0.4.12/Facet_0.4.12.ipa",
+          "size": 4251661,
           "minOSVersion": "16.0"
         }
       ]
@@ -1406,11 +1406,11 @@
       "tintColor": "#177FFD",
       "versions": [
         {
-          "version": "1.1.2",
-          "date": "2026-11-20T10:21:33Z",
-          "localizedDescription": "# 全局高刷 1.1.2（26.11.20）\n\n本版本提供正式版通用未签名 IPA，可通过牛蛙助手、AltStore、Sideloadly 等工具自行签名安装。\n\n构建号：`2026112101`\n\nIPA 文件：`GlobalRefresh_1.1.2_2026112101_unsigned.ipa`\n\nSHA-256：`776b590301dc70314323d8f5b0d3055d6d04e7b093b184d8c8d05eb363537e74`\n\n## 重新打包说明（26.11.21）\n\n构建号更新为 `2026112101`，恢复 iPhone 和 iPad 的图标文件索引，解决部分签名工具导入 IPA 后不显示应用图标的问题。主包 `Info.plist` 仍为 XML；程序、悬浮窗逻辑及图标资源均未改动。\n\n遇到签名工具内图标空白的用户，请下载新版附件后重新导入。已正常安装使用的用户无需仅为此重新安装。\n\n## 更新内容\n\n- \\* 修复 iOS 16 及以上悬浮窗关闭按钮偶尔重新出现的问题（即屏幕中间的水滴图标）\n- \\* 修复部分 iOS 15 设备无法启动悬浮窗的问题，恢复原生启动流程\n- 优化画中画并存，增加当前会话内的检查和有限补试；系统暂时挂起悬浮窗时，不再误判为关闭\n- 默认 VideoCall 与仅 PiP 保活组合的内容更新由 60fps 调整为 30fps，减少后台刷新开销\n- 优化小屏首页布局，避免启动按钮被底栏遮挡\n- 新增当前 App 的运存和线程数显示\n- 修复线程统计资源未释放、离开帧率演示页后刷新驱动未清理的问题；PlayerLayer 兼容方案改为在后台准备视频素材，避免阻塞界面\n- 支持导出和分享诊断日志；减少日志重复写盘，覆盖更新后保留已有退出记录和系统诊断\n- 优化快捷指令链接识别，保留原有入口；修复切换更新渠道时可能显示旧结果的问题，支持检测同版本的新构建\n\n## 来源与署名\n\n感谢 CaiWanFeng 提供原始 PiP 示例。本项目由 Yoroin 在此基础上继续开发和维护。\n\n原 Demo 项目：[CaiWanFeng/PiP](https://github.com/CaiWanFeng/PiP)\n\n当前项目：[Yoroin/GlobalRefresh-PiP](https://github.com/Yoroin/GlobalRefresh-PiP)\n\n基于本项目继续开发或分发时，请保留原作者、后续维护者及对应项目地址，并注明代码来源。\n\n## 自签说明\n\n此 IPA 不绑定个人证书，主程序和内嵌框架均未签名，也不含 `embedded.mobileprovision` 或 `_CodeSignature`。安装前请使用自己的 Apple ID 或证书签名。\n\n---\n\n> <a href=\"https://apps.apple.com/app/id6847932147\"><img src=\"https://raw.githubusercontent.com/Yoroin/GlobalRefresh-PiP/9f22f72ad0efc6dbc742d60795b79c1ee9aec391/assets/app-icon-rounded.png\" width=\"28\" height=\"28\" align=\"absmiddle\" alt=\"GlobalRefresh\"></a>&nbsp;**GlobalRefresh 已上架 App Store**\n>\n> 无需自签，支持自动更新，还能使用小组件、控制中心和监测报告。\n>\n> [前往 App Store 下载](https://apps.apple.com/app/id6847932147)",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.2/GlobalRefresh_1.1.2_2026112101_unsigned.ipa",
-          "size": 7878284,
+          "version": "1.1.3",
+          "date": "2026-12-30T18:14:01Z",
+          "localizedDescription": "# 全局高刷 1.1.3（26.12.31）\n\n**日常使用推荐普通版，两个安装包只需选一个。**\n\n- **普通版**（下载后缀 `_standard.ipa`）：无需签署小组件扩展，适合日常使用。\n- **组件版**（下载后缀 `_widgets.ipa`）：来自独立测试分支，增加小组件、灵动岛和锁屏实时活动。自签要求较高，请先查看下方注意事项。\n\n构建号：`2026123106`（普通版和组件版共用）。\n\n## 更新内容\n\n- 首页新增「刷新策略」，支持在 1.1.0fix 和 1.1.2 两套预设之间切换。两套预设均支持悬浮窗共存，并保留了对无法熄屏问题的修复。\n- 重构首页修改悬浮窗样式，可自定义时间、秒数、毫秒及上下行网速的显示。\n- 新增「历史运行记录」，支持查看最近 100 次悬浮窗运行记录及手动清空。\n- 检测到更新时，下载入口由 123 云盘更换为夸克网盘。\n- 优化启动逻辑，支持记忆 0.1 pt 高度并直接启动。\n\n**需要安装组件版（较为繁琐）**\n\n- 新增桌面、锁屏及控制中心小组件，支持查看悬浮窗运行状态和运行时长（自签时需保留插件 App 和跳转选项）。\n- 新增灵动岛及锁屏实时活动，支持独立于悬浮窗开启和关闭。\n\n<details open>\n<summary><strong>组件版安装注意事项</strong></summary>\n\n**推荐方式：使用 LiveContainer 内置的 SideStore，一次注册主程序和小组件。**\n\n在 **SideStore → 我的应用 → 左上角「+」** 中选择组件版（`_widgets.ipa`）。弹出「App Contains Extensions」时，选下图的**第二项「保留扩展（每个扩展单独注册 App ID）」**。\n\n英文界面对应 **Keep App Extensions (Register App ID for Each Extension)**。\n\n<a href=\"https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/sidestore-extensions.png\"><img src=\"https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/sidestore-extensions-preview.webp\" width=\"300\" alt=\"SideStore 扩展选项：选择第二项，保留扩展并为每个扩展单独注册 App ID\"></a>\n\n> 请在内置的 SideStore 中安装，不要直接导入 LiveContainer 的应用列表。组件版包含 1 个扩展，首次为主程序和扩展分别注册时共需 2 个 App ID。\n\n**签名要求与安装后检查**\n\n1. 自签时保留「插件 App」和「跳转」选项。主程序和组件需使用同一团队签名，签名标识要分别匹配各自的包名。\n2. 若工具改了主包名，组件包名也要同步改为「新主包名.widget」。只改主程序可能提示 `Mismatched bundle IDs`，这种情况下建议改用普通版。\n3. 主程序和组件需能访问同一共享钥匙串组。安装后打开「首页 → 更多设置 → 小组件检查」，绿勾表示扩展存在。添加组件后，数据共享显示「已验证」才表示收到了本次启动的回执。想点按桌面或锁屏组件启动悬浮窗，还需开启「快捷指令功能」。\n4. 锁屏小组件需要 iOS 16 或以上，实时活动需要 iOS 16.1 或以上，灵动岛需要支持该功能的机型，控制中心组件需要 iOS 18 或以上。\n\n</details>\n\n## 来源与署名\n\n感谢 [CaiWanFeng/PiP](https://github.com/CaiWanFeng/PiP) 提供原始示例。[GlobalRefresh-PiP](https://github.com/Yoroin/GlobalRefresh-PiP) 由 Yoroin 在此基础上继续开发和维护。继续开发或分发时，请保留原作者、维护者及对应的项目地址，并注明代码来源。\n\n[组件版源码（测试分支）](https://github.com/Yoroin/GlobalRefresh-PiP/tree/8d78c2f6426648729e43d47b46674b2781aeff38)\n\n## 自签说明\n\n两个 IPA 均不绑定个人证书，安装前请自行签名。两版共用版本号和更新通知，切换版本需手动安装。校验值见附件 `SHA256SUMS`。\n\n---\n\n> <a href=\"https://apps.apple.com/app/id6847932147\"><img src=\"https://raw.githubusercontent.com/Yoroin/GlobalRefresh-PiP/9f22f72ad0efc6dbc742d60795b79c1ee9aec391/assets/app-icon-rounded.png\" width=\"28\" height=\"28\" align=\"absmiddle\" alt=\"GlobalRefresh\"></a>&nbsp;**GlobalRefresh 已上架 App Store**\n>\n> 自签版与 App Store 版均为 Yoroin 维护。App Store 版无需自签，支持自动更新，小组件和控制中心组件。\n>\n> [前往 App Store 下载](https://apps.apple.com/app/id6847932147)",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_standard.ipa",
+          "size": 8216036,
           "minOSVersion": "15.0"
         }
       ]
@@ -1430,11 +1430,11 @@
       "tintColor": "#EE3B45",
       "versions": [
         {
-          "version": "2.3",
-          "date": "2026-12-27T08:36:23Z",
-          "localizedDescription": "# 果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n## 详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n## 弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」\n\n## 修复\n- 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n- 手动横屏后，切出去再回来不会转回竖屏\n- 画中画按钮不再失灵\n- 详情里换季后点集，能正常换季播放\n- 推荐里滑回同一部剧时，播放页会正常重建\n- 未登录时，点头像和说明文字也能登录\n- Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
-          "size": 16661124,
+          "version": "2.4",
+          "date": "2026-12-31T11:20:09Z",
+          "localizedDescription": "# 果多 2.4 · 片塔首页 · 我的片源 · 发弹幕和评论\n\n## 首页\n- 新增「片塔」主题：上下挑片，左右转分类，停下来自动预览，点封面播放，双指捏合放大缩小\n- 推荐榜卡可以在设置里关掉，返回时不再重新加载\n\n## 我的片源\n- 可以自己添加片源：直播源（m3u）、影视接口、TVBox 地址、互联网档案馆，贴地址自动识别\n- 连接 NAS 上的 Jellyfin 看片，可选字幕和音轨\n- 片源和 NAS 影库能放上首页专辑架，播放页跟短剧一样\n\n## 弹幕和评论\n- 可以发弹幕；点弹幕能点赞、回复、加一、举报（需登录）\n- 评论区可以发评论、回复、点赞，表情显示成图（需登录）\n- 新增气泡弹幕，从左下角往上顶；也可以用回顶部飘入\n- 自动换集时弹幕接着走，不清屏\n\n## 播放\n- 加 1.75 倍速\n- 连续观看每满 1 小时提醒一次\n- 还在审核中的集会说明原因\n\n## 搜索和下载\n- 搜索页显示最近搜索，可单条删、可清空\n- 拼音能搜出中文剧名；没搜到时不再拿不相关的剧充数\n- 下载按点击先后排队\n\n## 其他\n- 手机号登录可填国家/地区区号\n- 点赞列表可以管理和删除\n- 检查更新改走 GitHub\n- iPad 沉浸播放时，右上角显示时间和进度\n\n## 关注不走失\n项目在 GitHub [81199000/GuoDuo](https://github.com/81199000/GuoDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/81199000/GuoDuo/releases/download/v2.4/GuoDuo-2.4-unsigned.ipa",
+          "size": 17924762,
           "minOSVersion": "18.4"
         }
       ]
@@ -1522,11 +1522,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.10.3",
-          "date": "2026-12-30T04:39:35Z",
-          "localizedDescription": "# HGhubX v3.10.3\n\n本版是标准版 `v3.10.2` 后的小幅体验修复更新，重点打磨移动端底部搜索栏唤出软键盘的平滑度、修复平板与展开屏标准底栏错位遮挡并优化主标签切换流畅度；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 本次无代码变更，继续沿用 `tv-v3.10.2`）。\n\n## 新增与优化\n1. **主标签切换流畅度与温热预解冻优化（#802）**：恢复已访问主标签 45 秒离屏温热驻留，并在按下底栏标签、搜索球或返回球时提前预解冻已休眠页签（取消按压 2.5 秒后自动回休眠）；温热回切跳过同步滚动回填，记忆化分类频道卡片与横轨并将回切尺寸重测延后至 210ms 转场结束后；同步停用隐藏态底栏圆球与收起胶囊的实时毛玻璃和阴影开销，并为进场页签补齐布局绘制隔离，显著减少平板与手机切页首帧卡顿。\n\n## 修复\n1. **平板与非侧栏展开屏标准底栏错位与遮挡修复（#802）**：修复 Android/iPad 平板竖横屏及非侧栏展开屏上悬浮底栏贴死左侧、右侧搜索球压住「我的」、搜索展开与下滑收拢失效及页面底部内容被底栏遮挡的问题；底栏恢复居中分离式胶囊布局与完整底部安全留白，iPhone Duo 侧边竖栏保持不变。\n2. **移动端点击搜索唤出软键盘抽搐跳动修复（#801）**：修复点击底部搜索栏或清空按钮时底栏上下抽搐、iOS 键盘动画中途重置视口偏移、竖屏高键盘误切换 48px 短横屏紧凑栏以及搜索球展开图标跳位与毛玻璃闪回的问题；键盘抬升改为纯 GPU 1:1 锁步跟踪，搜索球保持等高与固定 44px 图标槽位。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包（原地覆盖升级保留数据）与便携包 `HGhubX_3.10.3_x64_portable.zip`，Linux 提供 `HGhubX_3.10.3_amd64.deb` 与 `HGhubX_3.10.3_x86_64.rpm`，macOS 提供 `HGhubX_3.10.3_arm64.dmg`（Apple 芯片）与 `HGhubX_3.10.3_x86_64.dmg`（Intel 芯片）；三端桌面包均随包内置对应架构的 LGPL `libmpv`。\n- Android 按处理器架构提供签名 APK（`versionCode=3010003`），同签名覆盖安装可保留本机视频源、收藏与观看记录；iOS 的 `HGhubX_3.10.3_ios.ipa`（内置 LGPL `MPVKit`）与 HarmonyOS 的 `HGhubX_3.10.3_ohos_arm64_unsigned.hap` 需自行签名安装。\n- Android TV 本次无代码变更，继续使用独立的 `tv-v3.10.2` 安装包，不与标准版混装。\n\n## 验证\n- 合并前完整变更已通过 [CI #52672547624](https://github.com/zxsos/HGhubX/actions/runs/52672547624)（全部 11 项通过，含 4 组浏览器冒烟与 2 组播放回归）、主干 [TV CI #52672942377](https://github.com/zxsos/HGhubX/actions/runs/52672942377) 与 [Publish i18n Packs #52672942275](https://github.com/zxsos/HGhubX/actions/runs/52672942275)。\n- 发布前已完成本地版本字段同步、i18n 词典、文档链接、壳净度、体积预算、Apple 工作流核验与 Chromium 多视口（Android 平板横竖屏 / iPad / 手机 / iPhone Duo）实测；各平台正式安装包与签名校验由 `v3.10.3` Release workflow 执行。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.3/HGhubX_3.10.3_ios.ipa",
-          "size": 21896695,
+          "version": "3.10.4",
+          "date": "2026-12-30T12:02:29Z",
+          "localizedDescription": "# HGhubX v3.10.4\n\n本版是标准版 `v3.10.3` 后的小幅性能与界面体验更新，重点加速视频源切换、冷启动与切源静默预热及首页/分类跨源列表加载，并修复窄屏设置页下拉挤压变形与错误恢复按钮网格空槽问题；覆盖标准版桌面端、移动端与 HarmonyOS（Android TV 同步独立发布 `tv-v3.10.3`）。\n\n## 新增与优化\n1. **视频源切换加速、静默预热与跨源列表秒开缓存（#806）**：源目录快照与线路配置常驻内存，切源落盘不阻塞读路径；冷启动与切源后在后台静默预热当前视频源运行时（不发起额外网络请求），纯 HTTP 视频源跳过冗余的内置浏览器清理；健康主线路下延迟探测镜像源、合并连续快速切源的自动选线请求并防止跨源写回。前端快捷切源与「设置 → 视频源」首帧直出列表、图标按可见区域按需读取并按源精确订阅，首页与分类页新增跨源快照缓存（分别覆盖最近 12 源与 8 源），切入登录态源消除游客态先拉丢弃与登录后重拉的重复请求。\n\n## 修复\n1. **窄屏设置页下拉选择行挤压变形与对齐修复（#804）**：修复 320–430px 手机窄屏下「播放引擎」「硬件解码」「固定倍速」等选择行标题被压成竖排单字或长选项截断的问题 -> 窄屏改为标题占首行、下拉控件次行全宽展开，宽屏自动恢复三列横排；同步修复子标题与正文行图标对齐偏差，以及多源收藏、视频源筛选与定时关闭倒计时运行态的窄屏横向挤压。\n2. **错误恢复操作栏与「我的」页入口网格空槽修复（#805）**：修复页面加载失败提示遮罩在 3 项按钮组合下出现单列半宽空槽、「我的」页仅启用单一入口时右侧留白，以及「完成站点验证」按钮偶发通屏紧贴左右边界的问题 -> 1–4 项操作按钮对称铺满、奇数末项通栏对齐，「完成站点验证」统一收敛为居中胶囊按钮。\n3. **发布通知相册跳过校验清单文件（#803）**：Telegram 正式发布群通知不再附带 `SHA256SUMS.txt`，校验清单仅保留在 GitHub Release 页面。\n\n## 安装与兼容提示\n- Windows 提供 NSIS 安装包（原地覆盖升级保留数据）与便携包 `HGhubX_3.10.4_x64_portable.zip`，Linux 提供 `HGhubX_3.10.4_amd64.deb` 与 `HGhubX_3.10.4_x86_64.rpm`，macOS 提供 `HGhubX_3.10.4_arm64.dmg`（Apple 芯片）与 `HGhubX_3.10.4_x86_64.dmg`（Intel 芯片）；三端桌面包均随包内置对应架构的 LGPL `libmpv`。\n- Android 按处理器架构提供签名 APK（`versionCode=3010004`），同签名覆盖安装可保留本机视频源、收藏与观看记录；iOS 的 `HGhubX_3.10.4_ios.ipa`（内置 LGPL `MPVKit`）与 HarmonyOS 的 `HGhubX_3.10.4_ohos_arm64_unsigned.hap` 需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.10.3`，不与标准版混装。\n\n## 验证\n- PR #806 合并前已通过 [CI #52728670550](https://github.com/zxsos/HGhubX/actions/runs/52728670550)（全部 11 项通过，含 4 组浏览器冒烟与 2 组播放回归）、[TV CI #52728670659](https://github.com/zxsos/HGhubX/actions/runs/52728670659) 与 [i18n Packs Check #52728670655](https://github.com/zxsos/HGhubX/actions/runs/52728670655)；此前主干变更（#803–#805）已通过 [CI #52713169225](https://github.com/zxsos/HGhubX/actions/runs/52713169225) 与 [TV CI #52713169161](https://github.com/zxsos/HGhubX/actions/runs/52713169161)。\n- 发布前已完成本地版本字段同步、文档链接、壳净度、体积预算与 Apple 工作流核验；i18n 词典及各平台正式安装包与签名校验由 `v3.10.4` Release workflow 执行。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/zxsos/HGhubX/releases/download/v3.10.4/HGhubX_3.10.4_ios.ipa",
+          "size": 21911095,
           "minOSVersion": "15.0"
         }
       ]
@@ -1607,11 +1607,11 @@
       "tintColor": "#EFB15A",
       "versions": [
         {
-          "version": "0.2.7",
-          "date": "2026-12-23T18:20:36Z",
-          "localizedDescription": "> [!WARNING]\r\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\r\n\r\n**Rebuild every game once.** The engine and its shaders changed. Your saves are kept. Install over the current app, **without deleting it**: deleting it would also erase your games and saves.\r\n\r\n**New**\r\n- **Newer engine**, with more shader formats and game rules.\r\n- **Collections**: choose which game to start. Super Mario 64 runs without JIT.\r\n- **Every shader is built before the first launch** by default. For a huge game, \"Essentials\" in Settings is faster and takes far less space. A shader still missing is translated while you play, then kept.\r\n- **Exported apps**: controls editor, captures, your settings profiles, and missing shaders translated in play.\r\n- **Unpacked dump folders**, several accounts, 120 fps mode, 2x Eco frame generation.\r\n\r\n**Fixed**\r\n- Touch controls work up to the edges of the screen, and games vibrate.\r\n- A build that is cancelled or fails leaves the playable game as it was.\r\n- NAS: choose the updates and DLC, pause and resume the downloads.\r\n- More than 300 other fixes, and better texts in the nine languages.\r\n\r\n**Games exported as their own app**: rebuild, export and install them again over the old one. Saves and settings stay.\r\n\r\n**Known limits**\r\n- A control placed under the Dynamic Island does not respond: iOS keeps those touches.\r\n- Building every shader of a very large game can take hours and tens of GB.\r\n- This IPA was built on the maintainer's Mac (Xcode 27).\r\n\r\nAll the changes: #67.\r\n\r\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
-          "size": 113509728,
+          "version": "0.2.8",
+          "date": "2026-12-30T17:51:55Z",
+          "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n**Rebuild every game once.** The engine and its shaders changed. Your saves are kept. Install over the current app, **without deleting it**: deleting it would also erase your games and saves.\n\n**New**\n- **Far shorter freezes in play**: heavy shaders are no longer compiled in the middle of a game. In Mario Kart World on an iPhone 15 Pro, the worst freeze went from 10.4 s to 1.8 s.\n- **\"Pipeline preparation\" setting** (Settings, Build): None, Base (default, quick start) or All (long the first time, smoother after). It can also run at the end of a build.\n- **More games can be built**: Street Fighter 6, Dragon's Dogma 2, Resident Evil Requiem, Dragon Quest XI S, Kingdom Come: Deliverance, SnowRunner, Darksiders Warmastered Edition, Owlboy and others. Profiles for 73 more games.\n- **Memory options for each game**, automatic by default.\n- **Fewer, clearer settings**, and play settings that apply to every game.\n- **First-launch assistant**, 2x Camera frame generation, a save checkpoint and a guide in the in-game menu.\n- **Game names in your language.** Thanks to @AnonyJcy (#65, #66).\n\n**Fixed**\n- **Hundreds of bugs fixed** in builds, graphics, saves, NAS, controls, export and the engine.\n\n**Games exported as their own app**: rebuild, export and install them again over the old one. Saves and settings stay.\n\n**Known limits**\n- Compatibility varies from game to game. Test builds of this version ran on an iPhone 15 Pro; the final build was tried in the simulator only.\n- New places in a game can still stutter the first time, above all when the device is hot.\n- A control placed under the Dynamic Island does not respond: iOS keeps those touches.\n- This IPA was built on the maintainer's Mac (Xcode 27).\n\n**License**: iBuilderNX is now under GPL-3.0-or-later. The code up to 0.2.7 stays available under MIT.\n\nAll the changes: #77.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Absenti/iBuilder/releases/download/v0.2.8/iBuilder-0.2.8.ipa",
+          "size": 114520261,
           "minOSVersion": "26.0"
         }
       ]
@@ -1630,12 +1630,12 @@
       "tintColor": "#50D0F0",
       "versions": [
         {
-          "version": "0.1.3",
-          "buildVersion": "793",
-          "date": "2026-12-26T17:25:18Z",
-          "localizedDescription": "**Experimental prerelease · Build 793** · [Device results](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.8/docs/release/ALPHA8_VALIDATION.md) · [Upgrade steps](https://github.com/kuscholar/iDeck/blob/v0.1.3-alpha.8/docs/JIT.md#updating-ideck-with-iloader)\n\n**Security notice.** [Antivirus alerts reported for earlier builds](https://github.com/kuscholar/iDeck/issues/8#issuecomment-8097098350) remain unresolved. This package retains the same i386 runtime files as Alpha 7. No independent security clearance or new scan is claimed. The Steam setup uses an older client and CEF with limited isolation and updates. Do not bypass security warnings. If in doubt, defer installation and sign-in.\n\n- Improved JIT memory placement when part of the game image range is occupied. The affected layout was replayed on the host.\n- Reclaim more thread buffers and guarded stacks after a verified clean exit to reduce failures on repeated launches.\n- A separate test installation on one iPhone 15 Pro Max running iOS 27 reached the Crab Game 3D menu and returned to Steam automatically five times in one session. The public IPA was checked separately at package level. Extended idle, multiplayer, other games and save restoration remain unverified.\n\n**Updating from Alpha 7.** Back up saves and check Steam Cloud first. Verify the Build 793 IPA against SHA256SUMS before signing. Update in place with the same signing account and bundle ID. Keep Memory+ and the JIT extension. Keep an existing working Steam64 setup and enable JIT again after reopening. Cancel cross-device conflicts and check both copies before continuing.\n\n## 中文\n\n**安全提示**　[历史版本的杀毒软件告警](https://github.com/kuscholar/iDeck/issues/8#issuecomment-8097098350)仍在调查。此包沿用 Alpha 7 的 i386 运行库，尚无新的扫描结果或独立安全结论。旧版 Steam 客户端和 CEF 的隔离与更新能力有限。请勿绕过安全警告，有疑虑时暂缓安装和登录。\n\n- 改进部分地址窗口被占用时的 JIT 内存分配，相关布局已通过主机回放。\n- 确认游戏正常退出并完成线程清理后，回收更多缓冲区和带保护页的栈，降低连续启动失败的概率。\n- 在一台 iOS 27 的 iPhone 15 Pro Max 上，独立测试安装连续五次进入 Crab Game 3D 主菜单，退出后均自动返回 Steam。公开 IPA 做了单独的包级校验。长时间待机、联机、其他游戏和存档恢复尚未验证。\n\n**从 Alpha 7 升级**　先备份存档并确认 Steam 云同步完成，签名前用 SHA256SUMS 核对 793 安装包。沿用原签名账号和 Bundle ID 覆盖安装，保留 Memory+ 和 JIT 扩展。无需卸载或重装正常工作的 Steam64。重开应用后重新启用 JIT。遇到跨设备冲突先取消并核对两端进度。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.8/iDeck-0.1.3-alpha.8-build793.ipa",
-          "size": 173289418,
+          "version": "0.2.0",
+          "buildVersion": "810",
+          "date": "2026-12-31T06:01:52Z",
+          "localizedDescription": "**[Download the Build 810 IPA](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa)** · [Checksums](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/SHA256SUMS) · [Source guide](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/SOURCE-ACCESS.md) · [Credits](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/CREDITS.md)\n\nBeta 1 brings the native Steam backend to iDeck. The familiar Setup screen guides you through installing Steam, connecting LocalDevVPN, pairing the phone and enabling JIT.\n\n- The in-game controller uses iDeck’s 18-control layout, with four optional rear buttons.\n- Steam uses the active window size to reduce letterboxing on wider displays.\n- The Windows compatibility files are included. The installer downloads Steam from Valve and can resume interrupted downloads.\n\n## Before you install\n\nKeep your Alpha 8 installation and back up your saves. **Logins and saves do not transfer automatically.** If you have a free signing slot, use a separate app identity to keep both versions installed.\n\nThe IPA SHA-256 is `8bf532976711096fd1e30de62954c68ef866ac1cd575d276799cc17291e3f22e`.\n\n## Installation\n\nUse an iPhone running iOS 27 or later. Sign the app and its Unlock extension together with a compatible signing tool. Keep the Increased Memory Limit entitlement enabled.\n\nIn Setup, choose **Install Steam**. Connect LocalDevVPN, tap **Pair in iDeck** and allow local network access. Open **Settings → Privacy & Security → Developer Mode** and choose **Pair with DroidDeck**. The name comes from the pairing helper. If it does not appear after you first allow local network access, return to iDeck and tap **Pair in iDeck** again. Return to iDeck to enable JIT and launch Steam Big Picture.\n\nBuild 810 received a positive hands-on report after an in-place upgrade. A clean install and five consecutive game sessions have not been verified for this build.\n\n## Credits and licenses\n\nThanks to Kurt Himebauch and the [DroidDeck-iOS contributors](https://gitlab.com/droiddeck/DroidDeck-iOS/-/tree/59ea9b4ab5e0a7c77fd4dde6e756d020215ee4fb) for the host, pairing, client integration, controller transport and Windows runtime. Thanks also to [Madeira](https://github.com/willfaust/Madeira) and the Wine, FEX, DXMT, Mesa and Proton contributors. iDeck is independently maintained. Component notices are available under **Runtime diagnostics → Credits and licenses**.\n\nThe included Windows runtime uses Proton’s Steam helper and compatibility bridge. The [Proton notices](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/Runtime-Proton.txt) include Valve’s BSD terms and the [Steamworks SDK agreement from the lsteamclient directory](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/LICENSE.lsteamclient). Each component retains its own terms. Steam is downloaded directly from Valve. iDeck is independent of Valve and Apple.\n\n## Sources and notices\n\nStart with the [source guide](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/SOURCE-ACCESS.md) for pinned upstream revisions and separately obtained inputs. Use the archives below alongside the [tagged app source](https://github.com/kuscholar/iDeck/tree/v0.2.0-beta.1).\n\n| Attachment | Contents |\n| --- | --- |\n| [iDeck-0.2.0-build810-native-sources.tar.gz](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810-native-sources.tar.gz) | iDeck application sources, host, helper extension, upstream source, display and controller support, build, packaging and local signing instructions |\n| [iDeck-0.2.0-build810-runtime-source.tar](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810-runtime-source.tar) | The selected runtime source trees, patches, lock records, setup and restoration scripts |\n| [iDeck-0.2.0-build810-wine-recipes.tar.gz](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810-wine-recipes.tar.gz) | Build 810 Wine configuration, library modifications, re-linking, state table generation and local packaging |\n| [iDeck-0.2.0-build810-components.tar.gz](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810-components.tar.gz) | Per-file source mapping, baseline target selection, Mesa patches, CA source and notices |\n| [iDeck-0.2.0-build810-upstream-inputs.tsv](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810-upstream-inputs.tsv) | Revision-specific links and destinations for separately obtained build inputs |\n| [iDeck-0.2.0-build810-licenses.tar.gz](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810-licenses.tar.gz) | Offline copy of the application notices, source record and third-party licenses |\n| [iDeck-0.2.0-build810.inventory.json](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.inventory.json) | IPA file inventory and hashes |\n| [iDeck-0.2.0-build810.comparison.json](https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.comparison.json) | Executable and runtime hashes compared with the device build |\n\nThe pinned upstream source is [DroidDeck-iOS 59ea9b4](https://gitlab.com/droiddeck/DroidDeck-iOS/-/tree/59ea9b4ab5e0a7c77fd4dde6e756d020215ee4fb). The individual component terms apply. SDKs and developer credentials must be supplied separately. The Build 810 Wine recipes were prepared by static review and have not been run end to end.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa",
+          "size": 61517171,
           "minOSVersion": "26.0"
         }
       ]
@@ -1770,7 +1770,7 @@
       "tintColor": "#111111",
       "versions": [
         {
-          "version": "builds/813",
+          "version": "1.3.3",
           "date": "2026-08-22T06:20:17Z",
           "localizedDescription": "Automated daily build",
           "downloadURL": "https://gh-proxy.com/https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
@@ -1873,11 +1873,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.32.1",
-          "date": "2026-12-29T11:27:16Z",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n* 修复 Emby 远程 STRM 原画播放报错，支持按服务器选择播放方式 by @eater-altria in https://github.com/eater-altria/Jellume/pull/10\n* 修复 Emby STRM 302 播放被 HTTP 策略与系统 TUN Fake IP 拦截的问题 by @lesir831 in https://github.com/eater-altria/Jellume/pull/11\n* 保持 HTTPS 默认限制，允许逐个确认和撤销媒体服务器的 HTTP 授权 by @eater-altria in https://github.com/eater-altria/Jellume/pull/13\n* 合并播放、浏览和备份维护分支，完善 HTTP 授权恢复与电视焦点 by @eater-altria in https://github.com/eater-altria/Jellume/pull/14\n* 修复播放失败和卡顿漏报，区分断流、缓冲与解码回退 by @eater-altria in https://github.com/eater-altria/Jellume/pull/15\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n* @lesir831 made their first contribution in https://github.com/eater-altria/Jellume/pull/11\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.32.1+164-g3ec50532bb6b",
-          "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.32.1%2B164-g3ec50532bb6b/Jellume-1.32.1-ios-unsigned.ipa",
-          "size": 22068798,
+          "version": "1.33.0",
+          "date": "2026-12-31T07:20:56Z",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n* 修复 Emby 远程 STRM 原画播放报错，支持按服务器选择播放方式 by @eater-altria in https://github.com/eater-altria/Jellume/pull/10\n* 修复 Emby STRM 302 播放被 HTTP 策略与系统 TUN Fake IP 拦截的问题 by @lesir831 in https://github.com/eater-altria/Jellume/pull/11\n* 保持 HTTPS 默认限制，允许逐个确认和撤销媒体服务器的 HTTP 授权 by @eater-altria in https://github.com/eater-altria/Jellume/pull/13\n* 合并播放、浏览和备份维护分支，完善 HTTP 授权恢复与电视焦点 by @eater-altria in https://github.com/eater-altria/Jellume/pull/14\n* 修复播放失败和卡顿漏报，区分断流、缓冲与解码回退 by @eater-altria in https://github.com/eater-altria/Jellume/pull/15\n* 优化 Android TV 原画中继和 4K 起播，增加卡顿诊断日志 by @eater-altria in https://github.com/eater-altria/Jellume/pull/16\n* ：feat(player): 杜比视界片源支持调用外部播放器 by @sungamma in https://github.com/eater-altria/Jellume/pull/17\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n* @lesir831 made their first contribution in https://github.com/eater-altria/Jellume/pull/11\n* @sungamma made their first contribution in https://github.com/eater-altria/Jellume/pull/17\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.33.0+166-g0f9badb66580",
+          "downloadURL": "https://gh-proxy.com/https://github.com/eater-altria/Jellume/releases/download/direct-v1.33.0%2B166-g0f9badb66580/Jellume-1.33.0-ios-unsigned.ipa",
+          "size": 22101831,
           "minOSVersion": "15.0"
         }
       ]
@@ -1892,11 +1892,11 @@
       "tintColor": "#F04080",
       "versions": [
         {
-          "version": "2.0.1",
-          "date": "2026-12-15T03:20:25Z",
-          "localizedDescription": "🌐 **官方网站**：https://joycomic.ojason.top · 💬 **交流社区**：[学AI，上 LINUX DO](https://linux.do)\n\nJoyComic **2.0.1** 现已发布！本次更新重点修复阅读器损坏缓存重试与 WebDAV 云端同步边界问题，并进一步优化多源搜索分页体验。\n\n---\n\n## ✨ 2.0.1 更新内容\n\n- **阅读器坏图缓存自愈**：修复损坏图片写入磁盘或内存缓存后重试仍命中旧坏图的异常，读取解码失败时自动清理损坏缓存并重新拉取。\n- **WebDAV 同步与还原优化**：恢复备份时自动优先匹配最新的云端备份文件、统一路径解析，并在恢复完成后即时刷新本地书架收藏与阅读记录状态。\n- **多源聚合搜索升级**：按源独立保留分页状态并支持按源独立翻页重试，解决多源切换或重试时分页错位的问题。\n- **阅读器视觉与错误页打磨**：统一阅读器内提示色调、页码标签与错误重试交互体验。\n\n---\n\n## 📲 安装方式\n\n> 当前安装包为**未签名 IPA**（`joycomic-unsigned.ipa`）：\n\n1. **TrollStore（巨魔商店，推荐）**：直接分享导入 IPA 即可永久安装，无需定期重签。\n2. **自签工具安装**：使用 **AltStore**、**SideStore** 或 **Sideloadly** 导入签名安装。\n3. **老版本升级**：支持直接覆盖安装，原有书架收藏、阅读历史与 WebDAV 云备份均可直接继承使用。\n\n---\n\n## 📦 文件校验\n\n| 文件名 | 大小 | SHA256 校验值 |\n| --- | --- | --- |\n| `joycomic-unsigned.ipa` | 29.15 MB (`30,564,312` 字节) | `D825B1183AEF1A6D7B179C1226D4CC0041E3F76525D85389965A37B8CFA88593` |",
-          "downloadURL": "https://gh-proxy.com/https://github.com/xiaoqi419/JoyComic/releases/download/v2.0.1/joycomic-unsigned.ipa",
-          "size": 30564312,
+          "version": "2.1.0",
+          "date": "2026-12-31T03:29:18Z",
+          "localizedDescription": "## JoyComic v2.1.0 — 首个 Android 正式版 + 全站 UI/UX 深度打磨\n\n官网预览：https://joycomic.ojason.top\n\n### 本次更新亮点\n- **全新 Android 正式版上线（包名 `top.ojason.joycomic`）**\n  - 正式 Keystore 签名，后续版本支持无缝覆盖升级。\n  - 原生全面屏 Edge-to-Edge、120Hz 高刷新率支持、自适应桌面图标与 Android 12+ 双主题启动图。\n  - 适配安卓返回键与预测性返回手势（非首页 Tab 先回首页、首页双击退出、全屏播放先退全屏）。\n  - Android 端安全存储开启 `resetOnError` 防恢复异常，移除残缺字体后双端安装包均瘦身 ~4.2 MB。\n- **全 App 两轮 UI/UX 精修（23 个核心界面）**\n  - 首页、分类、收藏、搜索、影视中心全面接入骨架屏、统一空态与卡片按压回弹 + 轻触觉反馈。\n  - 修复详情页头图背景在小状态栏机型（Android / iPad / iPhone SE）向下溢出产生黑条断层的问题。\n  - 阅读器顶部与底部液态玻璃控制栏动效同步，增大单手触控热区，诊断日志收纳进毛玻璃更多菜单。\n  - 影视播放页修复浅色模式下清晰度入口字色过暗问题，优化选集/线路弹窗体验。\n  - 下载管理页补齐底部安全区与中文源名，阅读历史新增阅读进度条与单条删除「撤销」。\n\n### 下载说明\n| 文件 | 适用设备 | 大小 | SHA256 |\n|---|---|---|---|\n| `joycomic-unsigned.ipa` | iOS / iPadOS（TrollStore / 巨魔 / 自签安装） | 25.16 MB | `7C6FFB7B6EF018A2EA051C88E4540E52DC4942CA0D8393253C9BCBD29B1605C0` |\n| `joycomic-v2.1.0-arm64-v8a-signed.apk` | **绝大多数现代 Android 手机（推荐）** | 51.93 MB | `DEC4C66099682E7CBC864DD7E7E8C2BEF49543E0E775031240433E29CE479353` |\n| `joycomic-v2.1.0-armeabi-v7a-signed.apk` | 老旧 32 位 Android 设备备用 | 50.26 MB | `2A09D581F81063B80B95964C455451B498378D394F10260A7294AFFF3BE97724` |",
+          "downloadURL": "https://gh-proxy.com/https://github.com/xiaoqi419/JoyComic/releases/download/v2.1.0/joycomic-unsigned.ipa",
+          "size": 26377584,
           "minOSVersion": "13.0"
         }
       ]
@@ -2547,11 +2547,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.4.24",
-          "date": "2026-12-30T08:05:11Z",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.24-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.24-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **插件生态大升级：短剧播放器对齐红果与第三方插件订阅（Android）** Android 竖屏刷剧播放器不再硬编码绑定红果，懂片帝及第三方短剧插件均可使用选集、倍速、画质、下载、弹幕、上下滑切集与自动连播（#1825）；手机端「设置 › 插件市场 › 插件订阅」支持添加、删除、导入/导出订阅链接及单源一键安装/更新/卸载，并向第三方插件开放首页大屏轮播（`type: \"hero\"`）、榜单（`type: \"top10\"`）与影视详情版式，同时防止订阅源冒充或一键顶替官方插件（#1828）；Android TV 放开所有声明 `reader` 能力的第三方插件进入电视阅读器（#1832）。\n- **抖音原生动态照片保存、播完暂停、精简右侧栏与手势修复（Android）** 抖音「分享和更多 › 保存实况」升级为标准原生 Motion Photo（无损转封装短片并混入 AAC 配乐拼成单张 `_1MP.jpg`，适配 Google 相册 / 小米 / OPPO / vivo，#1837）；新增「播完暂停」开关（设置与更多面板均可切，优先于自动连播，#1820）；新增默认关闭的可选「精简右侧栏」4 键模式（聚合点赞/收藏/听抖音，#1845）；修复从作者名及左下角可点区起手上下滑无法切视频（#1844）。\n- **红果冷启动秒开、封面持久缓存、番茄听书后台保活与 B 站最常访问（Android & Android TV）** 修复 Android 封面磁盘缓存因含启动端口/token 与 CDN 签名导致每次重启全部重下的问题（全平台封面受益），叠加红果本地记录首刷免等云同步，冷启动秒出列表（#1819）；红果刷剧页修复右侧「分享」误开播放设置并在爱心上方补齐出品方头像入口（#1826），双端演职员与演员作品页对齐（#1817）；B 站「动态」顶部新增「最常访问」UP 主头像横排（#1827）；番茄官方听书接入前台服务与换章唤醒锁修复锁屏自动换章连不上内核报错，并修复书架更新检查超时误标已查（#1839）；Android TV 修复抖音上下键呼出面板不生效（补上一个/下一个按钮）、红果长按菜单误触发立即播放、返回主界面焦点跳搜索栏，并将「音量均衡」与「默认播放倍速」拆为独立两行（#1836）。\n- **共享核心升级（Android & iOS）** 红果取消本地/云端观看记录上限（#1841）；B 站收藏夹仅按抹空标题判失效彻底放行私密视频（#1794）；懂片帝 403 自动回退直连（#1847）；WebDAV 缩略图与 `imageHeaders`（#1846）；插件选集 `locked` 透传与下一集跳过（#1830）；番茄书城「全部」题材（#1818）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.24-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
-          "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.24/mydouyin-ios-0.4.24-unsigned.ipa",
-          "size": 22949347,
+          "version": "0.4.25",
+          "date": "2026-12-31T05:55:41Z",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.25-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.25-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音「我的」主页、「同城」、同音乐作品、保存命名模板与听抖音省电（Android & iOS）** Android 新增抖音 / TikTok「我的」个人主页，支持编辑个人资料与作品隐私权限（#1702）；新增抖音「同城」频道，支持 IP 定位与手动切换城市（#1860）；短视频补齐精确到秒的发布时间与 IP 属地（#1865），修复搜索页视频弹幕与顶栏重叠（#1864）；右下角音乐新增「查看同音乐作品」并支持连续上下滑刷看（#1886）；抖音 / Twitter / 插件保存视频、图片与封面支持自定义命名模板（#1890）；修复浅色主题首页封面未加载时闪近白底（#1881）。修复「听抖音」（及番茄 / 喜马拉雅音频通道）暂停后前台服务与定时器未退出导致后台持续耗电（#1899），并优化手机息屏与后台无用轮询。\n- **红果家庭多账号、MyTV 竖版选台、央视直播花屏修复与 TV 遥控体验（Android & Android TV）** **红果短剧** 支持家庭多账号保存与切换，追剧、收藏、续播进度与云端回写按账号完全隔离（#1885）；安卓 / TV 短剧播放器面板内置倍速切换（#1852），同步对齐临近片尾原进度续播（#1895）与漫剧出品方标识（#1855）。**Android TV** 各模式从右侧按左键返回侧栏时精准回到当前频道不再乱跳（#1897），修复客厅伴侣配对输入配对码重复吞字与删除（#1861）。**MyTV** 手机 / 平板影视直播选台改为「左分组、右频道」竖版双栏菜单（#1884），手机端源列表直接提供内置本地 T3 引擎（#1875），支持影视仓多仓切换（#1849）并修复 T3 初始化失败崩溃（#1862）；修复 **央视直播（MyTVLive）** 手机与电视端 H5E 加密流斜条纹花屏（#1877）。\n- **本机直接网页/扫码登录、插件快捷安装卸载与平台补齐（Android & iOS）** Android 与 iOS 全面支持按内核声明在本机完成各平台网页登录，并新增虎牙、斗鱼扫码登录与经海外代理打开 YouTube 登录页；Android 手机端「切换平台」面板新增「+ 安装插件」快捷入口，支持长按插件拖至顶部垃圾桶二次确认卸载（#1908），知乎问题详情页每个回答的赞同/收藏/评论操作栏改为固定在对应回答底部不再随页面滚动悬浮（#1909）。Android 与 iOS 接入 YouTube 直播 DVR 进度条回看（#1863）；iOS 修复人人视频播完自动切下一集（#1854）；Android 封面加载不再阻塞等待 HEIF 探测（#1873），系统密钥库或解码器无响应时内核照常启动（#1878），全局搜索不再显示已隐藏平台（#1876）。\n- **共享核心升级（Android & iOS）** 内置 **看剧AI（`kanju 0.1.0`）**（#1604）、**PandaTV** 聚合直播与直连重试（#1770）、**MyTwitter 0.1.6**、**MyWebDAV `.nomedia`（#1856）** 与缩略图（#1846）、插件市场下载前能力/版本校验（#1902、#1907）、B 站 CDN 加速开关持久保存（#1868）与人人收藏完整展示（#1850）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.25-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "downloadURL": "https://gh-proxy.com/https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.25/mydouyin-ios-0.4.25-unsigned.ipa",
+          "size": 23171093,
           "minOSVersion": "17.0"
         }
       ]
@@ -2615,11 +2615,11 @@
       "tintColor": "#1E88E5",
       "versions": [
         {
-          "version": "1.0.1",
-          "date": "2026-11-21T14:50:47Z",
-          "localizedDescription": "- c31c30e1 fix(player): ignore gesture insets for bottom controls on android @skoruppa  \r\n- 4baf886e fix(ios): keep downloads out of iCloud and computer backups @claude  \r\n- f81edc65 fix(debrid): match TorBox alternative-hash cache answers @WhiteGiso  \r\n- 103c5e07 fix(trakt): prevent unbounded library refresh queue @enricopro",
-          "downloadURL": "https://gh-proxy.com/https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
-          "size": 69936384,
+          "version": "1.1.0",
+          "date": "2026-12-31T11:31:20Z",
+          "localizedDescription": "# Nuvio 1.1.0\n\nThank you to everyone who has contributed to the project, tested the betas, and supported us along the way.\n\n> [!NOTE]\n> On Android, choose **Stable** in **Settings → About → Update channel** for fewer updates and a more stable build. Choose **Beta** for frequent updates, with possible breaking changes. If you were already on a beta build, you stay on **Beta** until you switch.\n>\n> On iOS, choose the [stable or beta source](https://github.com/NuvioMedia/NuvioMobile#get-nuvio-mobile) in AltStore or SideStore.\n\n## What's new\n\n### Episode calendar\n- See when new episodes air for shows you watch or have in your library. Switch between Agenda and Month views, with layouts for tablets and phones in landscape (@tapframe)\n- Calendar marks season premieres and hides shows marked On Hold or Dropped (@skoruppa)\n- Episode release alerts now follow the schedule in Calendar (@tapframe)\n- Continue Watching can show premieres of new series in your library, with shorter air dates on poster cards (@skoruppa, @Alr67)\n\n### Library and tracking\n- Organize your Nuvio library by Watching, Plan to Watch, On Hold, Completed, or Dropped. Statuses update as you watch and sync across devices (@tapframe)\n- Filter by genre, year, and watched status. The library remembers the last list and content type you chose for each profile (@skoruppa)\n- Manage lists from the poster menu and see which titles you've saved with the optional **In library** badge (@tapframe, @skoruppa)\n- Track rewatches with Simkl PRO or VIP and pick up a rewatch from Continue Watching (@Judzim, @skoruppa)\n- Set the watched threshold for Simkl and MDBList. End credits markers take priority when available (@Judzim, @skoruppa)\n- Trakt now keeps a local copy of each profile's library, refreshes only changed lists, and has a **Sync now** button (@skoruppa)\n- Support for Stremio tracking add-ons, with a prompt before sharing your playback and library activity (@skoruppa)\n\n### Downloads\n- Redesigned Downloads with transfer speeds, watched episode counts, and controls to pause or resume all downloads (@tapframe)\n- Download torrent streams for offline playback. Files from the same torrent queue up and download one at a time (@skoruppa)\n- Long-press a media server stream and choose **Download file** to save the original file from your server (@skoruppa)\n- Fixed retries on iOS and stopped incomplete downloads from showing as finished (@DAnaeto)\n\n### Plex and Silo\n- Connect Plex Media Server or Silo to browse, search, and play your library on Android and iOS (@ysosrs123)\n- Choose a Plex Home user or Silo profile, resume playback, and sync watched status with your server (@ysosrs123)\n- Signing in to Jellyfin or Emby on one profile no longer signs you out of another (@skoruppa)\n\n### Built-in Usenet\n- Add your own NNTP providers and Newznab indexers under **Settings → Integrations → Usenet** (@kernexshadow)\n- Choose how each indexer searches and labels results. Filter and sort by quality, size, and language (@kernexshadow)\n- Automatic Usenet fallback can try another release and keep your place if a stream fails (@kernexshadow)\n- Test providers and tune connection counts on Android (@kernexshadow)\n\n## Player\n- Turn on **Are you still watching?** to pause after two to six auto-played episodes (@kvnshroom)\n- With **Prefer Binge Group** on, auto-play checks the current add-on first for the next episode. Source fallback now works between episodes too (@skoruppa)\n- Night Mode in ExoPlayer on Android makes dialogue and quiet sounds easier to hear at low volume (@kernexshadow)\n- Remember your player brightness between sessions. On iOS, Picture in Picture restores the screen's original brightness (@tapframe, @WhiteGiso)\n- Memory-only cache for torrent streaming (@skoruppa)\n- Play ClearKey streams from add-ons on Android and iOS (@WhiteGiso)\n- Better detection of opening and ending chapters. Next episode sources start loading before you skip to a post-credits scene (@skoruppa)\n- If a stream cuts out halfway through an episode, the player saves your place and leaves the episode unwatched (@kernexshadow, @DAnaeto)\n\n## Subtitles\n- Turn on **Sync subtitles to audio** to line up add-on subtitles with dialogue when AutoSync can't use an embedded track (@DavidVamaiotu, @skoruppa)\n- Faster AutoSync with better timing across different cuts, recaps, and inserted scenes (@DavidVamaiotu, @tapframe)\n- With AutoSync on, long-press the selected add-on subtitle to see timing adjustments, change the sync source, or turn sync off for that track (@skoruppa)\n- Long-press the subtitles button to turn subtitles off or back on (@skoruppa)\n- Adjust outline width, set a separate style for ASS/SSA subtitles, and use font sizes up to 60 sp on Android (@skoruppa, @Laskco, @Joe00011)\n- Fixed missing or duplicate ASS subtitles (@kernexshadow, @DAnaeto)\n- The player can select your preferred subtitle even when the add-on responds after playback starts (@DavidVamaiotu, @sergihrs, @skoruppa)\n\n## Home, details, and streams\n- New launch animation that matches your app icon, plus a Gold icon for supporters (@tapframe, @skoruppa)\n- Drag to reorder add-ons and let Home catalogs follow your add-on order (@skoruppa)\n- When you open Details from Next Up, the episode you tapped is already selected (@DAnaeto)\n- Play trailers from direct add-on links and read descriptions on trailer cards (@skoruppa)\n- Reorder external rating providers and see episode ratings in the order your add-on uses (@halibiram, @skoruppa)\n- Use stream formatting templates for built-in Usenet and media server results (@kernexshadow)\n\n## Performance and fixes\n- Stream results appear before the app finishes matching badges (@kernexshadow)\n- Fixed resume positions for Simkl and MDBList movies when the stream length differs from the listed runtime (@kernexshadow)\n- Switching decoders keeps your selected subtitle. Loading ASS subtitles preserves your audio track and playback position (@DAnaeto)\n- Fixed live DASH streams jumping back on iOS and a crash when switching episodes or leaving the player (@WhiteGiso, @Larson-Logan)\n- Fixed landscape content overlapping the Dynamic Island on iPhone (@tapframe)\n- Playback resumes if you return to the app before Picture in Picture starts (@ram130)\n- Switching profiles now loads the correct debrid settings, cloud library, and plugins. Signing out clears saved debrid API keys (@DAnaeto, @tapframe)\n- Fewer false “link expired” errors when a debrid provider changes a file name (@rjshrjndrn, @ofers)\n- Fixed playback when a playlist link points directly to a video file (@joaotolovi, @skoruppa)\n- Fixed missing episodes when the first add-on returns a show without an episode list (@mvanhorn)\n\n## Changes to know about\n- **Catalogs** and **Collections** moved to **Settings → Content & Discovery**.\n- The **View Details** button on Home was removed. Tap the banner to open the title.\n- The full Android and iOS builds attached here include built-in Usenet and torrent downloads. Turn on **P2P Streaming** to download torrents.\n\n## Localization\n- Added Slovenian, Ukrainian, Simplified Chinese, and Traditional Chinese (@klemenko1, @insabon, @JadeDouble, @raymondlo88, @tapframe)\n- Fixed Hebrew translations failing to load on Android, clipped Arabic text, and right-to-left text in Search, Watch Party, and subtitles (@Yosi-Brown, @i7xre, @muzii9, @halibiram)\n- Translated trailer categories, library filters, and more player controls (@maximesourdin, @WhiteGiso, @skoruppa)\n- Updated French, Greek, Hebrew, Hungarian, Italian, Polish, Portuguese, Portuguese (Brazil), Russian, Slovak, Spanish, Turkish, Urdu, and Vietnamese translations (@SK-Gits, @nosvasedis, @haveAnIssue, @uHleaf, @emgeje, @WhiteGiso, @skoruppa, @affcosta7, @jhojhocraazy, @sloopsargyle, @mmsw91, @Mangel-CC, @IberianSoldierPC, @halibiram, @stuntsnakee, @muzii9, @blueocean2308)",
+          "downloadURL": "https://gh-proxy.com/https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0/nuvio-1.1.0-full-release.ipa",
+          "size": 93876117,
           "minOSVersion": "16.1"
         }
       ]
@@ -2858,11 +2858,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "3.0.3",
-          "date": "2026-12-27T13:09:17Z",
-          "localizedDescription": "## 简体中文\n\n- 移动端：大图「分享」改回单点直达，评论区可点头像进画师主页，订阅清单支持拖拽排序，清空历史增加确认。\n- 原生 macOS：新增快捷键导航、卡片右键菜单与 `⌘+点击` 新窗口、全窗口与锁屏自动加锁，以及离线翻译包一键下载。\n- 修复与优化：修复双端小说阅读器进度与注音显示、多 AI 服务商翻译隔离、桌面小组件屏蔽同步及多处交互细节。\n\n## English\n\n- iOS & iPadOS: Single-tap Share in the image viewer, tap comment avatars to open creator profiles, drag-to-reorder Subscription Lists, and history clear confirmation.\n- Native macOS: Added keyboard shortcuts, `⌘+Click` new windows & context menus, full-window/sleep App Lock, and one-click offline translation download.\n- Fixes & Polish: Improved multi-provider AI translation isolation, novel reader progress & ruby text rendering, widget mute sync, and overall stability.",
-          "downloadURL": "https://gh-proxy.com/https://github.com/Duke486/PixAP/releases/download/v3.0.3/PixAP-iOS.ipa",
-          "size": 31751580,
+          "version": "3.0.4",
+          "date": "2026-12-30T15:14:11Z",
+          "localizedDescription": "## 简体中文\n\n- 桌面小组件支持长按单独切换来源（推荐 / 排行 / 关注），不同尺寸错开轮播，修复部分侧载无法载入与小号文字截断问题。\n- 偏好设置新增「桌面小组件」分区与「小组件隐藏文字」开关，优化刷新按钮样式。\n- 修复设置与引导页问号提示气泡对位与文字配色。\n\n## English\n\n- Widgets now support long-press per-widget sources (Recommended / Rankings / Following) with distinct rotation across sizes; fixed sideload loading and small-widget text truncation.\n- Added a Home Screen Widget section and \"Hide Widget Text\" toggle in Preferences, plus a cleaner refresh icon.\n- Fixed help tooltip arrow alignment and text color in Settings and onboarding.",
+          "downloadURL": "https://gh-proxy.com/https://github.com/Duke486/PixAP/releases/download/v3.0.4/PixAP-iOS.ipa",
+          "size": 31854532,
           "minOSVersion": "26.0"
         }
       ]
@@ -3699,11 +3699,11 @@
       "tintColor": "#708070",
       "versions": [
         {
-          "version": "1.5.0",
-          "date": "2026-12-28T22:01:14Z",
-          "localizedDescription": "## 这次更新\n\n- 修复去广告误删正常回复和楼中楼的问题。楼中楼缺少子楼号时仍可翻页，图片可以点开看大图。\n- 首页增加热点、分区和话题。左右滑动切换，点击工具栏或再点一次当前首页即可刷新。\n- 「登录百度账号」支持百度网页提供的多种方式。也可以用另一台设备上的百度 App 扫码确认。\n- 阅读设置可选「看图时自动加载原图」。修复横屏、单侧安全区、大字号下的错位，关图后保留首页阅读位置。\n- 视频使用系统全屏播放器，加载或失败时也能直接退出。下载期间切到后台，回来后不会自行播放。\n- 在帖子主楼或「更多」菜单可找到「开启回帖」。回帖仍默认关闭，发帖和点赞开关默认开启。修复部分吧页加载失败、草稿恢复、离线保存和账号切换问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.0-unsigned.ipa** 后需自行签名。构建号 60。\n\nSHA-256 为 `0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba`。\n\n[版本说明和测试边界](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.0/docs/release-1.5.0.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.4.15...v1.5.0)",
-          "downloadURL": "https://gh-proxy.com/https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
-          "size": 9640960,
+          "version": "1.5.1",
+          "date": "2026-12-30T22:47:47Z",
+          "localizedDescription": "## 这次更新\n\n- 修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。\n- 切到后台再回来，保留原来的内容、热点分区和滚动位置。下拉刷新、工具栏刷新和已开启的每日签到仍然可用。\n- 适配 iPhone Duo。横向展开后可同时看列表和帖子，折回外屏、转屏或放大字号时能继续阅读。搜索、作者资料、楼中楼、回复草稿和附件可随窗口切换保留。\n- 修复从楼中楼的头像或昵称开始上滑时，手指松开后偶尔误进用户主页的问题。轻点头像仍能打开主页，滚动和下拉关闭保持原来的操作。\n- 修复偶尔点完楼中楼的「完成」后，灰色遮罩还挡着帖子、无法继续操作的问题。\n- 修复从链接进入指定回复时偶尔停在主楼的问题。开始滑动后，应用会停止自动定位。\n- 回复选图后，给缩略图和移除按钮留出空间，减少键盘弹出时的遮挡。添加、移除和重新打开草稿时会保留正文。\n- 修复点击标题框边缘后文字仍然输入正文的问题。改善小屏横向编辑、进吧页大字号操作和全屏图片居中。修复连续开合后工具栏按钮消失、返回网页后无法再次打开链接，以及恢复阅读位置的提示过早消失等问题。扩大「回到顶部」按钮，把提示放在回复栏上方，避免盖住楼层作者。\n- 把语音播放和视频切换声音时可能耗时的操作移出主线程，减少卡顿。关闭播放器、切到后台或断开耳机后，未完成的加载不会重新启动播放。修复发帖提示关闭时重复更新界面的问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.1-unsigned.ipa** 后需自行签名。构建号 65，使用 Xcode 27.3 构建。Duo 相关验证使用苹果模拟器。\n\nSHA-256 为 `ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4`。\n\n[版本说明和测试范围](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.1/docs/release-1.5.1.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.5.0...v1.5.1)",
+          "downloadURL": "https://gh-proxy.com/https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+          "size": 9595357,
           "minOSVersion": "16.4"
         }
       ]
@@ -3896,11 +3896,11 @@
       "tintColor": "#07C160",
       "versions": [
         {
-          "version": "2.0.5",
-          "date": "2026-12-16T08:43:18Z",
-          "localizedDescription": "- 修复：显式声明非空 `UILaunchScreen` 与 `UIApplicationSceneManifest`，防止部分签名工具重签后偶发全面屏上下黑边问题",
-          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
-          "size": 1152643,
+          "version": "2.0.6",
+          "date": "2026-12-31T08:22:18Z",
+          "localizedDescription": "- 新增：实验配置里的「恢复官方配置」——灰度改乱后，一键删除微信下发的实验缓存，让微信重新拉取；删除前自动备份，免打扰设置不受影响\n- 说明：操作前请先彻底退出微信；重新下发的时间由微信服务器决定，不一定立刻恢复",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+          "size": 1164982,
           "minOSVersion": "26.0"
         }
       ]
@@ -4059,11 +4059,11 @@
       "tintColor": "#F0D050",
       "versions": [
         {
-          "version": "2.4.11",
-          "date": "2026-12-29T17:04:53Z",
-          "localizedDescription": "### Speed\n\n- Grand Theft Auto V runs faster.\n\n### Saving\n\n- Fixed a rare case in which a new save could be lost or cut off.\n- Fixed rare cases in which a game could freeze or crash while it closed a save or an add-on.\n\n### Minecraft\n\n- Fixed crashes in older versions of the game when split screen players leave or join again.\n\n### Patches\n\n- A game's Patches tab shows one switch for each patch, and only the patches for your version of the game.\n\n### Known issues\n\n- Shaders are rebuilt once after this update, so the first start of each game may stutter briefly.\n- Linked network folders may appear empty on some devices.\n\n## Build details\n\n- Channel: release\n- Stage: stable\n- Version: 2.4.11\n- Build number: 12759\n- Commit: 3542f0304\n- Published at: 2026-12-29T16:25:38Z\n- Source ref: refs/heads/xenios",
-          "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.11-build-12759/xenios_ios_iphone_ipad.ipa",
-          "size": 54201854,
+          "version": "2.4.12",
+          "date": "2026-12-30T15:29:38Z",
+          "localizedDescription": "### Speed\n\n- Ninja Gaiden II and some other games need less processor power.\n\n### Minecraft\n\n- The Performance patch now makes water, lighting, players and menus faster to draw. How much you gain depends on your version of the game.\n\n### Stability\n\n- When you play without JIT, some errors in a game no longer close the whole app. It stays open and shows what went wrong.\n\n### Known issues\n\n- Linked network folders may appear empty on some devices.\n\n## Build details\n\n- Channel: release\n- Stage: stable\n- Version: 2.4.12\n- Build number: 12763\n- Commit: d2bf2ab13\n- Published at: 2026-12-30T14:10:52Z\n- Source ref: refs/heads/xenios",
+          "downloadURL": "https://gh-proxy.com/https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.12-build-12763/xenios_ios_iphone_ipad.ipa",
+          "size": 54221174,
           "minOSVersion": "26.0"
         }
       ]
@@ -4233,6 +4233,226 @@
   ],
   "news": [
     {
+      "appID": "com.nuvio.media",
+      "title": "Nuvio 1.1.0 · 31 Dec 2026",
+      "identifier": "Nuvio-release-1.1.0",
+      "caption": "Nuvio 1.1.0 is available.",
+      "date": "2026-12-31T11:31:20Z",
+      "tintColor": "#1E88E5",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Nuvio/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0"
+    },
+    {
+      "appID": "me.rrmm.hongguo",
+      "title": "GuoDuo 2.4 · 31 Dec 2026",
+      "identifier": "GuoDuo-release-v2.4",
+      "caption": "GuoDuo 2.4 is available.",
+      "date": "2026-12-31T11:20:09Z",
+      "tintColor": "#EE3B45",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/GuoDuo/images/news.png",
+      "notify": true,
+      "url": "https://github.com/81199000/GuoDuo/releases/tag/v2.4"
+    },
+    {
+      "appID": "com.pxx917144686.App",
+      "title": "APP 3.3.9 · 31 Dec 2026",
+      "identifier": "APP-release-3.3.9",
+      "caption": "APP 3.3.9 is available.",
+      "date": "2026-12-31T08:32:46Z",
+      "tintColor": "#5394F7",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/images/news.png",
+      "notify": true,
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.3.9"
+    },
+    {
+      "appID": "com.huami.facet",
+      "title": "Facet 0.4.12 · 31 Dec 2026",
+      "identifier": "Facet-release-v0.4.12",
+      "caption": "Facet 0.4.12 is available.",
+      "date": "2026-12-31T08:22:32Z",
+      "tintColor": "#2DD4A8",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Facet/images/news.png",
+      "notify": true,
+      "url": "https://github.com/huami1314/Facet/releases/tag/v0.4.12"
+    },
+    {
+      "appID": "com.huami.wclab",
+      "title": "WCLab 2.0.6 · 31 Dec 2026",
+      "identifier": "WCLab-release-v2.0.6",
+      "caption": "WCLab 2.0.6 is available.",
+      "date": "2026-12-31T08:22:18Z",
+      "tintColor": "#07C160",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WCLab/images/news.png",
+      "notify": true,
+      "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.6"
+    },
+    {
+      "appID": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "title": "CarWithin 1.5.0 · 31 Dec 2026",
+      "identifier": "CarWithin-release-v1.5.0",
+      "caption": "CarWithin 1.5.0 is available.",
+      "date": "2026-12-31T07:39:21Z",
+      "tintColor": "#03E4BD",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CarWithin/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/xmz28/CarWithin/releases/tag/v1.5.0"
+    },
+    {
+      "appID": "app.altriayu.jellume",
+      "title": "Jellume 1.33.0 · 31 Dec 2026",
+      "identifier": "Jellume-release-direct-v1.33.0+166-g0f9badb66580",
+      "caption": "Jellume 1.33.0 is available.",
+      "date": "2026-12-31T07:20:56Z",
+      "tintColor": "#D0E0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Jellume/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/eater-altria/Jellume/releases/tag/direct-v1.33.0+166-g0f9badb66580"
+    },
+    {
+      "appID": "com.kuschqin.madeira.steamui",
+      "title": "iDeck 0.2.0 · 31 Dec 2026",
+      "identifier": "iDeck-release-v0.2.0-beta.1",
+      "caption": "iDeck 0.2.0 is available.",
+      "date": "2026-12-31T06:01:52Z",
+      "tintColor": "#50D0F0",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDeck/images/news.png",
+      "notify": true,
+      "url": "https://github.com/kuscholar/iDeck/releases/tag/v0.2.0-beta.1"
+    },
+    {
+      "appID": "dev.margbug.mydouyin.ios",
+      "title": "MyDouyin 0.4.25 · 31 Dec 2026",
+      "identifier": "MyDouyin-release-mobile-v0.4.25",
+      "caption": "MyDouyin 0.4.25 is available.",
+      "date": "2026-12-31T05:55:41Z",
+      "tintColor": "#25F4EE",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/MyDouyin/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.25"
+    },
+    {
+      "appID": "com.kaichuan.bilifast",
+      "title": "BiliFast 1.7.0 · 31 Dec 2026",
+      "identifier": "BiliFast-release-v1.7.0-1",
+      "caption": "BiliFast 1.7.0 is available.",
+      "date": "2026-12-31T04:44:46Z",
+      "tintColor": "#FB7299",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BiliFast/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/KaiC5504/BiliFast/releases/tag/v1.7.0-1"
+    },
+    {
+      "appID": "com.example.joycomic",
+      "title": "JoyComic 2.1.0 · 31 Dec 2026",
+      "identifier": "JoyComic-release-v2.1.0",
+      "caption": "JoyComic 2.1.0 is available.",
+      "date": "2026-12-31T03:29:18Z",
+      "tintColor": "#F04080",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/JoyComic/images/news.png",
+      "notify": true,
+      "url": "https://github.com/xiaoqi419/JoyComic/releases/tag/v2.1.0"
+    },
+    {
+      "appID": "dev.infinityf4p.tiebapure",
+      "title": "TiebaPure 1.5.1 · 30 Dec 2026",
+      "identifier": "TiebaPure-release-v1.5.1",
+      "caption": "TiebaPure 1.5.1 is available.",
+      "date": "2026-12-30T22:47:47Z",
+      "tintColor": "#708070",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/TiebaPure/images/news.png",
+      "notify": true,
+      "url": "https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.1"
+    },
+    {
+      "appID": "com.yoroin.globalrefresh",
+      "title": "GlobalRefresh 1.1.3 · 30 Dec 2026",
+      "identifier": "GlobalRefresh-release-v1.1.3",
+      "caption": "GlobalRefresh 1.1.3 is available.",
+      "date": "2026-12-30T18:14:01Z",
+      "tintColor": "#177FFD",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/GlobalRefresh/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/tag/v1.1.3"
+    },
+    {
+      "appID": "dev.ibuilder.app",
+      "title": "iBuilder 0.2.8 · 30 Dec 2026",
+      "identifier": "iBuilder-release-v0.2.8",
+      "caption": "iBuilder 0.2.8 is available.",
+      "date": "2026-12-30T17:51:55Z",
+      "tintColor": "#EFB15A",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iBuilder/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Absenti/iBuilder/releases/tag/v0.2.8"
+    },
+    {
+      "appID": "com.ephone.app",
+      "title": "ePhone 2.2.10 · 30 Dec 2026",
+      "identifier": "ePhone-release-v2.2.10-build.77",
+      "caption": "ePhone 2.2.10 is available.",
+      "date": "2026-12-30T16:48:37Z",
+      "tintColor": "#70C060",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ePhone/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/ePhone-ios/ePhone/releases/tag/v2.2.10-build.77"
+    },
+    {
+      "appID": "com.xenios.jp",
+      "title": "XeniOS 2.4.12 · 30 Dec 2026",
+      "identifier": "XeniOS-release-release-v2.4.12-build-12763",
+      "caption": "XeniOS 2.4.12 is available.",
+      "date": "2026-12-30T15:29:38Z",
+      "tintColor": "#F0D050",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/XeniOS/images/news.png",
+      "notify": true,
+      "url": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.12-build-12763"
+    },
+    {
+      "appID": "com.duke486.pixez.ipad",
+      "title": "PixAP 3.0.4 · 30 Dec 2026",
+      "identifier": "PixAP-release-v3.0.4",
+      "caption": "PixAP 3.0.4 is available.",
+      "date": "2026-12-30T15:14:11Z",
+      "tintColor": "#42A5F5",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PixAP/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Duke486/PixAP/releases/tag/v3.0.4"
+    },
+    {
+      "appID": "dev.bilisail.bilisail",
+      "title": "BiliSail 1.3.5+0 · 30 Dec 2026",
+      "identifier": "BiliSail-release-v1.3.5+0",
+      "caption": "BiliSail 1.3.5+0 is available.",
+      "date": "2026-12-30T14:49:20Z",
+      "tintColor": "#FB7299",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BiliSail/images/news.png",
+      "notify": true,
+      "url": "https://github.com/CKopoer/BiliSail/releases/tag/v1.3.5+0"
+    },
+    {
+      "appID": "com.hghubx.app",
+      "title": "HGhubX 3.10.4 · 30 Dec 2026",
+      "identifier": "HGhubX-release-v3.10.4",
+      "caption": "HGhubX 3.10.4 is available.",
+      "date": "2026-12-30T12:02:29Z",
+      "tintColor": "#60CDFF",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HGhubX/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.10.4"
+    },
+    {
+      "appID": "com.rayc.cilicili",
+      "title": "cilicili 2.3.2 · 30 Dec 2026",
+      "identifier": "cilicili-release-v2.3.2",
+      "caption": "cilicili 2.3.2 is available.",
+      "date": "2026-12-30T11:53:42Z",
+      "tintColor": "#F06090",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/cilicili/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Rone89/cilicili/releases/tag/v2.3.2"
+    },
+    {
       "appID": "wiki.qaq.GhostRemote",
       "title": "Ghost Remote 1.7.8-483 · 30 Dec 2026",
       "identifier": "Ghost Remote-release-v1.7.8-483",
@@ -4255,17 +4475,6 @@
       "url": "https://github.com/Anyu1014/Antunes/releases/tag/5.7"
     },
     {
-      "appID": "dev.margbug.mydouyin.ios",
-      "title": "MyDouyin 0.4.24 · 30 Dec 2026",
-      "identifier": "MyDouyin-release-mobile-v0.4.24",
-      "caption": "MyDouyin 0.4.24 is available.",
-      "date": "2026-12-30T08:05:11Z",
-      "tintColor": "#25F4EE",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/MyDouyin/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.24"
-    },
-    {
       "appID": "com.example.PiliPlus",
       "title": "PiliPlus 2.2.2-pre3 · 30 Dec 2026",
       "identifier": "PiliPlus-release-2.2.2-pre3",
@@ -4275,28 +4484,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PiliPlus/images/news.png",
       "notify": true,
       "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre3"
-    },
-    {
-      "appID": "com.hghubx.app",
-      "title": "HGhubX 3.10.3 · 30 Dec 2026",
-      "identifier": "HGhubX-release-v3.10.3",
-      "caption": "HGhubX 3.10.3 is available.",
-      "date": "2026-12-30T04:39:35Z",
-      "tintColor": "#60CDFF",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/HGhubX/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.10.3"
-    },
-    {
-      "appID": "com.hanlinzhou.SameDeviceCarPlayPoC",
-      "title": "CarWithin 1.4.1 · 30 Dec 2026",
-      "identifier": "CarWithin-release-v1.4.1",
-      "caption": "CarWithin 1.4.1 is available.",
-      "date": "2026-12-30T02:20:15Z",
-      "tintColor": "#03E4BD",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/CarWithin/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/xmz28/CarWithin/releases/tag/v1.4.1"
     },
     {
       "appID": "org.zhaohe.MiniWatts",
@@ -4321,37 +4508,15 @@
       "url": "https://github.com/open-ani/animeko/releases/tag/v6.5.1"
     },
     {
-      "appID": "com.ephone.app",
-      "title": "ePhone 2.2.9 · 29 Dec 2026",
-      "identifier": "ePhone-release-v2.2.9-build.76",
-      "caption": "ePhone 2.2.9 is available.",
-      "date": "2026-12-29T22:10:32Z",
-      "tintColor": "#70C060",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ePhone/images/news.webp",
+      "appID": "io.github.emupc.EmuPC",
+      "title": "EmuPC 2.1.4 · 29 Dec 2026",
+      "identifier": "EmuPC-release-v2.1.4",
+      "caption": "EmuPC 2.1.4 is available.",
+      "date": "2026-12-29T16:20:38Z",
+      "tintColor": "#AF52DE",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/EmuPC/images/news.webp",
       "notify": true,
-      "url": "https://github.com/ePhone-ios/ePhone/releases/tag/v2.2.9-build.76"
-    },
-    {
-      "appID": "com.huami.facet",
-      "title": "Facet 0.4.5 · 29 Dec 2026",
-      "identifier": "Facet-release-v0.4.5",
-      "caption": "Facet 0.4.5 is available.",
-      "date": "2026-12-29T18:09:42Z",
-      "tintColor": "#2DD4A8",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Facet/images/news.png",
-      "notify": true,
-      "url": "https://github.com/huami1314/Facet/releases/tag/v0.4.5"
-    },
-    {
-      "appID": "com.xenios.jp",
-      "title": "XeniOS 2.4.11 · 29 Dec 2026",
-      "identifier": "XeniOS-release-release-v2.4.11-build-12759",
-      "caption": "XeniOS 2.4.11 is available.",
-      "date": "2026-12-29T17:04:53Z",
-      "tintColor": "#F0D050",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/XeniOS/images/news.png",
-      "notify": true,
-      "url": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.11-build-12759"
+      "url": "https://github.com/yabdelsa2862-lab/EmuPC/releases/tag/v2.1.4"
     },
     {
       "appID": "com.twindesk.ios",
@@ -4363,17 +4528,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/TwinDesk/images/news.webp",
       "notify": true,
       "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.6.5"
-    },
-    {
-      "appID": "app.altriayu.jellume",
-      "title": "Jellume 1.32.1 · 29 Dec 2026",
-      "identifier": "Jellume-release-direct-v1.32.1+164-g3ec50532bb6b",
-      "caption": "Jellume 1.32.1 is available.",
-      "date": "2026-12-29T11:27:16Z",
-      "tintColor": "#D0E0F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Jellume/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/eater-altria/Jellume/releases/tag/direct-v1.32.1+164-g3ec50532bb6b"
     },
     {
       "appID": "com.suwayomi.tachideskSorayomi",
@@ -4407,17 +4561,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BitChord/images/news.webp",
       "notify": true,
       "url": "https://github.com/maanya145/BitChord-iOS/releases/tag/v1.3.1"
-    },
-    {
-      "appID": "com.pxx917144686.App",
-      "title": "APP 3.3.7 · 29 Dec 2026",
-      "identifier": "APP-release-3.3.7",
-      "caption": "APP 3.3.7 is available.",
-      "date": "2026-12-29T06:59:28Z",
-      "tintColor": "#5394F7",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/images/news.png",
-      "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.3.7"
     },
     {
       "appID": "com.local.STV",
@@ -4484,17 +4627,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/MoviePilot-App/images/news.png",
       "notify": true,
       "url": "https://github.com/jxxghp/MoviePilot-App/releases/tag/v2.2.2"
-    },
-    {
-      "appID": "dev.infinityf4p.tiebapure",
-      "title": "TiebaPure 1.5.0 · 28 Dec 2026",
-      "identifier": "TiebaPure-release-v1.5.0",
-      "caption": "TiebaPure 1.5.0 is available.",
-      "date": "2026-12-28T22:01:14Z",
-      "tintColor": "#708070",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/TiebaPure/images/news.png",
-      "notify": true,
-      "url": "https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.0"
     },
     {
       "appID": "cz.kolbi.wqfiles",
@@ -4596,17 +4728,6 @@
       "url": "https://github.com/Leviidev/Husk/releases/tag/3.5.1"
     },
     {
-      "appID": "com.rayc.cilicili",
-      "title": "cilicili 2.3.1 · 27 Dec 2026",
-      "identifier": "cilicili-release-v2.3.1",
-      "caption": "cilicili 2.3.1 is available.",
-      "date": "2026-12-27T19:19:03Z",
-      "tintColor": "#F06090",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/cilicili/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/Rone89/cilicili/releases/tag/v2.3.1"
-    },
-    {
       "appID": "local.ipalab.app",
       "title": "IPA Decrypt 1.1.7 · 27 Dec 2026",
       "identifier": "IPA Decrypt-release-v1.2.9",
@@ -4640,39 +4761,6 @@
       "url": "https://github.com/openAnimeFlow/AnimeFlow/releases/tag/v2.8.2"
     },
     {
-      "appID": "com.duke486.pixez.ipad",
-      "title": "PixAP 3.0.3 · 27 Dec 2026",
-      "identifier": "PixAP-release-v3.0.3",
-      "caption": "PixAP 3.0.3 is available.",
-      "date": "2026-12-27T13:09:17Z",
-      "tintColor": "#42A5F5",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/PixAP/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/Duke486/PixAP/releases/tag/v3.0.3"
-    },
-    {
-      "appID": "me.rrmm.hongguo",
-      "title": "GuoDuo 2.3 · 27 Dec 2026",
-      "identifier": "GuoDuo-release-v2.3",
-      "caption": "GuoDuo 2.3 is available.",
-      "date": "2026-12-27T08:36:23Z",
-      "tintColor": "#EE3B45",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/GuoDuo/images/news.png",
-      "notify": true,
-      "url": "https://github.com/81199000/GuoDuo/releases/tag/v2.3"
-    },
-    {
-      "appID": "dev.bilisail.bilisail",
-      "title": "BiliSail 1.3.4+7 · 27 Dec 2026",
-      "identifier": "BiliSail-release-v1.3.4+7",
-      "caption": "BiliSail 1.3.4+7 is available.",
-      "date": "2026-12-27T07:27:33Z",
-      "tintColor": "#FB7299",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BiliSail/images/news.png",
-      "notify": true,
-      "url": "https://github.com/CKopoer/BiliSail/releases/tag/v1.3.4+7"
-    },
-    {
       "appID": "dev.portquarry.ios",
       "title": "PortQuarry 0.9.0 · 27 Dec 2026",
       "identifier": "PortQuarry-release-v0.9.0",
@@ -4693,17 +4781,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/OpenParsec/images/news.png",
       "notify": true,
       "url": "https://github.com/hugeBlack/OpenParsec/releases/tag/2.1.0"
-    },
-    {
-      "appID": "com.kuschqin.madeira.steamui",
-      "title": "iDeck 0.1.3 · 26 Dec 2026",
-      "identifier": "iDeck-release-v0.1.3-alpha.8",
-      "caption": "iDeck 0.1.3 is available.",
-      "date": "2026-12-26T17:25:18Z",
-      "tintColor": "#50D0F0",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iDeck/images/news.png",
-      "notify": true,
-      "url": "https://github.com/kuscholar/iDeck/releases/tag/v0.1.3-alpha.8"
     },
     {
       "appID": "com.thm.orcaios",
@@ -4904,17 +4981,6 @@
       "url": "https://github.com/minh-ton/reynard-browser/releases/tag/0.26.1"
     },
     {
-      "appID": "dev.ibuilder.app",
-      "title": "iBuilder 0.2.7 · 23 Dec 2026",
-      "identifier": "iBuilder-release-v0.2.7",
-      "caption": "iBuilder 0.2.7 is available.",
-      "date": "2026-12-23T18:20:36Z",
-      "tintColor": "#EFB15A",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iBuilder/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/Absenti/iBuilder/releases/tag/v0.2.7"
-    },
-    {
       "appID": "com.wqguard.app",
       "title": "WQGuard 1.4.2 · 23 Dec 2026",
       "identifier": "WQGuard-release-v1.4.2",
@@ -5069,17 +5135,6 @@
       "url": "https://github.com/999sian/melee-pc/releases/tag/v0.5.0"
     },
     {
-      "appID": "io.github.emupc.EmuPC",
-      "title": "EmuPC 2.1.3 · 21 Dec 2026",
-      "identifier": "EmuPC-release-v2.1.3",
-      "caption": "EmuPC 2.1.3 is available.",
-      "date": "2026-12-21T22:14:05Z",
-      "tintColor": "#AF52DE",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/EmuPC/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/yabdelsa2862-lab/EmuPC/releases/tag/v2.1.3"
-    },
-    {
       "appID": "com.google.ios.youtube",
       "title": "YouProEXTRA 21.51.1 · 21 Dec 2026",
       "identifier": "YouProEXTRA-release-youproextra-ipa3",
@@ -5089,28 +5144,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/YouProEXTRA/images/news.png",
       "notify": true,
       "url": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/youproextra-ipa3"
-    },
-    {
-      "appID": "com.armsx2.ios",
-      "title": "ARMSX2 nightly-20261220 · 20 Dec 2026",
-      "identifier": "ARMSX2-release-nightly-20261220",
-      "caption": "ARMSX2 nightly-20261220 is available.",
-      "date": "2026-12-20T11:08:54Z",
-      "tintColor": "#3CAEFF",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
-      "notify": true,
-      "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261220"
-    },
-    {
-      "appID": "com.kaichuan.bilifast",
-      "title": "BiliFast 1.6.2 · 20 Dec 2026",
-      "identifier": "BiliFast-release-v1.6.2-1",
-      "caption": "BiliFast 1.6.2 is available.",
-      "date": "2026-12-20T10:01:04Z",
-      "tintColor": "#FB7299",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/BiliFast/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/KaiC5504/BiliFast/releases/tag/v1.6.2-1"
     },
     {
       "appID": "com.carcanvas.wq",
@@ -5234,17 +5267,6 @@
       "url": "https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.80"
     },
     {
-      "appID": "com.huami.wclab",
-      "title": "WCLab 2.0.5 · 16 Dec 2026",
-      "identifier": "WCLab-release-v2.0.5",
-      "caption": "WCLab 2.0.5 is available.",
-      "date": "2026-12-16T08:43:18Z",
-      "tintColor": "#07C160",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/WCLab/images/news.png",
-      "notify": true,
-      "url": "https://github.com/huami1314/WCLab/releases/tag/v2.0.5"
-    },
-    {
       "appID": "com.stik.stikdebug",
       "title": "StikDebug 3.4.0 · 16 Dec 2026",
       "identifier": "StikDebug-release-3.4.0",
@@ -5287,17 +5309,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ManicEMU/images/news.png",
       "notify": true,
       "url": "https://github.com/Manic-EMU/ManicEMU/releases/tag/v2.1.0"
-    },
-    {
-      "appID": "com.example.joycomic",
-      "title": "JoyComic 2.0.1 · 15 Dec 2026",
-      "identifier": "JoyComic-release-v2.0.1",
-      "caption": "JoyComic 2.0.1 is available.",
-      "date": "2026-12-15T03:20:25Z",
-      "tintColor": "#F04080",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/JoyComic/images/news.png",
-      "notify": true,
-      "url": "https://github.com/xiaoqi419/JoyComic/releases/tag/v2.0.1"
     },
     {
       "appID": "com.linkpass888.airbeep",
@@ -5564,6 +5575,17 @@
       "url": "https://github.com/g8row/PhotosBackup/releases/tag/0.4.1"
     },
     {
+      "appID": "com.armsx2.ios",
+      "title": "ARMSX2 iOSv2.6.1 · 25 Nov 2026",
+      "identifier": "ARMSX2-release-iOSv2.6.1",
+      "caption": "ARMSX2 iOSv2.6.1 is available.",
+      "date": "2026-11-25T19:03:43Z",
+      "tintColor": "#3CAEFF",
+      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ARMSX2/images/news.png",
+      "notify": true,
+      "url": "https://github.com/ARMSX2/ARMSX2/releases/tag/iOSv2.6.1"
+    },
+    {
       "appID": "app.lightnovel.shelf",
       "title": "LightNovelShelf 1.13.3 · 25 Nov 2026",
       "identifier": "LightNovelShelf-release-v1.13.3",
@@ -5652,17 +5674,6 @@
       "url": "https://github.com/boierito/Crumb/releases/tag/v2.0.3"
     },
     {
-      "appID": "com.nuvio.media",
-      "title": "Nuvio 1.0.1 · 21 Nov 2026",
-      "identifier": "Nuvio-release-1.0.1",
-      "caption": "Nuvio 1.0.1 is available.",
-      "date": "2026-11-21T14:50:47Z",
-      "tintColor": "#1E88E5",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Nuvio/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.0.1"
-    },
-    {
       "appID": "nl.jknaapen.fladder",
       "title": "Fladder 0.12.1 · 20 Nov 2026",
       "identifier": "Fladder-release-v0.12.1",
@@ -5683,17 +5694,6 @@
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Mangayomi/images/news.png",
       "notify": true,
       "url": "https://github.com/kodjodevf/mangayomi/releases/tag/v0.9.97"
-    },
-    {
-      "appID": "com.yoroin.globalrefresh",
-      "title": "GlobalRefresh 1.1.2 · 20 Nov 2026",
-      "identifier": "GlobalRefresh-release-v1.1.2",
-      "caption": "GlobalRefresh 1.1.2 is available.",
-      "date": "2026-11-20T10:21:33Z",
-      "tintColor": "#177FFD",
-      "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/GlobalRefresh/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/tag/v1.1.2"
     },
     {
       "appID": "com.utmapp.UTM",
@@ -6048,9 +6048,9 @@
     },
     {
       "appID": "app.ish.iSH",
-      "title": "iSH builds/813 · 22 Aug 2026",
+      "title": "iSH 1.3.3 · 22 Aug 2026",
       "identifier": "iSH-release-builds/813",
-      "caption": "iSH builds/813 is available.",
+      "caption": "iSH 1.3.3 is available.",
       "date": "2026-08-22T06:20:17Z",
       "tintColor": "#111111",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/iSH/images/news.png",
