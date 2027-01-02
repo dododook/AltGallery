@@ -25,12 +25,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.2.11",
-          "buildVersion": "78",
-          "date": "2026-12-31T15:15:30Z",
-          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.11, build 78.\n\n- **File:** `ePhone-2.2.11-adhoc.ipa` (89,265,108 bytes)\n- **SHA-256:** `ae05cddfaeffd49c0da9935738eaf391cd6d59cffdd7fb4c5da64c6b4885c2d6`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.11\n\nVersion 2.2.11 adds memory, large-write and iOS 27 repeat-boot fixes for the problems that stopped large GSIs (ColorOS 16) and Xubit on new iPhones.\n\n- **More memory on iOS 27.** ePhone now asks for Apple's Increased Memory Limit permission (`com.apple.developer.kernel.increased-memory-limit`). Without it, iOS 27 gives a sideloaded app only about 3.3 GB, even on an iPhone 18 Pro, and iOS ended ePhone with no error when a large GSI used up that budget. With the permission, iOS gives ePhone about 6–8 GB. Xcode with a Personal Team, AltStore, current SideStore builds and iloader grant it on free Apple IDs. A signing tool that cannot grant it drops the permission, and ePhone still installs with the old limit.\n- **Steady large writes.** The ZIP and gzip unpackers, the firmware copy and the Android sparse image converter now flush to disk every 64 MB instead of keeping gigabytes of dirty data in memory. Large images unpack and copy without using up the app memory budget.\n- **Real engine errors.** When QEMU stops with a code, the card now shows QEMU's own last error message after the code, and the full text goes to `qemu-stderr.log` in the phone folder. Before, QEMU's message was lost and the card only said “QEMU exited with code 1.”\n- **Boots on iOS 27.** iOS 27 refuses to load engine copies from the app's data folder, so the temporary copies no longer load there. The IPA now carries five signed copies of each ARM64 engine instead of three: one app launch gives 5 boots with JIT off, or 5 JIT boots plus 5 interpreter fallback boots with JIT on. When the copies are used, the card now says to close ePhone fully from the app switcher, open it again and tap Boot. The IPA is about 25 MB larger.\n\nDownload page, checksum and help: https://ephone-ios.github.io/ePhone/download/\nAll builds: https://github.com/ePhone-ios/ePhone/releases\nDiscord server: https://discord.gg/W5KYmvntRf\n\nBuilt automatically by GitHub Actions from commit [`aaba50a`](https://github.com/ePhone-ios/ePhone/commit/aaba50a8d518b0dedbc71fb4a01931cea7cb7ae3) ([run](https://github.com/ePhone-ios/ePhone/actions/runs/52987598728)).",
-          "downloadURL": "https://gh-proxy.com/https://github.com/ePhone-ios/ePhone/releases/download/v2.2.11-build.78/ePhone-2.2.11-adhoc.ipa",
-          "size": 89265108,
+          "version": "2.2.18",
+          "buildVersion": "85",
+          "date": "2027-01-02T01:01:26Z",
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.18, build 85.\n\n- **File:** `ePhone-2.2.18-adhoc.ipa` (92,584,632 bytes)\n- **SHA-256:** `591611a03494061f4ba34d9a42c2b3a2ab30852d2cc3704e4953998bfdf8731e`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.18\n\nePhone 2.2.18 brings Discord Rich Presence. You can show your virtual phone on your Discord profile, with the system you are running and how long it has been on.\n\n- **Show your phone on Discord.** Go to Settings → Discord Rich Presence and turn on Share on Discord. Confirm that you are 13 or older, then link your Discord account. Your profile will say “Playing ePhone”, show the system you are running, and keep a timer from when the phone started.\n- **Hide it any time.** Your Discord status clears when you stop the phone or send ePhone to the background. When you come back, it returns with the same start time. Turn the switch off or unlink your account to clear it.\n- **Link your account.** Linking opens the Discord app when you have it, or Discord in a web page when you do not. Your sign-in stays on this iPhone until you unlink it.\n- **Needs iOS 15.1 or later.** Discord Rich Presence is not available before iOS 15.1. The rest of ePhone still works on older iOS versions. Install 2.2.18 as usual and your phones stay as they are.\n\nDownload page, checksum and help: https://ephone-ios.github.io/ePhone/download/\nAll builds: https://github.com/ePhone-ios/ePhone/releases\nDiscord server: https://discord.gg/W5KYmvntRf\n\nBuilt automatically by GitHub Actions from commit [`31e85e0`](https://github.com/ePhone-ios/ePhone/commit/31e85e0b849271f0e0b1fd3c294715d3867c1398) ([run](https://github.com/ePhone-ios/ePhone/actions/runs/53225942237)).",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ePhone-ios/ePhone/releases/download/v2.2.18-build.85/ePhone-2.2.18-adhoc.ipa",
+          "size": 92584632,
           "minOSVersion": "15.0"
         }
       ]
@@ -39,14 +39,14 @@
   "news": [
     {
       "appID": "com.ephone.app",
-      "title": "ePhone 2.2.11 · 31 Dec 2026",
-      "identifier": "ePhone-release-v2.2.11-build.78",
-      "caption": "ePhone 2.2.11 is available.",
-      "date": "2026-12-31T15:15:30Z",
+      "title": "ePhone 2.2.18 · 02 Jan 2027",
+      "identifier": "ePhone-release-v2.2.18-build.85",
+      "caption": "ePhone 2.2.18 is available.",
+      "date": "2027-01-02T01:01:26Z",
       "tintColor": "#70C060",
       "imageURL": "https://gh-proxy.com/https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/ePhone/images/news.webp",
       "notify": true,
-      "url": "https://github.com/ePhone-ios/ePhone/releases/tag/v2.2.11-build.78"
+      "url": "https://github.com/ePhone-ios/ePhone/releases/tag/v2.2.18-build.85"
     }
   ]
 }

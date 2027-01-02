@@ -21,11 +21,11 @@
       "tintColor": "#5394F7",
       "versions": [
         {
-          "version": "3.4.0",
-          "date": "2027-01-01T07:40:02Z",
-          "localizedDescription": "```js\r\n\r\n1.新增：搜索页-搜索结果-显示：版本更新内容+文件大小\r\n\r\n```\r\n<img width=\"1320\" height=\"2357\" alt=\"image\" src=\"https://github.com/user-attachments/assets/dd96127c-cb58-496e-bdfb-c0967641f9d2\" />\r\n<img width=\"1320\" height=\"2720\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d8fa3f80-9802-4c34-badd-f5ab39c5ba93\" />\r\n<img width=\"1320\" height=\"2728\" alt=\"image\" src=\"https://github.com/user-attachments/assets/cc4c2d5b-8bc7-4284-89d1-6120a6b54299\" />",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.0/APP_3.4.0.ipa",
-          "size": 69461021,
+          "version": "3.4.1",
+          "date": "2027-01-02T07:21:00Z",
+          "localizedDescription": "## Apple 2027-01-01 新规则，登录接口直接拒绝所有携带序列号 C02000000000 的请求，返回 -20970 \r\n\r\n```js\r\n1.修复：Apple ID 登录\r\n2.修复：TF页下载ipa，在下载页面，出现界面显示问题\r\n3.新增：TF页-历史Build，更新内容，三行显示 与“更多”按钮\r\n```\r\n\r\n\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1704a121-dbe4-49d6-a96f-5ac413ce8d21\" />\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b947954f-c084-4c03-b590-13499a23e47d\" />\r\n\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ec85e533-f679-4542-a36d-415d5d956b55\" />\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1041566d-f8e2-43b3-a795-91ab8f756e56\" />\r\n\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bd1111b5-4d73-42b3-be24-d5a3d19a11f7\" />\r\n<img width=\"445\" height=\"885\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7cf99396-0de1-4362-a1c8-275fc83f94cf\" />",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
+          "size": 69492440,
           "minOSVersion": "17.4"
         }
       ]
@@ -34,14 +34,14 @@
   "news": [
     {
       "appID": "com.pxx917144686.App",
-      "title": "APP 3.4.0 · 01 Jan 2027",
-      "identifier": "APP-release-3.4.0",
-      "caption": "APP 3.4.0 is available.",
-      "date": "2027-01-01T07:40:02Z",
+      "title": "APP 3.4.1 · 02 Jan 2027",
+      "identifier": "APP-release-3.4.1",
+      "caption": "APP 3.4.1 is available.",
+      "date": "2027-01-02T07:21:00Z",
       "tintColor": "#5394F7",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/APP/images/news.png",
       "notify": true,
-      "url": "https://github.com/pxx917144686/APP/releases/tag/3.4.0"
+      "url": "https://github.com/pxx917144686/APP/releases/tag/3.4.1"
     }
   ]
 }

@@ -21,11 +21,11 @@
       "tintColor": "#7B68EE",
       "versions": [
         {
-          "version": "0.3.31",
-          "date": "2026-12-29T06:30:48Z",
-          "localizedDescription": "<!-- news: Madeira 0.3.31 is out, with fixes for sound crashes in Resident Evil 4 (2005) and Saints Row 2, LEGO City Undercover's start, and more. -->\n## Fixes\n- **Resident Evil 4 (2005) and Saints Row 2:** the crash after a few minutes, when the game asked about a sound that had already ended, should be gone.\n- **LEGO City Undercover:** the start crash should be gone. The repair added earlier never got to run; now it does.\n- **Forza Horizon 4 from Steam:** it gets the Windows file it stopped without at the start.\n- **Wizard101 and Half-Life 2: Update:** a 32-bit program with an old built-in browser should no longer close when that browser uses its own memory.\n- **Sabbat of the Witch:** skipping a movie should no longer freeze the game. This helps any game that plays WMV or WMA movies the same way.\n- **Buckshot Roulette, Melvor Idle 2 and other Godot 4 games:** Madeira now also recognizes them when they sit one folder down or are in a signed program, and starts them with OpenGL when Vulkan is off.\n- **Spelunky:** with \"d3d9 = native\" set, the \"Error getting monitor info\" box should be gone.\n- The \"Does it run?\" ratings include players' runs up to December 28.\n\n## Better logs\n- When a game's DLL refuses to start, the log now names it and says how it refused.\n- Peeping Dorm Manager: the log shows which taps and clicks reach the game, to find out why its menu ignores them.\n\n## Still open\n- Overwatch 2 closing after about 30 seconds is not fixed in this build.\n\n## Before you install\n- This build replaces Madeira 0.3.30. If one of these games still stops, send a report with the Report button, so we can see why.\n- Madeira's own VPN for JIT needs a paid certificate and a signer that allows it. If it stays off, LocalDevVPN works as before.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.31-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nIf Madeira got your game running, a coffee helps keep the fixes coming. It pays for the Get Help server and Claude. https://ko-fi.com/camhoc",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
-          "size": 447796869,
+          "version": "0.3.35",
+          "date": "2027-01-02T10:05:27Z",
+          "localizedDescription": "<!-- news: Madeira 0.3.35 fixes Hi-Fi RUSH, Tomb Raider, Resident Evil movies and more, and can repair Steam games by itself. -->\n## Madeira 0.3.35\n\nEverything new since 0.3.31.\n\n**Games this should fix**\n- Hi-Fi RUSH (Xbox): closing by itself after a few seconds\n- Fallout 76 (Xbox): the store check when you press Play\n- Rise and Shadow of the Tomb Raider: closing because they found no screen\n- Resident Evil 2, 3, 4, 7 and Village, and the Monster Hunter Stories 3 trial: stopping at movies\n- Devil May Cry HD Collection: its WebM movies\n- Quake (2021): starts with Direct3D 11 when Vulkan is off\n- Call of Duty 4 multiplayer: the crash without a microphone\n- LEGO City Undercover: recommended settings\n- Yakuza 5 Remastered: controller input\n- Black Ops, Spec Ops: The Line and Deadpool on Steam: error code 55\n- Assetto Corsa: a stop while loading textures\n- Satisfactory on A16 and older chips: a graphics crash\n- REANIMAL: stopping after a few seconds\n- Stronghold Crusader and other old network games: the \"unable to map static data\" error\n- Star Trek: Bridge Commander: missing 16-bit and 8-bit screen modes\n- Minecraft Launcher (Xbox): new settings for its start crash\n- Overwatch: new settings from an outside contribution; it may take more than one try\n\n**More fixes**\n- Black or missing parts in some Direct3D 12 games, such as FINAL FANTASY VII REMAKE INTERGRADE, Ghost of Tsushima and Five Nights at Freddy's: Security Breach\n- More Unity games start on devices with less address space\n- AVI and WebM movies play in more games\n- Games that ask for vkd3d-proton without a driver it can use stay on Madeira's own Direct3D 12\n\n**New in the app**\n- If Steam says a game is missing files, Madeira can repair it by itself\n- EA games from Steam: Madeira installs the EA app, or tells you when it's missing\n- After iOS closes a game for memory, Madeira tries a memory fix on the next start\n- Adding an external drive works with more signing methods\n- You can slide between touch buttons, and store buttons show in your language\n\n**Going out to 10% of players first**\n- Reopen Madeira: after a game, Madeira can close and open itself again (needs Built-in StikJIT, plus LocalDevVPN or Madeira's own VPN)\n- A smaller JIT pool on 6 GB devices after an early memory close\n- A second try for games that run out of JIT memory\n- Games keep running when the JIT pool is full\n- JIT tries once more by itself after a failure\n\nTo get all five now, add this line to madeira.cfg and restart Madeira:\n```\nenv.MADEIRA_ROLLOUT = 0\n```\n\n---\n\nSupport Madeira: https://buymeacoffee.com/camhawk",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.35/Madeira-0.3.35.ipa",
+          "size": 438118744,
           "minOSVersion": "17.0"
         }
       ]
@@ -34,14 +34,14 @@
   "news": [
     {
       "appID": "com.willfaust.madeora",
-      "title": "Madeira 0.3.31 · 29 Dec 2026",
-      "identifier": "Madeira-release-v0.3.31",
-      "caption": "Madeira 0.3.31 is available.",
-      "date": "2026-12-29T06:30:48Z",
+      "title": "Madeira 0.3.35 · 02 Jan 2027",
+      "identifier": "Madeira-release-v0.3.35",
+      "caption": "Madeira 0.3.35 is available.",
+      "date": "2027-01-02T10:05:27Z",
       "tintColor": "#7B68EE",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Madeira/images/news.png",
       "notify": true,
-      "url": "https://github.com/willfaust/Madeira/releases/tag/v0.3.31"
+      "url": "https://github.com/willfaust/Madeira/releases/tag/v0.3.35"
     }
   ]
 }

@@ -22,11 +22,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "5.8",
-          "date": "2026-12-31T19:03:43Z",
-          "localizedDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n## 新增\n\n1. **词幕状态栏歌词（Android）**：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. **评论无限加载（双端）**：热门与最新评论均支持触底自动加载更多。\n3. **电台滑动切歌（双端）**\n4. **歌手页切换平台（双端）**：右上角可按歌手名直接替换当前页，切换五平台。\n5. **歌单批量删除（双端）**：多选操作栏新增删除按钮。\n6. **车机平台切换与汽水听歌模式（CarPlay）**：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. **歌词转为简体（双端）**：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. **音乐触感（iPhone，实验性）**：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. **Cover Flow 交互（双端）**：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. **听歌时长手动刷新与补报（双端）**：开关左侧新增手动刷新入口，并支持补报。\n11. **关于页赞助（双端）**：新增赞助入口，弹窗展示微信与支付宝二维码。（万一有人需要呢(｡ì _ í｡)）\n\n## 优化\n\n1. **逐字擦亮效果（双端）**：Apple Music 与默认播放器统一接入柔边逐字擦亮、上浮发光与长音放大。\n2. **默认播放器操作栏隐藏（双端）**：对齐 Apple Music，隐藏时不移动上方歌词、底部露出更多歌词；点击隐藏区直接唤起而不误触歌词。\n3. **迷你播放条滑动切歌（双端）**：预缓存相邻曲目并优化松手归位动画，减少卡顿与掉帧。\n4. **账号上限扩展（双端）**：已保存登录账号上限由 5 个扩展至 10 个。\n5. **歌词/评论缓存合并（双端）**：评论接入本地缓存，与歌词合并为「歌词/评论缓存」统一管理。\n6. **车机图标与切源细节（iOS）**：放大 CarPlay 底部操作图标；切源保留进度与歌词、快速跳过异常 Ogg、优化跨平台匹配与启动清理临时文件。\n7. **登录过期提示与底栏细节（双端）**：收藏或加歌单失败时补充登录态检查提示。\n8. **移除 iOS 26 尾项底栏 `.search` 角色。**\n\n## 修复\n\n1. **车机收藏与黑屏（CarPlay）**：修复收藏按钮无效，以及切账号或从外部音乐 App 切回黑屏的问题。\n2. **本地聚合竖屏定位（双端）**：修复竖屏模式定位当前歌曲按钮无效。\n3. **流光歌词颜色（iOS）**：修复首次修改流光颜色误改单色的问题。\n4. **播放控制条点击失效（双端）**：修复偶发无法点击进入播放页的问题。\n5. **听歌时长上报与括号歌词（双端）**：修复上报时间不匹配，以及逐字歌词丢失括号内容的问题。\n6. **网易云扫码登录与封面取色兼容性（Android）**：修复 Android 12 及以下或 HarmonyOS 4.x 因调用 `InputStream.readNBytes` 导致网易云扫码登录与封面取色报错的问题。\n\n## 安装包\n\n- **Android**：[Antunes-5.8.apk](https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.apk)（versionCode 59，v2 签名）\n  - SHA-256：`806b6adf17e99e2836574ad5f840f65fee50e8224f25ab05caf2d65f13a0263a`\n- **iOS**：[Antunes-5.8.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa)（Build 75，arm64 侧载包）\n  - SHA-256：`6b11e9c796458fe2b41586998f4ec837d51a6e4ab00782c9472ae4762f6a10a1`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa",
-          "size": 14838689,
+          "version": "5.9",
+          "date": "2027-01-02T08:59:40Z",
+          "localizedDescription": "Antunes 5.9 原生接入 Spotify 与 Apple Music，双端新增内置网页登录、音乐库、喜欢、搜索、推荐与探索、每日推荐、私人漫游和歌词，并带来多语言切换、配置导入导出与 Android Auto 车机增强；同时升级跨平台借源和漫游推荐，修复播放、探索页与界面交互问题。\n\n## 新增\n\n1. **原生接入 Spotify 与 Apple Music（双端）**：支持内置网页登录，接入音乐库、「我喜欢的音乐」、歌单、专辑、歌手、搜索、推荐与探索、每日推荐、私人漫游、歌词。\n2. **歌词来源新增 Spotify 与 Apple Music（双端）**。\n3. **全面多语言与通用语言切换（双端）**：「设置 → 通用」新增「语言」（跟随系统 / 简体中文 / English）。\n4. **配置导入与导出（双端）**：账号管理新增「配置」，支持导出当前账号原生设置为 JSON，导入后作为所有账号默认配置。\n5. **Android Auto 车机增强与「车机设置」（Android）**：车机端新增 7 平台快捷切换与在线 / 收藏 / 全平台搜索；设置新增「车机设置」，支持三种 AA 歌词布局、延迟微调、长间奏回切歌名与断网自动重连播放。\n\n## 优化\n\n1. **跨平台借源两轮匹配升级（双端）**：引入繁简转换、歌手别名表与两轮匹配；首轮全平台严格匹配原唱，避免翻唱截胡；次轮针对 Spotify / Apple Music 启用跨语种歌手兜底，提升外区与英文艺人名歌曲的借源成功率。\n2. **私人漫游推荐准确度提升（双端）**：QQ 音乐双端升级为官方个性化雷达漫游与猜你喜欢电台；酷狗 Android 补齐官方私人漫游接口；Apple Music 双端改为优先从个性化推荐歌单与资料库抽曲。\n3. **推荐页与探索页区分优化（双端）**：Spotify / Apple Music 推荐页聚焦个性化推荐与热歌，探索页新增分类胶囊，按编辑精选、榜单与曲风分行 / 网格展示。\n4. **细节与视觉优化（双端 / iOS）**：优化 iOS 锁屏全屏封面上下渐变过渡；调整睡眠定时与「音乐触感（实验性功能）」排布；拓宽登录页 7 平台切换栏；听歌时长上报补充提示 Spotify / Apple Music 暂不支持官方上报。\n\n## 修复\n\n1. **播放与借源异常（双端）**：修复音质优先逻辑漏洞、借源 `http://` 链接被拦截，以及无官方音源平台误提示的问题。\n2. **跨平台探索页异常（双端）**：修复其他平台下无法加载 Spotify / Apple Music 探索页及歌单详情的问题。\n3. **界面与交互问题（双端）**：修复 iOS 账号切换列表滚动穿透主页、Apple Music 风格歌词误跟随默认字体；移除 Android 非网易云平台误显示的「心动模式」，并修复首次进入私人漫游崩溃。\n\n## 安装包\n\n- **Android**：[Antunes-5.9.apk](https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.apk)（versionCode 60，v2 签名，约 6.1 MB）\n  - SHA-256：`1288edb503b44570afacc68bafd8e5dffbd713c3c0df8a0db6afe34a086aeccc`\n- **iOS**：[Antunes-5.9.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa)（Build 76，arm64 侧载包，约 15 MB）\n  - SHA-256：`25b54c61064bd86efa7477a63095fb97a5b53d8abc15ef86a8cedef6f008489d`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.9/Antunes-5.9.ipa",
+          "size": 15339526,
           "minOSVersion": "16.0"
         }
       ]
@@ -35,14 +35,14 @@
   "news": [
     {
       "appID": "com.antunes.app",
-      "title": "Antunes 5.8 · 31 Dec 2026",
-      "identifier": "Antunes-release-5.8",
-      "caption": "Antunes 5.8 is available.",
-      "date": "2026-12-31T19:03:43Z",
+      "title": "Antunes 5.9 · 02 Jan 2027",
+      "identifier": "Antunes-release-5.9",
+      "caption": "Antunes 5.9 is available.",
+      "date": "2027-01-02T08:59:40Z",
       "tintColor": "#222222",
       "imageURL": "https://raw.githubusercontent.com/dododook/AltGallery/refs/heads/master/apps/Antunes/images/news.webp",
       "notify": true,
-      "url": "https://github.com/Anyu1014/Antunes/releases/tag/5.8"
+      "url": "https://github.com/Anyu1014/Antunes/releases/tag/5.9"
     }
   ]
 }
